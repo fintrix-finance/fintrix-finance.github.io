@@ -1,121 +1,121 @@
 {
-  "updated_ist": "2026-12-01",
+  "updated_ist": "2026-12-02",
   "cover": {
-    "big_story_teaser": "India's Q2 GDP jumps 7.9%, fueling rate hike fears and commercial rate hikes.",
-    "venture_teaser": "Spacetech startup Astrobase secures $75M Series A for reusable rockets.",
-    "market_watch_teaser": "LIVE AS OF 9:58 AM IST: Nifty 50 26,000.00 ▼ 0.58%",
-    "daily_brief_teaser": "BAT exits ITC Hotels, India halts sugar exports, and Astrobase secures $75M.",
-    "inbrief_2": "BAT exits ITC Hotels stake",
-    "inbrief_3": "Immediate ban on sugar exports",
-    "inbrief_4": "Astrobase raises $75M Series A",
-    "inbrief_1": "India-US Trade Talks Resume"
+    "big_story_teaser": "Nifty 50 turns positive for 2026 after massive run",
+    "venture_teaser": "Ambak scores $15m from Z47 and Quona to expand",
+    "market_watch_teaser": "As of 2026-12-01 close: Nifty 50 25,893.25 ▼ 0.98%",
+    "daily_brief_teaser": "Gift Nifty signals gap-up; top economists eye rate hike",
+    "inbrief_2": "Gift Nifty Signals Gap-Up Opening",
+    "inbrief_3": "Top Economists See Bigger India",
+    "inbrief_4": "India VIX Falls Despite Decline",
+    "inbrief_1": "India-EU 12th Security Talks"
   },
   "big_story": {
-    "headline": "India's 7.9% GDP Growth Spark",
-    "subhead": "STRONG Q2 EXPANSION OF 7.9 PERCENT FUELS EXPECTATIONS OF AN RBI RATE HIKE IN DECEMBER",
+    "headline": "Nifty 50's Historic 2026 Turn",
+    "subhead": "INDIA'S BENCHMARK INDEX FLIPS POSITIVE AFTER ITS BEST MONTH IN OVER SIX YEARS AS Q2 GDP HITS 7.9%.",
     "paragraphs": [
-      "India's economy registered a robust growth rate of 7.9% in the July-September quarter of FY 2026-27, significantly beating forecasts as consumer spending remained resilient. The strong expansion puts the country in a rare global league, showcasing powerful domestic momentum despite global headwinds. However, this rapid pace of economic growth is reshaping expectations for monetary policy, with markets turning their focus directly toward the central bank.",
-      "The surge in economic activity has made room for a potential interest rate hike by the Reserve Bank of India during its upcoming December policy decision. In anticipation of tighter monetary conditions, commercial banks have already begun raising their lending rates ahead of the RBI meeting. The prospect of higher borrowing costs is creating fresh tension across financial markets as investors digest the trade-off between growth and liquidity.",
-      "As the Nifty 50 slipped 0.58% to 26,000.00 in today's morning trade, bulls are actively hedging their bets against rate hike risks and shifting market sentiment. While stellar GDP growth highlights India's fundamental economic strength, higher interest rates could increase debt servicing costs for businesses and consumers alike. Market participants will be closely watching the RBI's policy announcement to gauge whether rate hikes will be deployed to tame inflationary pressures."
+      "Indian markets have delivered a stunning turnaround as the Nifty 50 officially turned positive for 2026, capping off its best monthly performance in over six years. This blistering rally comes on the heels of surging economic data, with India's fiscal Q2 GDP expansion accelerating to an impressive 7.9 percent. Economists and market participants are taking note of these stronger fundamental drivers as full-year growth is projected to comfortably exceed 7.0 percent.",
+      "Despite recent profit-taking hitting domestic heavyweights like autos and realty as the Sensex shed 538 points ahead of upcoming policy decisions, the broader sentiment remains remarkably resilient. Top global observers, including US President Trump, have recently praised the nation's economic momentum. Even as the current account deficit widened to $19.2 billion in Q2 due to higher trade dynamics, the sheer velocity of domestic expansion has kept foreign and retail investor enthusiasm high.",
+      "For college investors watching the ticker, this milestone highlights the difference between short-term market wobbles and long-term economic trajectories. While near-term rate hike discussions and central bank meetings might cause intraday volatility, the macro foundation is stronger than ever. Keep an eye on upcoming monetary policy announcements and sector rotation as Dalal Street digests these stellar growth figures."
     ],
-    "pullbox": "India's Q2 GDP expansion of 7.9% showcases strong domestic demand, but rising lending rates ahead of the RBI decision signal that tighter monetary policy may soon test market momentum.",
+    "pullbox": "India's Nifty 50 turns positive for 2026 after a blockbuster month, supported by a 7.9% Q2 GDP surge that showcases unmatched economic resilience.",
     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
-      "alt": "Reserve Bank of India"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/IT7A2275_copy_%28cropped%29.jpg/3840px-IT7A2275_copy_%28cropped%29.jpg",
+      "alt": "National Stock Exchange of India"
     }
   },
   "explains": {
-    "title": "What is Central Bank Rate Hiking?",
+    "title": "What is the Nifty 50?",
     "paragraphs": [
-      "A central bank rate hike occurs when the monetary authority increases its benchmark policy interest rate to manage economic overheating and curb inflation. When a central bank raises rates, borrowing becomes more expensive across the entire banking system, which cools down excessive demand.",
-      "Commercial banks respond to policy rate hikes by raising their own lending and deposit rates for consumers and businesses. While higher interest rates help stabilize prices and prevent economic bubbles, they can also slow corporate expansion and increase borrowing costs for retail loans."
+      "The Nifty 50 is the flagship benchmark index of the National Stock Exchange of India, tracking the weighted average of 50 of the largest and most liquid Indian companies across various sectors.",
+      "When financial analysts say the Nifty has turned positive, it means the cumulative market capitalization and share prices of these top 50 giants have generated a net positive return for the specified calendar period."
     ]
   },
   "venture_vault": {
     "paragraphs": [
-      "Bengaluru-based rocket engine startup Astrobase has raised $75 million in a Series A funding round to build SpaceX-style reusable orbital rockets in India. The funding round was led by Peak XV Partners with participation from the Abu Dhabi Investment Authority (ADIA).",
-      "Astrobase plans to use the fresh capital to accelerate the development of its reusable launch vehicle technology and scale up rocket manufacturing capabilities. By pioneering reusable propulsion systems locally, the startup aims to drastically lower launch costs and position India as a competitive global hub for commercial space missions."
+      "Home loan startup Ambak has successfully raised $15 million in a fresh funding round led by prominent investors Z47 and Quona Capital. The capital injection will enable the company to scale its operations and expand its financial technology footprint beyond traditional home loans.",
+      "Backed by heavy hitters in the venture ecosystem, Ambak's latest raise underscores growing investor appetite for specialized lending platforms that cater to underserved credit markets in India."
     ]
   },
   "market_watch": {
     "indian": [
       {
         "name": "Sensex",
-        "value": "84,785.75 ▼ 0.28%",
+        "value": "84,483.08 ▼ 0.63%",
         "dir": "down",
-        "live": true
+        "session_date": "2026-12-01"
       },
       {
         "name": "Nifty 50",
-        "value": "26,000.00 ▼ 0.58%",
+        "value": "25,893.25 ▼ 0.98%",
         "dir": "down",
-        "live": true
+        "session_date": "2026-12-01"
       },
       {
         "name": "Nifty Bank",
-        "value": "64,364.50 ▼ 0.65%",
+        "value": "64,168.05 ▼ 0.96%",
         "dir": "down",
-        "live": true
+        "session_date": "2026-12-01"
       }
     ],
     "asian": [
       {
         "name": "Nikkei 225",
-        "value": "60,070.75 ▲ 2.32%",
+        "value": "60,355.85 ▲ 0.47%",
         "dir": "up",
-        "session_date": "2026-11-30"
+        "session_date": "2026-12-01"
       },
       {
         "name": "Hang Seng",
-        "value": "22,902.43 ▲ 0.92%",
-        "dir": "up",
-        "session_date": "2026-11-30"
+        "value": "22,800.89 ▼ 0.44%",
+        "dir": "down",
+        "session_date": "2026-12-01"
       },
       {
         "name": "Shanghai Comp.",
-        "value": "3,674.49 ▲ 1.89%",
-        "dir": "up",
-        "session_date": "2026-11-30"
+        "value": "3,653.22 ▼ 0.58%",
+        "dir": "down",
+        "session_date": "2026-12-01"
       }
     ],
     "european": [
       {
         "name": "FTSE 100",
-        "value": "10,695.16 ▼ 0.03%",
-        "dir": "down",
-        "session_date": "2026-11-30"
+        "value": "10,785.39 ▲ 0.84%",
+        "dir": "up",
+        "session_date": "2026-12-01"
       },
       {
         "name": "DAX",
-        "value": "25,373.68 ▼ 0.27%",
-        "dir": "down",
-        "session_date": "2026-11-30"
+        "value": "25,558.80 ▲ 0.73%",
+        "dir": "up",
+        "session_date": "2026-12-01"
       },
       {
         "name": "CAC 40",
-        "value": "8,150.11 ▼ 0.07%",
-        "dir": "down",
-        "session_date": "2026-11-30"
+        "value": "8,217.69 ▲ 0.83%",
+        "dir": "up",
+        "session_date": "2026-12-01"
       }
     ],
     "us": [
       {
         "name": "S&P 500",
-        "value": "7,344.73 ▲ 0.65%",
+        "value": "7,404.20 ▲ 0.81%",
         "dir": "up",
-        "session_date": "2026-11-30"
+        "session_date": "2026-12-01"
       },
       {
         "name": "Nasdaq",
-        "value": "24,479.21 ▲ 1.45%",
+        "value": "24,800.05 ▲ 1.31%",
         "dir": "up",
-        "session_date": "2026-11-30"
+        "session_date": "2026-12-01"
       },
       {
         "name": "Dow Jones",
-        "value": "50,823.73 ▲ 0.10%",
+        "value": "50,935.33 ▲ 0.22%",
         "dir": "up",
-        "session_date": "2026-11-30"
+        "session_date": "2026-12-01"
       }
     ],
     "global": [
@@ -139,38 +139,37 @@
       },
       {
         "name": "US 10Y Yield",
-        "value": "4.92% ▼ 1.3 bp",
-        "dir": "down",
-        "session_date": "2026-11-30"
+        "value": "5.05% ▲ 13.1 bp",
+        "dir": "up",
+        "session_date": "2026-12-01"
       }
     ],
     "losers": [
-      "Tata Consumer",
-      "Adani Ports",
-      "Dr. Reddy's"
+      "Bajaj Auto",
+      "Power Grid",
+      "Sun Pharma"
     ],
     "winners": [
-      "ICICI Bank",
-      "Eternal",
-      "NTPC"
+      "Tata Motors PV",
+      "Bharat Electronics",
+      "Tata Consumer"
     ],
-    "snapshot_strip": "Banks and Realty led as the Nifty fell 0.58%",
+    "snapshot_strip": "Media led; Auto and Realty lagged as the Nifty fell 0.98%",
     "date_label": "DEC 2026",
-    "close_label": "LIVE AS OF 9:58 AM IST",
-    "live": true,
+    "close_label": "CLOSE OF DEC 1",
     "session_date": "2026-12-01",
     "ipo_desk": [
       {
-        "name": "TMC Transformers",
-        "note": "Price band ₹611-642, opens Dec 4"
+        "name": "Matangi Rubber IPO",
+        "note": "8.93 times subscribed on Day 1"
       },
       {
-        "name": "Encube Ethicals",
-        "note": "₹2,830 crore offer opens Dec 3"
+        "name": "TMC Transformers IPO",
+        "note": "Price band set at ₹611-642 per share"
       },
       {
-        "name": "Foodlink F&B Holdings",
-        "note": "IPO subscribed 3.10 times"
+        "name": "Travelstack Tech IPO",
+        "note": "₹663 cr issue opens Dec 4"
       }
     ]
   },
@@ -251,12 +250,12 @@
       },
       {
         "name": "Brookfield REIT",
-        "price": "₹318.90",
-        "day": "▼ 0.03%",
-        "week": "▼ 0.36%",
-        "dir": "down",
+        "price": "₹319.78",
+        "day": "▲ 0.28%",
+        "week": "▼ 0.02%",
+        "dir": "up",
         "dir_week": "down",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       },
       {
         "name": "PowerGrid InvIT",
@@ -272,50 +271,50 @@
       {
         "name": "Nifty 50",
         "tag": "Large cap",
-        "level": "26,150.55",
-        "day": 2.12,
-        "week": 1.36,
-        "month": 15.21,
-        "day_txt": "▲ 2.12%",
-        "week_txt": "▲ 1.36%",
-        "month_txt": "▲ 15.21%",
-        "dir": "up",
+        "level": "25,893.25",
+        "day": -0.98,
+        "week": 2.14,
+        "month": 12.89,
+        "day_txt": "▼ 0.98%",
+        "week_txt": "▲ 2.14%",
+        "month_txt": "▲ 12.89%",
+        "dir": "down",
         "dir_week": "up",
         "dir_month": "up",
-        "session_date": "2026-11-30"
+        "session_date": "2026-12-01"
       },
       {
         "name": "Nifty Midcap 150",
         "tag": "Mid cap",
-        "level": "23,037.70",
-        "day": 1.7,
-        "week": 1.26,
-        "month": 9.37,
-        "day_txt": "▲ 1.70%",
-        "week_txt": "▲ 1.26%",
-        "month_txt": "▲ 9.37%",
-        "dir": "up",
+        "level": "22,945.15",
+        "day": -0.4,
+        "week": 1.79,
+        "month": 8.0,
+        "day_txt": "▼ 0.40%",
+        "week_txt": "▲ 1.79%",
+        "month_txt": "▲ 8.00%",
+        "dir": "down",
         "dir_week": "up",
         "dir_month": "up",
-        "session_date": "2026-11-30"
+        "session_date": "2026-12-01"
       },
       {
         "name": "Nifty Smallcap 250",
         "tag": "Small cap",
-        "level": "17,943.45",
-        "day": 0.64,
-        "week": 0.89,
-        "month": 5.62,
-        "day_txt": "▲ 0.64%",
-        "week_txt": "▲ 0.89%",
-        "month_txt": "▲ 5.62%",
+        "level": "18,098.95",
+        "day": 0.87,
+        "week": 2.47,
+        "month": 5.84,
+        "day_txt": "▲ 0.87%",
+        "week_txt": "▲ 2.47%",
+        "month_txt": "▲ 5.84%",
         "dir": "up",
         "dir_week": "up",
         "dir_month": "up",
-        "session_date": "2026-11-30"
+        "session_date": "2026-12-01"
       }
     ],
-    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"91.4\" width=\"22\" height=\"8.6\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"86.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+2.1</text><rect x=\"62.3\" y=\"94.5\" width=\"22\" height=\"5.5\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"89.5\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.4</text><rect x=\"90.3\" y=\"38.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"33.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+15.2</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"93.1\" width=\"22\" height=\"6.9\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"88.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.7</text><rect x=\"169.0\" y=\"94.9\" width=\"22\" height=\"5.1\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"89.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.3</text><rect x=\"197.0\" y=\"61.8\" width=\"22\" height=\"38.2\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"56.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+9.4</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"97.4\" width=\"22\" height=\"2.6\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"92.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.6</text><rect x=\"275.7\" y=\"96.4\" width=\"22\" height=\"3.6\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"91.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.9</text><rect x=\"303.7\" y=\"77.1\" width=\"22\" height=\"22.9\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"72.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+5.6</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
+    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"100.0\" width=\"22\" height=\"4.7\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"116.7\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.0</text><rect x=\"62.3\" y=\"89.7\" width=\"22\" height=\"10.3\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"84.7\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+2.1</text><rect x=\"90.3\" y=\"38.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"33.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+12.9</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"100.0\" width=\"22\" height=\"1.9\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"113.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.4</text><rect x=\"169.0\" y=\"91.4\" width=\"22\" height=\"8.6\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"86.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.8</text><rect x=\"197.0\" y=\"61.5\" width=\"22\" height=\"38.5\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"56.5\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+8.0</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"95.8\" width=\"22\" height=\"4.2\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"90.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.9</text><rect x=\"275.7\" y=\"88.1\" width=\"22\" height=\"11.9\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"83.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+2.5</text><rect x=\"303.7\" y=\"71.9\" width=\"22\" height=\"28.1\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"66.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+5.8</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
     "funds": [
       {
         "name": "ICICI Pru Large Cap",
@@ -350,256 +349,224 @@
       {
         "name": "Parag Parikh Flexi Cap",
         "cat": "Flexi cap",
-        "nav": "₹95.86",
-        "day": "▼ 0.67%",
-        "week": "▲ 1.23%",
-        "dir": "down",
+        "nav": "₹97.79",
+        "day": "▲ 2.01%",
+        "week": "▲ 2.44%",
+        "dir": "up",
         "dir_week": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       }
     ],
-    "date_label": "NOV 2026",
-    "close_label": "CLOSE OF NOV 30",
-    "session_date": "2026-11-30",
-    "nav_label": "NAVS AS OF NOV 27"
+    "date_label": "DEC 2026",
+    "close_label": "CLOSE OF DEC 1",
+    "session_date": "2026-12-01",
+    "nav_label": "NAVS AS OF NOV 30"
   },
   "daily_brief": {
     "story_1": {
-      "kicker": "Corporate Deals | M&A",
-      "headline": "BAT Exits ITC Hotels in ₹2,340 Crore Block Deal",
+      "kicker": "India | Market Open",
+      "headline": "Gift Nifty Signals Gap-Up Opening for Sensex, Nifty",
       "paragraphs": [
-        "British American Tobacco has fully exited ITC Hotels by offloading its remaining 6.3% stake through a pre-market block deal. The transaction, valued at ₹2,340 crore, marks the end of the foreign investor's direct equity holding in the Indian hospitality firm. Institutional demand was reported to be strong during the market placement.",
-        "The complete divestment resolves lingering market questions regarding BAT's long-term holding strategy. The exit transfers equity ownership to broader market participants as ITC Hotels expands its footprint."
+        "Early morning indicators point toward a positive start for domestic indices following a recent bout of profit-taking across the broader market. Gift Nifty trends suggest a gap-up opening for both the Sensex and the Nifty, offering relief to investors tracking near-term momentum.",
+        "Market participants are closely evaluating how key sectors react at the open after media stocks led gains while auto and realty lagged during the previous session."
       ],
       "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/ITCHL_Green_Centre.jpg/3840px-ITCHL_Green_Centre.jpg",
-        "alt": "ITC Hotels"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+        "alt": "Reserve Bank of India"
       }
     },
     "story_2": {
-      "kicker": "Trade Policy | Agriculture",
-      "headline": "India Imposes Immediate Ban on Sugar Exports",
+      "kicker": "Global | Monetary Policy",
+      "headline": "Top Economists See Bigger India Rate Hike on GDP, Inflation",
       "paragraphs": [
-        "The Indian government has banned sugar exports with immediate effect until September 2026 to safeguard domestic supplies and keep consumer prices stable. The export embargo applies across all categories of sugar shipments out of Indian ports.",
-        "The policy intervention aims to preserve adequate domestic reserves ahead of upcoming festive demand. Global commodity markets are currently recalibrating to account for the sudden disruption in Indian trade supplies."
+        "Prominent economists are anticipating a more aggressive monetary tightening path from the central bank following recent economic expansion data. With GDP growth quickening to 7.9% and inflation pressures persisting, expectations for upcoming policy rate adjustments have shifted upwards.",
+        "The anticipated policy moves come as authorities balance robust fundamental growth against broader macroeconomic stability concerns, keeping fixed-income traders on high alert ahead of the meeting."
       ]
     },
     "story_3": {
-      "kicker": "Startup Funding | Spacetech",
-      "headline": "Astrobase Bags $75M for Reusable Rockets",
+      "kicker": "India | Volatility",
+      "headline": "India VIX Falls Despite Decline",
       "paragraphs": [
-        "Bengaluru-based space technology startup Astrobase has raised $75 million in a Series A funding round co-led by Peak XV Partners and the Abu Dhabi Investment Authority. The fresh capital will be used to develop SpaceX-style reusable rocket engines and launch vehicles in India. The fundraise highlights accelerating investor interest in Indian private aerospace ventures."
+        "The India VIX declined 2.49% to settle at 15.75 even as headline stock indices experienced selling pressure ahead of the upcoming Reserve Bank of India monetary policy meeting, reflecting subdued near-term panic among market participants."
       ]
     },
     "also_today": {
       "items": [
-        "RBI issues final guidelines for 'on tap' licensing of urban co-operative banks.",
-        "Commercial banks raise lending rates ahead of RBI's December monetary policy decision.",
-        "Siemens Energy India shares rise 6% after reporting strong Q4 FY26 profit growth.",
-        "AI manufacturing startup Ripik.ai secures $14 million in Series B round led by Gaja Capital."
+        "India's current account deficit widened to $19.2 billion in the September quarter on a higher trade deficit.",
+        "British American Tobacco exited ITC Hotels through a ₹2,340-crore block deal stake sale.",
+        "Indian startup funding rebounded 26% to $857 million during the month of November.",
+        "Government launched the National Strategic Trade Command Centre to boost international trade governance."
       ]
     }
   },
   "geopolitics": {
-    "kicker": "India x US | Trade",
-    "headline": "India and US Resume Trade Talks as Tariff Threat Looms",
+    "kicker": "India x EU | Strategic Ties",
+    "headline": "India and EU Hold 12th Foreign Policy & Security Talks",
     "paragraphs": [
-      "India and the United States have officially resumed bilateral trade negotiations amid high stakes and looming tariff threats. Official negotiators from both sides returned to the bargaining table to address trade frictions, market access, and tariff structures affecting critical export sectors. The resumption of talks comes at a crucial moment for Indian exporters seeking regulatory certainty and tariff predictability in their largest export destination.",
-      "The outcome of the revived negotiations remains uncertain as both nations work to protect domestic industry interests while averting trade disruptions. Strategic tensions over potential import duties have kept Indian markets on alert, making trade stability with Washington a priority for corporate planners. A successful breakthrough in these talks will be vital for preserving export growth and stabilizing cross-border investment flows."
+      "India and the European Union convened the 12th round of foreign policy and security talks on December 1, 2026. The high-level dialogue focused on bolstering strategic security, foreign policy cooperation, and expanding regional diplomatic alignment. The engagement underscores India's active trade diplomacy boom aimed at diversifying global strategic partnerships.",
+      "For financial markets and businesses, closer alignment between New Delhi and Brussels offers enhanced security for cross-border investments and supply chain resilience. As global trade dynamics shift, these bilateral talks provide essential political backing for ongoing trade and economic integration efforts between India and Europe."
     ],
     "world_60": [
-      "Global markets rally as Nvidia faces US Congressional scrutiny over AI chip exports.",
-      "Oil prices settle mixed as global traders assess OPEC+ decisions and supply outlooks.",
-      "Gold slips below $3,650 as market expectations for US Fed tightening persist.",
-      "TSX futures climb as commodity prices rise ahead of Canada GDP data.",
-      "Industrial AI startup Ripik.ai secures $14 million in Series B round led by Gaja Capital."
+      "Oil futures rise as persistent Middle East tensions drive supply risk premiums across energy markets.",
+      "Eurozone inflation cools quicker than expected, fueling expectations of central bank policy shifts.",
+      "Nasdaq 100 futures gain 200 points as Wall Street tech stocks attempt a recovery after November losses.",
+      "Gold prices ease as a firm US dollar and Federal Reserve rate-hike bets weigh on bullion demand.",
+      "Canadian dollar steadies against the US greenback as rising crude oil prices lend support."
     ],
     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/US-TradeRepresentative-Seal.svg/960px-US-TradeRepresentative-Seal.svg.png",
-      "alt": "United States Trade Representative"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/3840px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+      "alt": "New Delhi"
     }
   },
   "more": {
     "big_story": [
       {
-        "headline": "BAT Exits ITC Hotels via ₹2,367 Crore Block Deal",
-        "text": "British American Tobacco (BAT) has exited ITC Hotels by selling its stake through a pre-market block deal worth ₹2,367 crore. The transaction marks the complete exit of the foreign investor from the Indian hospitality company. The successful sale highlights strong institutional appetite for premium Indian hospitality assets.",
-        "source": "Business Standard",
-        "published": "30 Nov 21:13 IST"
+        "headline": "Current Account Deficit Widens to $19.2 Billion in Q2",
+        "text": "India's current account deficit expanded to $19.2 billion in the second quarter, driven primarily by a higher trade deficit and increased primary income outgo. The widening deficit highlights persistent pressures on external balances despite solid domestic growth. For India, keeping trade gaps manageable remains key to currency stability.",
+        "source": "ET Government",
+        "published": "01 Dec 22:22 IST"
       },
       {
-        "headline": "RBI: UPI Dominates 87% of Payments, Cheques Process ₹38 Lakh Cr",
-        "text": "The Reserve Bank of India reported that UPI handled 87% of payment transactions in H1 2026, demonstrating rapid digital adoption. However, traditional paper cheques still moved ₹38 lakh crore during the same period. The data highlights India's dual financial landscape, where retail users embrace instant payments while institutions rely on cheques for high-value transfers.",
-        "source": "The Policy Edge",
-        "published": "01 Dec 09:50 IST"
+        "headline": "CDSL Consolidated Profit Rises 47% to ₹117.67 Crore",
+        "text": "Central Depository Services (India) Limited reported a 47% increase in consolidated profit to ₹117.67 crore for the first quarter of FY26. The surge reflects growing retail investor participation in Indian capital markets. This growth underlines the expanding digital footprint and trading activity across the country.",
+        "source": "scanx.trade",
+        "published": "01 Dec 05:32 IST"
       }
     ],
     "venture_vault": [
       {
-        "headline": "Razor Capital Raises $75 Million Fund for Growth-Stage Startups",
-        "text": "Venture firm Razor Capital has raised a $75 million second fund dedicated to backing growth-stage startups in India. The fresh capital infusion will support maturing companies looking to scale their operations across key sectors. The fund closure reflects growing investor confidence in India's venture capital ecosystem.",
-        "source": "Dealroom",
-        "published": "30 Nov 19:12 IST"
+        "headline": "NeuralGarage Secures $3 Million in Series A Funding",
+        "text": "NeuralGarage raised $3 million in Series A funding to expand its AI video models across global entertainment studios. The startup's technology enables automated lip-syncing and video localization. The deal highlights growing investor demand for Indian deep-tech ventures competing in global artificial intelligence markets.",
+        "source": "Indian Startup Times",
+        "published": "01 Dec 22:43 IST"
       },
       {
-        "headline": "Bengaluru Startup Secures $75 Million to Build Reusable Rockets",
-        "text": "A Bengaluru-based spacetech startup has raised $75 million to develop reusable launch vehicles for space missions. The funding will accelerate research and prototype testing, positioning India's private aerospace sector alongside global innovators. This capital injection underscores expanding private sector participation in India's space economy.",
-        "source": "The Times of India",
-        "published": "30 Nov 12:42 IST"
+        "headline": "TMC Transformers Sets Price Band at Rs 611-642 for Dec 4 IPO",
+        "text": "TMC Transformers has announced its IPO price band of Rs 611 to Rs 642 per share, with the issue set to open on December 4. The capital raised will support expansion plans within India's growing power equipment sector. The offer demonstrates sustained retail and institutional interest in industrial sector public listings.",
+        "source": "Rediff Money",
+        "published": "01 Dec 15:40 IST"
       }
     ],
     "geopolitics": [
       {
-        "headline": "India-Canada Trade Deal Advances with $50 Billion Target by 2030",
-        "text": "Bilateral trade negotiations between India and Canada have advanced, establishing an ambitious trade target of $50 billion by 2030. The proposed agreement aims to facilitate commercial movement, reduce trade barriers, and boost bilateral investments. Expanding economic ties with Canada will help India diversify its international supply chains and strengthen market access in North America.",
-        "source": "BusinessLine",
-        "published": "30 Nov 12:52 IST"
+        "headline": "Russia's Sergey Lavrov Calls for Closer Ties With India",
+        "text": "Russian Foreign Minister Sergey Lavrov emphasized expanding interregional cooperation with India and Southeast Asian nations during a meeting in Moscow. The focus on regional ties seeks to deepen trade links beyond capital-to-capital diplomacy. For India, such engagements help maintain diversified economic partnerships across Eurasia.",
+        "source": "Министерство иностранных дел России",
+        "published": "01 Dec 20:48 IST"
       },
       {
-        "headline": "India and EU to Sign Free Trade Agreement in Brussels on 16 December",
-        "text": "India and the European Union are set to sign a comprehensive Free Trade Agreement in Brussels on 16 December. The agreement promises to reduce tariffs and establish closer economic integration between both markets. Securing this accord will enhance trade opportunities for Indian businesses and mark a major milestone in India's European diplomatic strategy.",
-        "source": "Industry Odisha",
-        "published": "01 Dec 03:30 IST"
+        "headline": "Unlocking India's Foreign Trade Agreement Potential",
+        "text": "Analysis highlights the urgent need for India to optimize its foreign trade agreements to boost manufacturing and export competitiveness. Streamlining trade policies and reducing non-tariff barriers remain central to maximizing these trade deals. For India, leveraging FTAs effectively is essential to integrating deeper into global supply chains.",
+        "source": "Drishti IAS",
+        "published": "01 Dec 17:44 IST"
       }
     ]
   },
   "sources": {
     "big_story": [
       {
-        "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-        "source": "CNBC"
-      },
-      {
-        "title": "India's GDP growth beats forecasts as consumers keep spending",
+        "title": "India's Nifty 50 turns positive for 2026 after best month in over six years",
         "source": "Reuters"
       },
       {
-        "title": "India’s 7.9% GDP Growth Puts It in a Rare Global League",
-        "source": "Open Magazine"
-      },
-      {
-        "title": "India’s economy registers growth of 7.9% in July-September quarter of FY 2026-27",
-        "source": "News On AIR"
-      },
-      {
-        "title": "Banks raise lending rates ahead of RBI's December policy decision",
-        "source": "bfsi.economictimes.indiatimes.com"
+        "title": "India’s fiscal Q2 GDP expansion quickens to 7.9%; full-year growth to exceed 7.0%",
+        "source": "ICIS"
       }
     ],
     "venture_vault": [
       {
-        "title": "India: Spacetech startup Astrobase raises $75m funding led by Peak XV Partners",
+        "title": "India: Home loan startup Ambak raises $15m funding led by Z47, Quona",
         "source": "DealStreetAsia"
       },
       {
-        "title": "Indian Rocket Engine Startup Astrobase Raises $75M Series A",
-        "source": "Wowtale"
-      },
-      {
-        "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Astrobase raises $75 million in Series A led by Peak XV, ADIA to build reusable rockets in India",
-        "source": "Moneycontrol.com"
+        "title": "Ambak Raises $15 Million From Z47 and Quona Capital to Expand Beyond Home Loans",
+        "source": "https://ascendants.in/"
       }
     ],
     "daily_brief_1": [
       {
-        "title": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
-        "source": "The Economic Times"
-      },
-      {
-        "title": "ITC Hotels block deal: British American Tobacco exits company, sells entire remaining 6.3% stake for ₹2,340 crore",
-        "source": "Upstox"
+        "title": "Gift Nifty Signals Gap-Up Opening for Sensex, Nifty",
+        "source": "HDFC Sky"
       }
     ],
     "daily_brief_2": [
       {
-        "title": "India bans sugar exports with immediate effect until September 2026",
-        "source": "DD News"
+        "title": "Top Economists See Bigger India Rate Hike on GDP, Inflation",
+        "source": "Bloomberg.com"
       }
     ],
     "daily_brief_3": [
       {
-        "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "India's Astrobase raises $75 million in Series A round with Abu Dhabi Investment Authority participation",
-        "source": "jawlah.co"
-      },
-      {
-        "title": "Astrobase raises $75 million in Series A led by Peak XV, ADIA to build reusable rockets in India",
+        "title": "INDIA VIX Stock Price, India VIX Market Indices, India VIX Price, Stock Performance & Comparison",
         "source": "Moneycontrol.com"
       }
     ],
     "also_today": [
       {
-        "title": "RBI Issues Final Guidelines for 'On Tap' Licensing of Urban Co-operative Banks",
-        "source": "FF News"
+        "title": "India VIX Falls 2.49% to 15.75 Despite Stock Market Decline Ahead of RBI Monetary Policy Meeting",
+        "source": "Kotak Neo"
       },
       {
-        "title": "Banks raise lending rates ahead of RBI's December policy decision",
-        "source": "bfsi.economictimes.indiatimes.com"
+        "title": "India's current account deficit at $19.2 bn in Sept quarter: RBI data",
+        "source": "Business Standard"
       },
       {
-        "title": "Siemens Energy India Q4 FY26 results: Shares surge 6% on robust profit growth",
-        "source": "Alice Blue"
+        "title": "British American Tobacco exits ITC Hotels with ₹2,340-crore stake sale",
+        "source": "Fortune India"
       },
       {
-        "title": "Ripik.ai Raises $14 Mn In Series B Funding Led By Gaja Capital",
-        "source": "BW Disrupt"
+        "title": "Indian startup funding rebounds 26% to $857 Mn in November",
+        "source": "Entrackr"
       },
       {
-        "title": "Ripik.ai Raises $14 Million in Series B Round Led by Gaja Capital",
-        "source": "https://ascendants.in/"
+        "title": "Govt launches National Strategic Trade Command Centre to boost governance of India’s international trade ecosystem",
+        "source": "News On AIR"
       }
     ],
     "geopolitics": [
       {
-        "title": "High stakes! India, US resume trade talks as tariff threat looms",
-        "source": "The Economic Times"
+        "title": "India, EU hold 12th round of foreign policy and security talks",
+        "source": "News On AIR"
+      },
+      {
+        "title": "India’s Trade Diplomacy Boom: Diversifying for Global Dominance",
+        "source": "DD News"
       }
     ],
     "world_60": [
       {
-        "title": "Global Markets Rally as Nvidia Faces Congressional Scrutiny Over AI Chip Exports",
-        "source": "FF News"
-      },
-      {
-        "title": "Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook",
+        "title": "Oil Futures Rise as Middle East Tensions Persist",
         "source": "WSJ"
       },
       {
-        "title": "Gold slips below $3,650, silver weakens as Fed tightening expectations persist - Kitco AM Report",
-        "source": "Kitco"
+        "title": "Eurozone Inflation Cools Quicker Than Expected",
+        "source": "WSJ"
       },
       {
-        "title": "TSX futures climb as metal, oil prices gain; domestic GDP data eyed",
+        "title": "Nasdaq 100 futures rise 200 points: 5 things to know before Wall Street opens",
+        "source": "TradingView"
+      },
+      {
+        "title": "Gold eases as firm dollar, Fed-hike bets weigh",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Canadian dollar steadies against US counterpart as oil prices jump",
         "source": "Reuters"
-      },
-      {
-        "title": "Ripik.ai Raises $14 Mn In Series B Funding Led By Gaja Capital",
-        "source": "BW Disrupt"
       }
     ],
     "ipo_desk": [
       {
-        "title": "TMC Transformers IPO: Price band set at ₹611-642 per share; issue opens on December 4",
-        "source": "CNBC TV18"
+        "title": "Matangi Rubber IPO: 8.93 Times Subscribed on Day 1; Check Price Band, GMP, Financials and Key Dates",
+        "source": "India Infoline"
       },
       {
-        "title": "TMC Transformers IPO Opens Dec 4: Price Band Rs 611-642",
-        "source": "Rediff Money"
-      },
-      {
-        "title": "Encube Ethicals IPO to Open on 3 December with ₹2,830 Crore Offer; Check Price Band, Lot Size and Key Dates",
+        "title": "TMC Transformers IPO Price Band Announced at ₹611-642 per Share for ₹550-Crore Issue; Subscription Opens 4 December",
         "source": "Kotak Neo"
       },
       {
-        "title": "Foodlink F&B Holdings (India) IPO Subscription Status Day 3: Issue Subscribed 3.10 Times",
-        "source": "HDFC Sky"
+        "title": "Travelstack Tech to float ₹663 cr IPO on Dec 4, sets price band at ₹166-175",
+        "source": "Business Standard"
       }
     ],
     "market_data": "Yahoo Finance (computed, session 2026-12-01)",
