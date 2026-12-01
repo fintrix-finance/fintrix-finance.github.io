@@ -1,204 +1,253 @@
 {
-  "updated_ist": "2026-11-30",
-  "lite": true,
-  "lite_note": "Lite issue. FINTRIX's AI writing pipeline was unavailable today, so instead of risking unverified text this issue carries only numbers retrieved from live market feeds and the day's real headlines with direct links. No story text was generated.",
+  "updated_ist": "2026-12-01",
+  "cover": {
+    "big_story_teaser": "India's Q2 GDP jumps 7.9%, fueling rate hike fears and commercial rate hikes.",
+    "venture_teaser": "Spacetech startup Astrobase secures $75M Series A for reusable rockets.",
+    "market_watch_teaser": "LIVE AS OF 9:58 AM IST: Nifty 50 26,000.00 ▼ 0.58%",
+    "daily_brief_teaser": "BAT exits ITC Hotels, India halts sugar exports, and Astrobase secures $75M.",
+    "inbrief_2": "BAT exits ITC Hotels stake",
+    "inbrief_3": "Immediate ban on sugar exports",
+    "inbrief_4": "Astrobase raises $75M Series A",
+    "inbrief_1": "India-US Trade Talks Resume"
+  },
+  "big_story": {
+    "headline": "India's 7.9% GDP Growth Spark",
+    "subhead": "STRONG Q2 EXPANSION OF 7.9 PERCENT FUELS EXPECTATIONS OF AN RBI RATE HIKE IN DECEMBER",
+    "paragraphs": [
+      "India's economy registered a robust growth rate of 7.9% in the July-September quarter of FY 2026-27, significantly beating forecasts as consumer spending remained resilient. The strong expansion puts the country in a rare global league, showcasing powerful domestic momentum despite global headwinds. However, this rapid pace of economic growth is reshaping expectations for monetary policy, with markets turning their focus directly toward the central bank.",
+      "The surge in economic activity has made room for a potential interest rate hike by the Reserve Bank of India during its upcoming December policy decision. In anticipation of tighter monetary conditions, commercial banks have already begun raising their lending rates ahead of the RBI meeting. The prospect of higher borrowing costs is creating fresh tension across financial markets as investors digest the trade-off between growth and liquidity.",
+      "As the Nifty 50 slipped 0.58% to 26,000.00 in today's morning trade, bulls are actively hedging their bets against rate hike risks and shifting market sentiment. While stellar GDP growth highlights India's fundamental economic strength, higher interest rates could increase debt servicing costs for businesses and consumers alike. Market participants will be closely watching the RBI's policy announcement to gauge whether rate hikes will be deployed to tame inflationary pressures."
+    ],
+    "pullbox": "India's Q2 GDP expansion of 7.9% showcases strong domestic demand, but rising lending rates ahead of the RBI decision signal that tighter monetary policy may soon test market momentum.",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+      "alt": "Reserve Bank of India"
+    }
+  },
+  "explains": {
+    "title": "What is Central Bank Rate Hiking?",
+    "paragraphs": [
+      "A central bank rate hike occurs when the monetary authority increases its benchmark policy interest rate to manage economic overheating and curb inflation. When a central bank raises rates, borrowing becomes more expensive across the entire banking system, which cools down excessive demand.",
+      "Commercial banks respond to policy rate hikes by raising their own lending and deposit rates for consumers and businesses. While higher interest rates help stabilize prices and prevent economic bubbles, they can also slow corporate expansion and increase borrowing costs for retail loans."
+    ]
+  },
+  "venture_vault": {
+    "paragraphs": [
+      "Bengaluru-based rocket engine startup Astrobase has raised $75 million in a Series A funding round to build SpaceX-style reusable orbital rockets in India. The funding round was led by Peak XV Partners with participation from the Abu Dhabi Investment Authority (ADIA).",
+      "Astrobase plans to use the fresh capital to accelerate the development of its reusable launch vehicle technology and scale up rocket manufacturing capabilities. By pioneering reusable propulsion systems locally, the startup aims to drastically lower launch costs and position India as a competitive global hub for commercial space missions."
+    ]
+  },
   "market_watch": {
     "indian": [
       {
         "name": "Sensex",
-        "value": "84,186.61 ▲ 1.02%",
-        "dir": "up",
+        "value": "84,785.75 ▼ 0.28%",
+        "dir": "down",
         "live": true
       },
       {
         "name": "Nifty 50",
-        "value": "25,812.00 ▲ 0.80%",
-        "dir": "up",
+        "value": "26,000.00 ▼ 0.58%",
+        "dir": "down",
         "live": true
       },
       {
         "name": "Nifty Bank",
-        "value": "63,863.55 ▲ 1.30%",
-        "dir": "up",
+        "value": "64,364.50 ▼ 0.65%",
+        "dir": "down",
         "live": true
       }
     ],
     "asian": [
       {
         "name": "Nikkei 225",
-        "value": "58,711.11 ▲ 2.11%",
+        "value": "60,070.75 ▲ 2.32%",
         "dir": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       },
       {
         "name": "Hang Seng",
-        "value": "22,694.77 ▲ 2.11%",
+        "value": "22,902.43 ▲ 0.92%",
         "dir": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       },
       {
         "name": "Shanghai Comp.",
-        "value": "3,606.49 ▲ 3.73%",
+        "value": "3,674.49 ▲ 1.89%",
         "dir": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       }
     ],
     "european": [
       {
         "name": "FTSE 100",
-        "value": "10,698.81 ▲ 0.84%",
-        "dir": "up",
-        "session_date": "2026-11-27"
+        "value": "10,695.16 ▼ 0.03%",
+        "dir": "down",
+        "session_date": "2026-11-30"
       },
       {
         "name": "DAX",
-        "value": "25,441.24 ▲ 0.90%",
-        "dir": "up",
-        "session_date": "2026-11-27"
+        "value": "25,373.68 ▼ 0.27%",
+        "dir": "down",
+        "session_date": "2026-11-30"
       },
       {
         "name": "CAC 40",
-        "value": "8,156.09 ▲ 0.58%",
-        "dir": "up",
-        "session_date": "2026-11-27"
+        "value": "8,150.11 ▼ 0.07%",
+        "dir": "down",
+        "session_date": "2026-11-30"
       }
     ],
     "us": [
       {
         "name": "S&P 500",
-        "value": "7,297.49 ▲ 1.60%",
+        "value": "7,344.73 ▲ 0.65%",
         "dir": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       },
       {
         "name": "Nasdaq",
-        "value": "24,129.50 ▲ 2.31%",
+        "value": "24,479.21 ▲ 1.45%",
         "dir": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       },
       {
         "name": "Dow Jones",
-        "value": "50,774.94 ▲ 1.18%",
+        "value": "50,823.73 ▲ 0.10%",
         "dir": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       }
     ],
     "global": [
       {
         "name": "Dollar Index",
-        "value": "104.01 ▲ 0.33%",
+        "value": "104.39 ▲ 0.37%",
         "dir": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       },
       {
         "name": "Brent Crude",
-        "value": "$95.44/bbl",
+        "value": "$95.66/bbl",
         "dir": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       },
       {
         "name": "Gold",
-        "value": "$3,640/oz",
+        "value": "$3,666/oz",
         "dir": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       },
       {
         "name": "US 10Y Yield",
-        "value": "4.94% ▲ 8.8 bp",
-        "dir": "up",
-        "session_date": "2026-11-27"
+        "value": "4.92% ▼ 1.3 bp",
+        "dir": "down",
+        "session_date": "2026-11-30"
       }
     ],
     "losers": [
-      "Shriram Finance",
-      "Bajaj Auto",
-      "HCLTech"
+      "Tata Consumer",
+      "Adani Ports",
+      "Dr. Reddy's"
     ],
     "winners": [
-      "Bharat Electronics",
-      "JSW Steel",
-      "Titan"
+      "ICICI Bank",
+      "Eternal",
+      "NTPC"
     ],
-    "snapshot_strip": "Metal and Energy led; IT and Auto lagged as the Nifty rose 0.80%",
-    "date_label": "NOV 2026",
+    "snapshot_strip": "Banks and Realty led as the Nifty fell 0.58%",
+    "date_label": "DEC 2026",
     "close_label": "LIVE AS OF 9:58 AM IST",
     "live": true,
-    "session_date": "2026-11-30"
+    "session_date": "2026-12-01",
+    "ipo_desk": [
+      {
+        "name": "TMC Transformers",
+        "note": "Price band ₹611-642, opens Dec 4"
+      },
+      {
+        "name": "Encube Ethicals",
+        "note": "₹2,830 crore offer opens Dec 3"
+      },
+      {
+        "name": "Foodlink F&B Holdings",
+        "note": "IPO subscribed 3.10 times"
+      }
+    ]
   },
   "data_desk": {
     "commodities": [
       {
         "name": "Gold",
         "unit": "$/oz",
-        "price": "3,640",
-        "day": "▲ 2.94%",
-        "week": "▼ 1.25%",
+        "price": "3,666",
+        "day": "▲ 0.72%",
+        "week": "▲ 4.28%",
         "dir": "up",
-        "dir_week": "down",
-        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,3.8 8.3,4.4 12.4,4.1 16.6,7.4 20.7,9.2 24.8,8.1 29.0,6.8 33.1,7.7 37.2,8.4 41.4,13.2 45.5,10.6 49.7,11.7 53.8,6.9 57.9,5.4 62.1,6.8 66.2,5.4 70.3,8.4 74.5,9.5 78.6,13.7 82.8,13.6 86.9,14.8 91.0,14.4 95.2,18.8 99.3,20.9 103.4,27.0 107.6,22.1 111.7,25.3 115.9,26.3 120.0,22.5\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"22.5\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
-        "session_date": "2026-11-27"
+        "dir_week": "up",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,3.7 8.3,3.4 12.4,6.7 16.6,8.7 20.7,7.5 24.8,6.2 29.0,7.0 33.1,7.8 37.2,12.7 41.4,10.1 45.5,11.2 49.7,6.2 53.8,4.7 57.9,6.2 62.1,4.7 66.2,7.8 70.3,8.9 74.5,13.2 78.6,13.2 82.8,14.4 86.9,14.0 91.0,18.6 95.2,20.7 99.3,27.0 103.4,21.9 107.6,25.3 111.7,26.2 115.9,22.4 120.0,21.4\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"21.4\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-11-30"
       },
       {
         "name": "Silver",
         "unit": "$/oz",
-        "price": "43.17",
-        "day": "▲ 7.78%",
-        "week": "▼ 2.60%",
-        "dir": "up",
-        "dir_week": "down",
-        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,4.0 4.1,4.0 8.3,3.0 12.4,3.4 16.6,7.0 20.7,8.4 24.8,7.9 29.0,7.6 33.1,8.8 37.2,10.5 41.4,14.7 45.5,12.5 49.7,14.0 53.8,10.6 57.9,10.4 62.1,11.0 66.2,10.0 70.3,12.0 74.5,10.9 78.6,13.5 82.8,14.8 86.9,17.8 91.0,17.2 95.2,20.3 99.3,21.2 103.4,25.7 107.6,22.8 111.7,26.0 115.9,27.0 120.0,22.8\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"22.8\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
-        "session_date": "2026-11-27"
+        "price": "42.92",
+        "day": "▼ 0.58%",
+        "week": "▲ 4.59%",
+        "dir": "down",
+        "dir_week": "up",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,4.0 4.1,3.0 8.3,3.4 12.4,7.0 16.6,8.4 20.7,7.9 24.8,7.6 29.0,8.8 33.1,10.5 37.2,14.7 41.4,12.5 45.5,14.0 49.7,10.6 53.8,10.4 57.9,11.0 62.1,10.0 66.2,12.0 70.3,10.9 74.5,13.5 78.6,14.8 82.8,17.8 86.9,17.2 91.0,20.3 95.2,21.2 99.3,25.7 103.4,22.8 107.6,26.0 111.7,27.0 115.9,22.8 120.0,23.1\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"23.1\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-11-30"
       },
       {
         "name": "Brent Crude",
         "unit": "$/bbl",
-        "price": "95.44",
-        "day": "▲ 0.88%",
-        "week": "▲ 3.76%",
+        "price": "95.66",
+        "day": "▲ 0.23%",
+        "week": "▲ 3.34%",
         "dir": "up",
         "dir_week": "up",
-        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,9.6 4.1,9.9 8.3,10.5 12.4,10.5 16.6,6.8 20.7,3.8 24.8,4.6 29.0,6.2 33.1,5.0 37.2,5.3 41.4,3.0 45.5,13.9 49.7,14.9 53.8,22.5 57.9,19.4 62.1,19.4 66.2,24.3 70.3,25.2 74.5,24.1 78.6,21.5 82.8,21.5 86.9,24.4 91.0,23.8 95.2,24.8 99.3,24.8 103.4,24.3 107.6,27.0 111.7,25.3 115.9,22.6 120.0,21.8\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"21.8\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
-        "session_date": "2026-11-27"
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,9.9 4.1,10.5 8.3,10.5 12.4,6.8 16.6,3.8 20.7,4.6 24.8,6.2 29.0,5.0 33.1,5.3 37.2,3.0 41.4,13.9 45.5,14.9 49.7,22.5 53.8,19.4 57.9,19.4 62.1,24.3 66.2,25.2 70.3,24.1 74.5,21.5 78.6,21.5 82.8,24.4 86.9,23.8 91.0,24.8 95.2,24.8 99.3,24.3 103.4,27.0 107.6,25.3 111.7,22.6 115.9,21.8 120.0,21.7\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"21.7\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-11-30"
       },
       {
         "name": "WTI Crude",
         "unit": "$/bbl",
-        "price": "83.08",
-        "day": "▼ 0.72%",
-        "week": "▼ 0.16%",
+        "price": "82.40",
+        "day": "▼ 0.82%",
+        "week": "▼ 1.88%",
         "dir": "down",
         "dir_week": "down",
-        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,5.7 4.1,3.5 8.3,5.3 12.4,10.0 16.6,7.7 20.7,3.9 24.8,5.4 29.0,7.2 33.1,4.3 37.2,5.1 41.4,3.0 45.5,10.7 49.7,11.0 53.8,19.0 57.9,16.6 62.1,16.3 66.2,20.3 70.3,21.1 74.5,20.6 78.6,18.4 82.8,18.6 86.9,21.4 91.0,21.1 95.2,23.9 99.3,24.0 103.4,23.2 107.6,27.0 111.7,25.1 115.9,23.5 120.0,24.1\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"24.1\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
-        "session_date": "2026-11-27"
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.5 4.1,5.3 8.3,10.0 12.4,7.7 16.6,3.9 20.7,5.4 24.8,7.2 29.0,4.3 33.1,5.1 37.2,3.0 41.4,10.7 45.5,11.0 49.7,19.0 53.8,16.6 57.9,16.3 62.1,20.3 66.2,21.1 70.3,20.6 74.5,18.4 78.6,18.6 82.8,21.4 86.9,21.1 91.0,23.9 95.2,24.0 99.3,23.2 103.4,27.0 107.6,25.1 111.7,23.5 115.9,24.1 120.0,24.8\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"24.8\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-11-30"
       }
     ],
     "alternatives": [
       {
         "name": "Embassy REIT",
-        "price": "₹424.46",
-        "day": "▲ 0.45%",
-        "week": "▲ 1.06%",
-        "dir": "up",
-        "dir_week": "up",
-        "session_date": "2026-11-27"
+        "price": "₹420.12",
+        "day": "▼ 1.02%",
+        "week": "▼ 0.45%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-11-30"
       },
       {
         "name": "Nexus Select REIT",
-        "price": "₹162.57",
-        "day": "▲ 0.58%",
-        "week": "▲ 1.61%",
-        "dir": "up",
-        "dir_week": "up",
-        "session_date": "2026-11-27"
+        "price": "₹159.59",
+        "day": "▼ 1.83%",
+        "week": "▼ 1.95%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-11-30"
       },
       {
         "name": "Mindspace REIT",
-        "price": "₹496.99",
-        "day": "▲ 0.04%",
-        "week": "▼ 0.21%",
-        "dir": "up",
+        "price": "₹493.30",
+        "day": "▼ 0.74%",
+        "week": "▼ 1.13%",
+        "dir": "down",
         "dir_week": "down",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       },
       {
         "name": "Brookfield REIT",
@@ -211,92 +260,92 @@
       },
       {
         "name": "PowerGrid InvIT",
-        "price": "₹104.05",
-        "day": "▼ 0.17%",
-        "week": "▲ 0.07%",
+        "price": "₹103.39",
+        "day": "▼ 0.63%",
+        "week": "▼ 0.46%",
         "dir": "down",
-        "dir_week": "up",
-        "session_date": "2026-11-27"
+        "dir_week": "down",
+        "session_date": "2026-11-30"
       }
     ],
     "caps": [
       {
         "name": "Nifty 50",
         "tag": "Large cap",
-        "level": "25,607.20",
-        "day": -1.07,
-        "week": 0.36,
-        "month": 12.56,
-        "day_txt": "▼ 1.07%",
-        "week_txt": "▲ 0.36%",
-        "month_txt": "▲ 12.56%",
-        "dir": "down",
+        "level": "26,150.55",
+        "day": 2.12,
+        "week": 1.36,
+        "month": 15.21,
+        "day_txt": "▲ 2.12%",
+        "week_txt": "▲ 1.36%",
+        "month_txt": "▲ 15.21%",
+        "dir": "up",
         "dir_week": "up",
         "dir_month": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       },
       {
         "name": "Nifty Midcap 150",
         "tag": "Mid cap",
-        "level": "22,652.70",
-        "day": 0.01,
-        "week": 0.17,
-        "month": 7.85,
-        "day_txt": "▲ 0.01%",
-        "week_txt": "▲ 0.17%",
-        "month_txt": "▲ 7.85%",
+        "level": "23,037.70",
+        "day": 1.7,
+        "week": 1.26,
+        "month": 9.37,
+        "day_txt": "▲ 1.70%",
+        "week_txt": "▲ 1.26%",
+        "month_txt": "▲ 9.37%",
         "dir": "up",
         "dir_week": "up",
         "dir_month": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       },
       {
         "name": "Nifty Smallcap 250",
         "tag": "Small cap",
-        "level": "17,829.90",
-        "day": 0.53,
-        "week": 0.15,
-        "month": 5.29,
-        "day_txt": "▲ 0.53%",
-        "week_txt": "▲ 0.15%",
-        "month_txt": "▲ 5.29%",
+        "level": "17,943.45",
+        "day": 0.64,
+        "week": 0.89,
+        "month": 5.62,
+        "day_txt": "▲ 0.64%",
+        "week_txt": "▲ 0.89%",
+        "month_txt": "▲ 5.62%",
         "dir": "up",
         "dir_week": "up",
         "dir_month": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       }
     ],
-    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"100.0\" width=\"22\" height=\"5.3\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"117.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.1</text><rect x=\"62.3\" y=\"98.2\" width=\"22\" height=\"1.8\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"93.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.4</text><rect x=\"90.3\" y=\"38.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"33.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+12.6</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"99.2\" width=\"22\" height=\"0.8\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"94.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.0</text><rect x=\"169.0\" y=\"99.2\" width=\"22\" height=\"0.8\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"94.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.2</text><rect x=\"197.0\" y=\"61.3\" width=\"22\" height=\"38.7\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"56.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+7.8</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"97.4\" width=\"22\" height=\"2.6\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"92.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.5</text><rect x=\"275.7\" y=\"99.2\" width=\"22\" height=\"0.8\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"94.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.1</text><rect x=\"303.7\" y=\"73.9\" width=\"22\" height=\"26.1\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"68.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+5.3</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
+    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"91.4\" width=\"22\" height=\"8.6\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"86.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+2.1</text><rect x=\"62.3\" y=\"94.5\" width=\"22\" height=\"5.5\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"89.5\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.4</text><rect x=\"90.3\" y=\"38.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"33.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+15.2</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"93.1\" width=\"22\" height=\"6.9\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"88.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.7</text><rect x=\"169.0\" y=\"94.9\" width=\"22\" height=\"5.1\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"89.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.3</text><rect x=\"197.0\" y=\"61.8\" width=\"22\" height=\"38.2\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"56.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+9.4</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"97.4\" width=\"22\" height=\"2.6\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"92.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.6</text><rect x=\"275.7\" y=\"96.4\" width=\"22\" height=\"3.6\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"91.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.9</text><rect x=\"303.7\" y=\"77.1\" width=\"22\" height=\"22.9\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"72.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+5.6</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
     "funds": [
       {
         "name": "ICICI Pru Large Cap",
         "cat": "Large cap",
-        "nav": "₹125.64",
-        "day": "▼ 0.77%",
-        "week": "▲ 0.30%",
-        "dir": "down",
+        "nav": "₹128.03",
+        "day": "▲ 1.90%",
+        "week": "▲ 1.03%",
+        "dir": "up",
         "dir_week": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       },
       {
         "name": "MO Midcap 150 Index",
         "cat": "Mid cap",
-        "nav": "₹41.17",
-        "day": "▲ 0.01%",
-        "week": "▲ 0.19%",
+        "nav": "₹41.86",
+        "day": "▲ 1.70%",
+        "week": "▲ 1.26%",
         "dir": "up",
         "dir_week": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       },
       {
         "name": "Nippon Small Cap",
         "cat": "Small cap",
-        "nav": "₹203.57",
-        "day": "▲ 0.45%",
-        "week": "▲ 0.10%",
+        "nav": "₹205.40",
+        "day": "▲ 0.90%",
+        "week": "▲ 0.95%",
         "dir": "up",
         "dir_week": "up",
-        "session_date": "2026-11-27"
+        "session_date": "2026-11-30"
       },
       {
         "name": "Parag Parikh Flexi Cap",
@@ -310,302 +359,250 @@
       }
     ],
     "date_label": "NOV 2026",
-    "close_label": "CLOSE OF NOV 27",
-    "session_date": "2026-11-27",
+    "close_label": "CLOSE OF NOV 30",
+    "session_date": "2026-11-30",
     "nav_label": "NAVS AS OF NOV 27"
   },
-  "lite_headlines": [
-    {
-      "label": "India Business",
-      "items": [
-        {
-          "title": "7th Global Fintech Fest 2026",
-          "source": "www.pib.gov.in",
-          "published": "30 Nov 08:14 IST",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDExRUx2ME8tYnlnWEVqS2pCR1Y4Tlk4ZmpsdmtWd19VY3lmMnV0UWtiOW1yMVFoUzFHN3UxYjVIdEdaZEtqTDZqSlZVN2Y4SDRKeXMxM2Y0Rk5KaE5tQ2QyM1hodkJVOURSMndyMEF0Y3BDeVl1Y2xLUDBuX1FmSUIwWTI2bTQ?oc=5"
-        },
-        {
-          "title": "Nifty Bulls Hedge Bets as India Rate Hike, AI Trade Revival Risks Loom",
-          "source": "Bloomberg.com",
-          "published": "30 Nov 08:07 IST",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTllEODh1cklEQ3BSeFdvdi1GQVJFcWJ5bFgzVHZhajFZSy1zQjJweHk2TnVqa0hMNDJpWVdPcmxyaG9OMTNGejJFbWxwODA1LU1KaGQyb1MxYllYSHhNWkdrYjJUenE2dVFSaWVFeGtkY1E0MWRZODhvOGcwMWwxMXlNbExDd3QwV1FyYkhuWExISnQzZW96N1J4WlgtcmVKQTRuZ0JzT0xrZURibldkY2Y1azlfM0x2eTlEMjRDWU8?oc=5"
-        },
-        {
-          "title": "Traders gauge scope of rupee rally with equity flows; RBI rate path in focus",
-          "source": "Reuters",
-          "published": "30 Nov 08:36 IST",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0M5M1o3am1oVU9wUGRWZ09zVGJqR2tWNU44ZG9aSkFBOE5FemE1UnkzT29SS1ZoRjNuS202N1c1djFaX29aMUZyY01SR3VmWjFZZkl6cHZjQTZqNkQ1YUVIdnA3QWdNeHozVzBIbTJHR0dQdkdGRUlrWmdzUUR0cHhCS1ViNTlNYnRhdExWeE04bEdtOUhyNTlRNkpXekN4MGY2MnhrSEhRcjR2NXpYS2VnUmhfODRF?oc=5"
-        },
-        {
-          "title": "India’s economy is good; I'm a big Modi fan: Trump",
-          "source": "The Hindu",
-          "published": "30 Nov 05:00 IST",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ0FlaE9DbF9JYjZoUzg3UEdqbjVtLUExd3RKcmxLaHlXaG9zLWFxSUNHenV5NG1IN3RQeUN2c1M4NXZqOWMwTzRkQ3RFRnM0MXZQSVFHSmtJSl95N2VFNGdyTTltcTIzd1V3dTZMeUh2c3hCM2tOYWtfX0JLLS1YOG5lenFKOVF2OXFLekFjc1VzemFaV05SeE1LN3AzRGhDQWo5aGhaV2XSAa8BQVVfeXFMT21WRTNaV21CekJIOWVDOXREd21NMWx4UnZGdl9XTTlsa1dqYndaRDhsWlVPNm1SaFcxQ2xGbzltME9OcGljM1VCdEZFOF9Hck9wR1VNZnFEcnZNY3c0RmhnNUtlY0hqbGd3d3FZamFOaF9oQ3dqR1l4N1U3dlYxWEhaazNlUFNCYkU5MHNVeEIwUkNTQmczN2k5QTk1NWEyZWFDcDNlZEpwTG5EWFJKUQ?oc=5"
-        },
-        {
-          "title": "US President Trump praises PM Modi, calls him a great leader; says Indian economy is doing well",
-          "source": "News On AIR",
-          "published": "30 Nov 08:08 IST",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREo2c3FPX3N6QXFXSjhxVWpVaEYxRkFFRVplVHlLTWpUUC02aTdhNThob1dtNnlyUDNoakJkYmFsdi1mT2JoVlZLSmZiV1luODlFNFd2MDBveUUzUGs4OWx5ZEdhUDQ1eWluTTczSlU5Z2VOT3dGMG8wWnZKNUxXQTFVMG9LN0JmWS0xamdzT0lUUlJIRmdfdEV4V19RSVhIT0FzM1V6aFVwQU9qWGQyWXVMTi1qVk5vZXZJ?oc=5"
-        },
-        {
-          "title": "Nifty outpaces Wall Street in Nov; experts see India outperforming in 2027",
-          "source": "Business Standard",
-          "published": "30 Nov 09:07 IST",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcjJ6NkVrYVVtbXZhbm1HX2Mxc21ZUVFEZkdRR0NYQmpOZl9XWlpxaDBtdFgtNlVXODYxQnVGQTRVTVNkNWtlZ25vWjRkOE1XREJjRDFEcUdLR0IyTXdhcnV1T0xQM2w4VE96M3JlU05Hd3BqN2J2NHMtckpqSmRTdFczUEc0ekVVRlBCOWhWdkVJV0tJQVZ4cG9NdVNRTXo3NjhmLWdMekM1NHZkRkVEanM4blQzeUdkT2FiaHVSU3VRLVctWnRoSTJEcGZOLUs3cUpFd1FSb9IB3AFBVV95cUxNV2NKN3J1SFdfNDRWTm5mc3R1Mm5HTVhadmdzZzVuTlgzQnJLRW1jUkpHSGpBOG1ZUHliSDB6ZVNwWnkxZmtHazlVWVNzLTNwRU5WVGQ0cWFxZXRPSkY1aWhUS2VRblZlVzhYMGlFMTJ3bTJFemZheG9jaDJwM0RHWDdFSFZ2Y2gzMVI3VHFEUktTUlZXX2JMX20wOWN6Nl82bGNpTFdoR0JRaHEybGRwQXVtcnRxMG9aUGd2b2pVSkQ3MEVXNGU4UXRHVWw5Zld6OTNsMm5pYlV0REE4?oc=5"
-        }
+  "daily_brief": {
+    "story_1": {
+      "kicker": "Corporate Deals | M&A",
+      "headline": "BAT Exits ITC Hotels in ₹2,340 Crore Block Deal",
+      "paragraphs": [
+        "British American Tobacco has fully exited ITC Hotels by offloading its remaining 6.3% stake through a pre-market block deal. The transaction, valued at ₹2,340 crore, marks the end of the foreign investor's direct equity holding in the Indian hospitality firm. Institutional demand was reported to be strong during the market placement.",
+        "The complete divestment resolves lingering market questions regarding BAT's long-term holding strategy. The exit transfers equity ownership to broader market participants as ITC Hotels expands its footprint."
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/ITCHL_Green_Centre.jpg/3840px-ITCHL_Green_Centre.jpg",
+        "alt": "ITC Hotels"
+      }
+    },
+    "story_2": {
+      "kicker": "Trade Policy | Agriculture",
+      "headline": "India Imposes Immediate Ban on Sugar Exports",
+      "paragraphs": [
+        "The Indian government has banned sugar exports with immediate effect until September 2026 to safeguard domestic supplies and keep consumer prices stable. The export embargo applies across all categories of sugar shipments out of Indian ports.",
+        "The policy intervention aims to preserve adequate domestic reserves ahead of upcoming festive demand. Global commodity markets are currently recalibrating to account for the sudden disruption in Indian trade supplies."
       ]
     },
-    {
-      "label": "Corporate & Deals",
-      "items": [
-        {
-          "title": "ITC Hotels Block Deal: British American Tobacco to Sell Remaining Stake for ₹2,289 Crore",
-          "source": "Kotak Neo",
-          "published": "30 Nov 08:56 IST",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSVN6NUs1Tm5UMS1WcTJOTkZVVW1YZ2ZjckxiWFZoMGdnVFFpRm9fQWJaQzkyWG04Q0RWSDAyeXFOWHczR3lWeS0xelZXMXVfSWVma0hYMVJYbnZLeUU2aHBQTVkyZm9CUXNFY09FMk9RcFBJVS16cVRnWWFSM0NsRFhqQ21jX0c1THU5clhNOVFkNDdHcXVRam10bnFmdEwweGtxWnFzWko5dlZsd3FXdFR5RVFTNG1l?oc=5"
-        },
-        {
-          "title": "ITC Hotels shares surge 6.5% after Rs 2,367-crore block deal; BAT likely exits, ITC gains",
-          "source": "Moneycontrol.com",
-          "published": "30 Nov 09:22 IST",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOS093MVBSOW1qbV8tU3lKSmFEblJwampfdl80N1VhV1l5dFprZXpPQXRzaEs1OGN2Q2xTa3NRT1E5dzhJU1R0WlhaVGtyZHVROXBUcjY4MFBGdjNqY3dIcm9SUllxeEVqQl8xYnM3Y0xPbFdBOXAydWJkbEczY0JDNUZ0UlMxNHJvYTFIZkV1SWl4clFBaVdYSmRQM0ZaaVJHYTVCYzFDWjB6ckdHNGo0UngxTEozaWN5REI3RkxDRnJzQmVBR3VfV0kzVEtULTNEbnp0TldfczM0TlUxNDJzdVg1Vmd4Zw?oc=5"
-        },
-        {
-          "title": "ITC Hotels shares worth ₹2,367 crore change hands in block window; Stock jumps 6%",
-          "source": "CNBC TV18",
-          "published": "30 Nov 09:04 IST",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOckNiOFpxWVNmZ2lKM3ZTRHpJN1NqNUtUNU9kamFYTTBFVDVuQ2E1U1Itc1hldXFHLXd0X09RTmRoczhCRmt6R1EteC0wdEt3S09FNlJCbldGcVc5WkhJSVpLQVB4b2FMZGM3QWhRdDBoSTdpMjdibWxiWThsZ0xtYWw5UW5KYU5CdW5reG1aSFlVanBOUlpaQXpJeHFDSUJDRGJSVmZJc2k0NVFxYTJ2Y2lBenlnUFk0TjNEVHhfNUg4bU9X0gHKAUFVX3lxTE5BTFdhWkdvLVV2Z0xSd2ZjVGVGakExMmF3aU1vaFdnUGZEVU8ySXBtRjl0eHNhUzV2d0VZeXZzalVKa01fa3YzOVJmUkYxdkNaNDJJazJhSGpsU0RRRXdWaEhDWjlyaHdjSFhUMVlZakpiLXIteFY4WlFrM0E2VDFzY3BBVTBYMEJWUjQ0ZmJzN0F3N1ZfNWt1a0ZsemRuRzZaTUxCeE1VSFA3TFJwLU5VbmNiRWVHTXNvUFo4Y2hUYVBacHlMRFJ4NUE?oc=5"
-        },
-        {
-          "title": "BAT arm to exit ITC Hotels through Rs 2.3k crore block deal",
-          "source": "The Times of India",
-          "published": "30 Nov 04:46 IST",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ3F6cURTRWlnb3FUVk1ka1k0cGYyanRmVjJVNUs3MzhSWG9KdkdYcUJXVWVka3VJWjdsazdSY0ZycFB4MGc1SHRtRmQ2dmlLemgzRDExbXVNMURpcUNvMk1aSE9mT0hRQWpGUjhjWXRNVXQyQWVCeHRxUGVpV29ndnBaSFdtcWhkWDN4SVhSZ3VJVm0waHoxamkxWlFwUzI0d21OanphMllaUjBsNlk2clE4LXBQM1JPTUt3SlZOX2twN1AwdnkwUW5YWmxsWFhyRFRmQWtJZjFWVGhyYWfSAeMBQVVfeXFMT01NVEhkN1ljU2NMUUFtSkt6VDhMU0dPYzRmLVRXZnFTUGFXeUd5Tm9TRXJLZmZHZHJYUWZEazhpSFZOSlNYbDhaRVpMV3ZWaVpfdjJxSnl0X1hnR0NwXzc3Qmk0eXJQNWtKby1rUkhoRmVoamFGaFpuNUFNbHpNTDV0TG5xNC1ZVjFBRVR6QVR5RVZJaDdaakJuRmFyZDFOMndzU0k1YXIzLU5oMXJSM2lra042SWYxR2QzaDNUcTNMN015bDBpeGd2dVRMczAzQzdDcFhaZzlVbHRiTzNzYm1OMmM?oc=5"
-        },
-        {
-          "title": "BAT to sell 6.3% stake in ITC Hotels via block deal worth ₹2,288 crore",
-          "source": "Business Standard",
-          "published": "29 Nov 19:47 IST",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNmg4VnlKaE1BSE5BTEZud1VyYkJUVjdZbV8xdW1HYlpNOUJqNUNsRGQwamVqRHEzdTdHTnhwdzd2enNIRWZXdXlBVDYxV0pSdWUtdFN1M3ZSdFlFdU9vdjdHZF9XTldPNGtLUms4VUFycWJfazFVSGo1ckY5N1RtcHV2TVhBZWpKY0x5MmNEclJSTm4tNW1pQkdKbzQxQ3VXLTdNQ19NZzlsUXNtbktyOEJTeEFsRjllNXJUeEpNajVxSlluNG12dFY4dGU4Ul9DRmV30gHYAUFVX3lxTE1hTkYtWVlVYkphWFFJV3phRVdxRDVqcF85TUxZOE0ySHB3YUlsNnl1Rk1PQ1VQSXN0T3YxbUx0RC0xSWZxS09temxLOTVhcGcyQTQxclZOdGp1OTYtRTJIRWRNTHJLYXBUUm9SYWllWHZLY1piNndyd0RERU55dFpBRXdBWndmNUhnNDNDMmRkcXd1Vkk4M2xiQkhLVFRuMTBaNjdlbDhiS0JiNkRuVkF0bHFyWVVhMmVIQldhZDlMeHlxdklHWDd6dzJOX2xHS2tqSl9VU3lxUQ?oc=5"
-        },
-        {
-          "title": "ABS Marine Services Bags Rs 120-Crore ONGC Order",
-          "source": "India Business Trade",
-          "published": "29 Nov 21:58 IST",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcEwwZTBodjNFb2tsa0JpdlVUTzZKM0hRUGx2ZHhzcXVIeXQ3UllLbzRkbEkwUGI4cUhWT25DZkY5ZmdHdEJyN0RzcHZaYmgwS2ZQQkNGWno2bU9GSE9fTGt2TmlVU19oUC1zOU1yeDRQRl9pWXpPUGZIYzZPbjItVWV6ZS1DcHQtM0E?oc=5"
-        }
+    "story_3": {
+      "kicker": "Startup Funding | Spacetech",
+      "headline": "Astrobase Bags $75M for Reusable Rockets",
+      "paragraphs": [
+        "Bengaluru-based space technology startup Astrobase has raised $75 million in a Series A funding round co-led by Peak XV Partners and the Abu Dhabi Investment Authority. The fresh capital will be used to develop SpaceX-style reusable rocket engines and launch vehicles in India. The fundraise highlights accelerating investor interest in Indian private aerospace ventures."
       ]
     },
-    {
-      "label": "Startups",
+    "also_today": {
       "items": [
-        {
-          "title": "Lovable’s Indian rival to shut down; IKEA plans to double India production in 5 years",
-          "source": "YourStory.com",
-          "published": "30 Nov 09:04 IST",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTXZsNDVYOEVjdXhjak9QUTcwTl9PaGhpOVVUcFlHZnczX0dqejNtcGI3dEY0NEU4bGZXQkRNRmxaREozRzNUY0JsdW1KdzJGeWwxdjhCVF9YZFBOVWVXdVV0V3M5alRNeHBkYnJMb1c5TDI2NUlHRk83VndJczdSTzV0ZW9Cel94VjctaGc4bVMwYm9DdXo5Nw?oc=5"
-        },
-        {
-          "title": "Ripik.ai Raises $14 Mn In Series B Funding Led By Gaja Capital",
-          "source": "BW Disrupt",
-          "published": "30 Nov 09:44 IST",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmJsRXRwQVI5MVdsNGhpZC1odDRQblNwTHk3YmI5emNJVzA5bnVobGhaVlhaYjJjQ2o3RHItbmg2djd5TUU3UG90Smx0SU9VRi1BVGIyS0hpbWtDY2tIMGRfZVJlY2Y3OWJqLUtyZGduWFhSdk1qaXN6VmZKRm1qLXk3d1ZOaTJSbnNjQkFyNllabUtKaDg4aXJSTWJrUEpOTXdtaA?oc=5"
-        },
-        {
-          "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-          "source": "TechCrunch",
-          "published": "30 Nov 05:30 IST",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWi1uc2I3eTdOOTJ5MzNGNU80QmRaX0tiRXhSb2U4ekgtR09iWk5Yb2FVcFMzdDFRVHRRQ0d1QmZxQ0lSeFMySVN2b1M2b29PY1lPUkRJc3dOV0tRSWpSQm95OEw2Nmh1eUR4WTctZnN2cXF4bGpQN3hLZjV2Z0FFMlB2aDB0OGw3UV9ySmhPNUM2QTdpRThnakN6SkZSR1lYQnI0?oc=5"
-        },
-        {
-          "title": "Astrobase Space Technologies raises $75 million in Series A funding",
-          "source": "Business Standard",
-          "published": "30 Nov 06:20 IST",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVJyclVuVGVGSFNwMzJ5Z3RMVGZpdlVOLW0xcXNzUjZrUjRpRENzNXo5TVptQ0hSTnBrdE1Id2MwQWFoZ3I0YVFYd2RNSmZoUDBrTklPWDlmRjVuTkF0ODhaUnI5RnVrdFBDWVNhaHdhZkhXM1FqbEtVZ2lFRFFJZm9UUU84a1dKaVVadkdJZkk1N0RTWjNGcVN0ZEpUczhzZTVIR08yejZ4TUJ3c1pZZVlTZUlaWU94bk9URk5lQjZGd1doVTEwZ2NrUmZmZEVHVHJITi1QUdIB3AFBVV95cUxQNENXYUNtT1M0N1VBaHNjRzRTUW12MnBNVzBkNDNpTXdDd0kzalhzTFBSVmx6YzJxQ1pKV3IyRUxFdU1GaGNRTmluMDVka2taeGQxTzRSN01JYUp3N21iaHl1TnphQWNiUmt2QWpHdFVEekFNcEdpYlpQV0NwaXRMWC1Qc2NDaHZTS043c0N5eUZFQlFrbnY2YndsOW1sSExhOTVUenF0ZGRmUVpuRHA0b2JWYUR0M3UxSG81LWpJQUpteXU2dGx1MDhlNENiNWdmc00xeTVLY1drdFo3?oc=5"
-        },
-        {
-          "title": "Astrobase raises $75 million in Series A led by Peak XV, ADIA to build reusable rockets in India",
-          "source": "Moneycontrol.com",
-          "published": "30 Nov 06:13 IST",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWGhOQUx0LWI3WHJtMnhocDhMOTYzNW5Za0F6bW1XT3pHQmJxQTNMOHFxUHY4UVZBbmcyY0xabXAtVkNvenhGQkhQeVQ0UXB2a192YVFoUEpXOHVNNFJFdFpUYUdhenBYUzBwNVBTZnJsZHpId3FadWlKd2c0N09SdTZnVFV6ZWt5dGJvNWN1UjNEeENRR0VHeHgxX016aE5teGtrUDNfRnJWeGcxSmVXMlhhcWZyUUxFcjJNRWUxWkFySXBveF9tcmowQWNqQU1GNm1QSGVMN3ZEd2tRUGl2Ui1na1hwTFp6TkxSZnpReEE?oc=5"
-        },
-        {
-          "title": "Funding and acquisitions in Indian startups this week [Nov 23- Nov 28]",
-          "source": "Entrackr",
-          "published": "28 Nov 11:17 IST",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN1k4cHdGakthTzBWRWxqUjg0WGhibVVWZzVYWHQtRG40MnQtdzZoanZKWGRsWFo2S3lmdVhaQmpiTjdLSG5QTnB0V2R6bTlnVC1yTkZ1TDFJMUdyRElyN0g5cE1QbUxrVUVDencwSVdxV29tQ28tbUJsYl9JX0FEeFpKcGwwMG5LS0E1U045NWVwOWJ2Sm40OE9qRFdNcC1feDlLRkx6WlRTQVhkYTBWcW9QRGNGeHFsM1ZKaU1yRDNaVzVYMXNTa3h4ZlpQcmhzb05reEV0ek5KVExEREwtQ2Z30gHiAUFVX3lxTE03WThwd0ZqS2FPMFZFbGpSODRYaGJtVVZnNVhYdC1EbjQydC13NmhqdkpYZGxYWjZLeWZ1WFpCamJON0tIblBOcHRXZHptOWdULXJORnVMMUkxR3JESXI3SDlwTVBtTGtVRUN6dzBJV3FXb21Dby1tQmxiX0lfQUR4WkpwbDAwbktLQTVTTjk1ZXA5YnZKbjQ4T2pEV01wLV94OUtGTHpaVFNBWGRhMFZxb1BEY0Z4cWwzVkppTXJEM1pXNVgxc1NreHhmWlByaHNvTmt4RXR6TkpUTERETC1DZnc?oc=5"
-        }
-      ]
-    },
-    {
-      "label": "IPO Desk",
-      "items": [
-        {
-          "title": "Encube Ethicals' ₹2,830 crore IPO opens Dec 3: Check price band, lot size and key dates",
-          "source": "Upstox",
-          "published": "30 Nov 09:17 IST",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTl9CRVFFY2w4ZEtqRzJiTmhBQXpMNjdldF9qV0g5YTl1ajhfcTdGYkdwUnJLYUJfNFh3Y0t0SVI1QldBSEdWQ2lpdnJXOEVfV3pxYVRmOGFiaW1raF9tLWotUVg3RnVFcDY4Rk1VendiNklkd3lsSTB0UHpkZk93amlpNmVxdmxxWVRMcHpUZmduNDdfenFtZ0ZCMVcwSUpuaU5iLUdIYzJnVDhYZ1BEMzRUWU9qUldKTDVnZk9oTjE1NVlpQURiaGpObGg1UFNiS3k2V3Bn?oc=5"
-        },
-        {
-          "title": "IPO Action: Investors to see six new public issues next week, three companies to make market debut",
-          "source": "Moneycontrol.com",
-          "published": "29 Nov 17:08 IST",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQmcteXliT1ZTWGtnajY2VkV0ZGVWMFZwQnZ4c091NEhlMnpQeURWeGcxZlVRbXNCYnpVVmNJM0JIT04wc1RpSnJwWUV2a1U4dGcxOUg5TW1MYkp6Q0F3UGdQbTd1cXNlUnJQZHRGQXpad2Q5ZmhHNDdQdTN1UHZpTzhtM1p1VWVOLWNReGR5cHhtaFZZNVo2VDVkZ0tNSWF6TzJrM0tFUUNUbk1Rb0pPMkNYenVUSW9GRVZEMWN2cWlJWkZ1cnN3dkFwZ2l5Z0lnMWRzZGRFMzRhZDV0b3gyWGV1WnBnNElWWTVvRll3?oc=5"
-        },
-        {
-          "title": "Matangi Rubber IPO Date, Price Band, Issue Size",
-          "source": "IPO Watch",
-          "published": "30 Nov 09:42 IST",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ca29DRDdWc0pWN0Y5VW9wVk9ZZEZveTBsSXg4c05DeDY0WXFLR21YVTVNY0ZxZlFtYWE0Q1lzUkQ2WmNnZDZQTzBUM0lGYnpxRFYzY3pmSTBRUlU?oc=5"
-        },
-        {
-          "title": "Foodlink F&B Holdings (India) IPO Allotment Status: Check Online on MUFG Intime, NSE,BSE for Live Updates",
-          "source": "Kotak Neo",
-          "published": "29 Nov 17:00 IST",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMGRQb05TZURBQXV1aEhhZkhwLXJkYXRHTHVXZV9zV1VSMXdSN2dwb2d1dHpnTFhkWXdfeDdBMTZLUGZQaXNMVDhHSE4tQ1pmTHRhUHprcENET3BPM1gxYi1HNGp4Vzg4WGZIU0NzYnhxOURLLVdkZGdKam1kWm9uMTZVbVUtRVNCX3lMUU9vV2FwSXJxWHZzdDd2bWg?oc=5"
-        },
-        {
-          "title": "News by CNBC TV18 on TradingView, 2026-11-30 — cnbctv:3c670c8d7094b:0",
-          "source": "TradingView",
-          "published": "30 Nov 06:59 IST",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TdUNCbEx4c19YWGg0WHN2WHlRN1B0em1WdFJwZXhGaUdQRDAyOS05QUQ3d2lZOXdsdHN6OVRtVVlNSmtqYm42eVc2aUlPQlRMb3c2ampkbno1Nkl3QTdqOUFjc3RWSm8?oc=5"
-        },
-        {
-          "title": "With Three Decades of Legacy in Edible Oil Industry, Vishwas Refoils & Consumer Limited Announces Rs 25.78 Crore IPO on December 3",
-          "source": "Press Trust of India",
-          "published": "28 Nov 20:51 IST",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeVdfeWl0Y1JfN0paVVVMbkp1T2xNUHB3YkE4akJnaDNUZnREb1BWR2hsZXVoaTZTcGJWTVY4bzRDSEx5bzU5bFdVMjJBTHR3Y3Z5Qk91cnhmV1Rod1BFam01UjVyNnFqdGdsSXVxY0JqaW9xb29oY1JLNE56eFFtVlZMZTBFY0V4bDVVOVpaZC04dFZUajdvd1A5ZjVuNDhTeDJ1aHZlSExBMFQyRWs4UTdZNDIxVENWU1BYU1hOQ0NlXzQ5VHhsSEQ5Q2g2SFpyWUM5WnBjX21xYXFCSS05bnRRM2MwMDlTTUx5V0lXTDlVWDU3VzJPRkt3dTZIY2tLbVlv?oc=5"
-        }
-      ]
-    },
-    {
-      "label": "Tech & AI",
-      "items": [
-        {
-          "title": "Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead",
-          "source": "Yahoo Finance",
-          "published": "30 Nov 04:14 IST",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTmdja1NJSDl0RTh1Tlh6UnVkWGhEVWhoNDV1bHBBZmh0QUd3ZHpQS29TOGpHRnhIX2UtbjBGa1NLMmRFVVlaN1N6X2dMTHBnMktKejdGQks0enpDdlBQX3Y2bGl6U3BqckdQU1VlODJ2NExHLWRvNGFndjdZR0RFd19IOWNDcmtTZlR6UDB6anVTaS0taHBF?oc=5"
-        },
-        {
-          "title": "Tech stocks face 'moment of truth' as Jensen Huang testifies while SpaceX and Tesla near deal",
-          "source": "Fortune",
-          "published": "30 Nov 05:40 IST",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTXo4R0dvTFZhNTY2Y01aZ3NYWW53WW91cEJWZmMtN1ZlX2E5R3Blc1Z6Ty1Bb21XMkhaVUkzS2hnQ3BoallqWEdSUnRJcklCOTVDOU1GTEEtWXNkTnpLZnYzZURhdlc3VTdKYm94Z0w0UVlsVDg0Vi0wVnVvVFBpRUkzRGZfbW5weklobGJaWXZWR2hNTFVuSkQ2TTJlZGVaTUJ5eFN4TnYybC1HY3hnNHIzNFByZ05sY3pzQmZGaUNTRlZ1U1N6SU1KM2hfRmdfdExIRA?oc=5"
-        },
-        {
-          "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
-          "source": "Tech Xplore",
-          "published": "29 Nov 17:30 IST",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jdGM1VGkzYjBhdzNfNTdyVHZ4UFE5MkREeU4zSjN2djNJcG1HVVVBWDJtUzJpSlpLT1ZMbzhIck1NVEJYNlBQM2dGNXN5UV94alBwZnIwVTg3NHZQdEFmMXktSTdEcURCMlNEMkxjMm5ORnJVVEN1QS00d0Vtb3M?oc=5"
-        },
-        {
-          "title": "Cerebras Systems vs. SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-          "source": "The Motley Fool",
-          "published": "30 Nov 01:21 IST",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUWZCbU0wWnQxdWwyR19VeURsMHl1VkRTa3JMcU9iOFB1aWM4S1ZfVmJCRzBYdXhCakdScC1mLUhrb3dzU21yTFNqZjdISGwtRHFpb2VGdXFhQklnUFl2TWV6WmhjS1dsd3hPV3VQNzlnNElfWXhyeUVmeVZTclhJTGhRTEotaXNSMGh2ZDZWcUlaX2tBdGtyZjViYXBoTjNVVFg3eld0WEEyaFotZTdxV0lBMkNZQVRoRkxWV0hreE1uN3dueElxRFZJRURYN3JGRmhUMTVGYW9FOUYwM0JjTA?oc=5"
-        },
-        {
-          "title": "China Telecom trains AI model on Huawei chips as US tightens export curbs",
-          "source": "South China Morning Post",
-          "published": "29 Nov 18:28 IST",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3RjS3NTNklZNmJuemxqVWFyNG5GcmMtY0R6SDFtOGJFeUg1ZHZuMERMZmsxcXREV0s3UkpEamNuT3hTOEFHMWxyZXRuQkUweXRXeFJXOGhvc2RIZkwzdWtwTFRGUE5aQ3JJMkY4Y3llVnc4N052ckZRQVRzTHR2WVlzcE1JcHpWX2N5VU1EZWdPdVlmTEc0VTF2dTFjcVpxb1V5aTVXUmE4OUs0UEVPQ2ZwYnRaSFc1blHSAboBQVVfeXFMT3I4TUJjZ0JPLUFDUDF4cE81aE94ZGtUVzEyZlcwUFNMWjZtUXM2V0xWdGlZbE5aQllhbERES0xkLVp4TWZtMXFTcWdfUmNfQlBhOWtRZ0dKZGd1V2d4bVFFM2lpMHFVQWlsUXJjOFh6b1FKNmxlMlk5bURHNGRHd09fOWxSVGd6N2tISWd3TTExZlJBejNOUi1BdVM4ekNLcWFhQWhQRWpUVW10SEhzSzd3dnZoeEsyZ1B3?oc=5"
-        },
-        {
-          "title": "North Korea shows off new 'Fountain of Wisdom' AI chatbot — homegrown LLM bans socio-political queries and warns users they are 'fully responsible' for consequences",
-          "source": "Tom's Hardware",
-          "published": "29 Nov 21:52 IST",
-          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNTkxsejRBbTVRdVJYWC1saU9iMEZuSk1yZ05PQjNadDBWOFRtMEZSOERqNmFTYy0zSTlUT1czdXF1NU9iTVo3QUlveTZBeV81M3JDc0ZWcDRTX0o3UG02cC0tbjJheE9TclpvcEpiVTdrQVJqNVhGY3hLZk5fdjhqYkxBNzFIdWJncG1jT3kxODUwdnJYLUhFdVVEdXM1dkdoUTBGRlFUbHpvbWtBakhXZjgwRm5pSlRaV0V6WDFJNFdfd0lmRm5uUXdtWU0tTXUzN2JzQ3B2RV9NSmxwYUhYRlFkTERiZFh3azFpaUF4S09tUXVNREpwdU5ncjNEek95QUw3OTJQSFZaa1hrN3FqNmJiV25Hb2dlV0VZUlNyQkh5UWFRd3dRU2lhbGJLZm1Sc3pMc0NjeFg3NGREUzVxdzA4T090ZEFE?oc=5"
-        }
-      ]
-    },
-    {
-      "label": "Geopolitics",
-      "items": [
-        {
-          "title": "The Missing Pillar of Indian Foreign Policy: Civil Society Diplomacy",
-          "source": "India Narrative",
-          "published": "30 Nov 06:01 IST",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON1BtcDFvMXpSb3prT2VNdlo5TUQzd3ZtdTc2RXJHbkh4bHEwMnZISHBOb0prNWRWeEtQN3h4MFN3LVhJUU84S0EzNWpkeW1zYVp2RU1IZjBLc0g3VTNmdXhtMTJPQlEtSDJldnVlX3FaVFl2cHBVQmJ3WGU0bDc1Y0p1S0dma3pSOU9valE3TElXTXdNRHRwR1RNRTg1c3BnRklvamd0OTcwZFE?oc=5"
-        },
-        {
-          "title": "Title: India’s Eastward Engagement : From Look East Policy (1991) To Act East Policy (2014)",
-          "source": "IMPRI Impact and Policy Research Institute",
-          "published": "30 Nov 00:32 IST",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcTFIVjhQcDMxYlR3SzNRdkxtWlhtUGVoS2U0RWRwMjl4NGlldXZlbVo3c1hWSFZMai1jemVuMXQ1b0pHSlUwenZ1ajg1al8yQldqdVplb2dwS0tmV3kwQzFKa3dHV1I0V3IwQ2wyT3JLeGxhMVNXZHpDOXdyNjhTX0lIcGd3SDE0TVl4NkpwaTRRbWpWbk1KajRuNDE5akI2TFVhZGRpRVktV0ZMbUxJTGFudG1MUWM1SXZPRzcxR1ptOXRwSi1B?oc=5"
-        },
-        {
-          "title": "India-EU free trade pact to be signed on Dec 16, says EU Ambassador",
-          "source": "Whispers in the Corridors",
-          "published": "30 Nov 09:46 IST",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVlPWmxGMGtRUDZQd1RHREJDcUVSU0Q0U2VISXBwV21Kd3N0bXJFSHlua0xsMGVkQWhvUmM0OXpOQi02NUtIbkNWc2cwcG9nNW1sWGZJS2hzcFJmZDBXN1BSQnJmSWE5TmhnNmdiT290UTZoUkVIMlhkZW9ITEMwM0FROFFwN3FtdVR2RkxrcVJpN0VtcFVBYXdWdE1EZnA3alVvUGZ6bW5QZw?oc=5"
-        },
-        {
-          "title": "EPFO Pavilion Wins Bronze Medal at India International Trade Fair 2026",
-          "source": "www.pib.gov.in",
-          "published": "29 Nov 13:05 IST",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zdG5RMHI0UTJuSEpMN3NTWFJIcjJvX0NraVIzQ3BCTkwwbGtWSmNGejhCenNZSmRJSGJQcHBpWkFlR0hPUXJmbW96MGFQTUwyRmFOWmFDQkw0TUo2aTh6MVJ5OURYb3ZNSWNVVld6RzhzRUhsWkFFU2dyOA?oc=5"
-        },
-        {
-          "title": "45th India International Trade Fair to conclude in New Delhi today",
-          "source": "News On AIR",
-          "published": "29 Nov 21:12 IST",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcWtuOFo5Uk9fWk1CdC1abmJDNS1vT2paMkxLRDJXZmxtUUszcHJhTGxSY19SOFFNaW4wdWtUY21mZWVLQTdNWFlEV2dNSDBaenlMOEpfODRTOGg3blpZMmd3WHZMNEZJUEhOdnN4QzZzU2lqU1hWaEFEYVQxWHkzUHlGV2JoYm54ekR5SzAzZEFtYVp5WUhv?oc=5"
-        },
-        {
-          "title": "India, Canada poised to seal free trade pact",
-          "source": "The Shillong Times",
-          "published": "30 Nov 05:56 IST",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM3MyTExnT1dpd3R4ajViSnhNdEhDN3N2OXRrMmcxRTlxWmI2RnF0MkRFRnV1am9PMS16aHpKdHpPR0FwZW9HcS1UZ1BXX01ESEd0bVNlaXFCOEVWNTFaNmZ6d3c5UWpDUjM0bEFZQmQ5ZmotaFZMeTh6OWdTRUNabVhoOUxOMnRfNjIyTw?oc=5"
-        }
-      ]
-    },
-    {
-      "label": "Global Markets",
-      "items": [
-        {
-          "title": "News by CNBC TV18 on TradingView, 2026-11-30 — cnbctv:965e9bbf9094b:0",
-          "source": "TradingView",
-          "published": "30 Nov 07:44 IST",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WM1RGSkU5aHZfUjNSTTBTVXoxM1NocUJsWDM4RjJkbHFUeEo3d1JjdzFYX0ZVWmNBT2JTeHJLZTV0bFNSNFFpc2tEbXhsRkRscG4zN0pjdTFiTVlnLW56MHZablpaRVk?oc=5"
-        },
-        {
-          "title": "GIFT Nifty rises 150 pts, signals firm start for Sensex, Nifty; Asian markets rally, Wall Street rebounds",
-          "source": "Moneycontrol.com",
-          "published": "30 Nov 08:21 IST",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZVk1T1M3aG96YnpCa2JTSEFlcmlEaEVJcnRzVnc2aW90eHFPbDgybEVRNmFWdFpoTDBBdDloc1dKZFBrdHcyWjM2QzlPdTUtRnBrclNzdEtiYVRkaTUzNVp6N2x5ZF9yZUFtSFZORDBYSFo3cFQ5U3ZNb0xUVkJUWkZEdHdHaWZQTGtBTTRNdEpEalRpa3FZWjZFaVl1NlV4QlRmTGliNnhMRmNtRlQ4dHhOZUFNYlRfMXpjcmxiYi1xa3FrV3Z6eXRXUFFmM05kLW1YSFNiYmdZUnJ6SVZqcDdKdFZXX0VLZWZRS1BLNHJScVQ2Uk9nemZn?oc=5"
-        },
-        {
-          "title": "Asian markets advance following last week’s rally on Wall Street",
-          "source": "KRMG",
-          "published": "30 Nov 09:41 IST",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdkpxRjN3SUxTbmktclF2aG9XdklBbEpVSlVCYkQ3M1ZxUUw2WXFGTTJZalpZQ1VDTkJRNUFyby1GUVVzaDhoX3U3cFd2QTYzNHdRMFQ1MmJRbnlLeFRWSlloRkJnS2tYT01RYUJYb0o1ck5hTld0SkJ5T1pDUU8zUXNVYnE0ejBYeW5PNUZkZmZNSHpPVlc4?oc=5"
-        },
-        {
-          "title": "Oil Prices Rebound as Shipping Risks Persist",
-          "source": "WSJ",
-          "published": "29 Nov 14:40 IST",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMkpRNmtac0F4dkZ2QTRqVEhSc2piS0Vpd1JNaHVScnZZYmRfdzBEbWZXOUFjb0dhR29XZURYZnRUcTVkQW41Y3pOT1plS0ZDOU5NTm1Qel9OUWRMNU53Y2ZoUjBWU045YUczZFRfZGswa0UtY2hVMVJMS2g0b29qUmw3YjN4VHF0aGVTYjVZdl94WjcwdXkxZ3diaVNXSWZwcE9tM2V3b3JLcTRTU0o0aw?oc=5"
-        },
-        {
-          "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
-          "source": "The Times of India",
-          "published": "29 Nov 23:05 IST",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMlJ3aGFLeFJsOGNDelJnejk5TXRzMTB2U3pVTlZfa213NmxYNjVhNU1hLXZUeXJIUEhyTWVwR1RzTHZNSVE0aXdIakp6S3Vfcm9STHlNRWN6TGJIN3NDb1hDb3ZoS1JlZlZuUDZidVE1MWVrUnFzR0k0elh3ZVVSaFdoWUpkeEY1MkY2S1ZJTUpxcnN0WmNxaEI0czlfX2YwMEpsT0JiNHdHREdLTDBrVXBVaGI0NHZWd3ltejBDQ1dhdXFuNnRCLTRGT2YtZzdiMXBlSXVoNjR4bFBOR1RqRVdDMlR2NnBLcDJXa2tmSjd2Y1hYbTJQQ1NuNmlPZ9IBgwJBVV95cUxPemN3Q3ZPQ0JDbVFGdlEwMUpWeExScFU2bnNMRmZMMGtnN2VGNFZRMXB4QnN3M202akNlLTd2RXo5R0toX1RKZm4wY1c4QlFyOEVlc3l1OEd1MGpNWmVjbVNCbk5HaHRxeEQwZDVZMjVzV1lRMklPaHJ6ZWloRmZNRWxRZVFzNHVjODgzSUdYZmEzNjlUcTlBeVgyNnRHUHlELTRPazdQUURMbzk3VDlIWGd5NEl3ZE93MXBnV1IycHJORldrYVRRdzRHQ1VJWXN0ejFJMUE3R0dhWktDRDkzTDNkeXhXWGlPcWpZeWVnM0J6VXAxVWN3VzZJS2dEZU9QMDZZ?oc=5"
-        },
-        {
-          "title": "The Morning Catch-Up: ASX set to extend recovery as Wall Street’s AI rally gathers pace",
-          "source": "Proactive financial news",
-          "published": "30 Nov 04:04 IST",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNHozemExR0U2dVlPd09ncFFJTWExbnpoU2NvUHNjeHN2WjF3N0tYLUtlTHZmdXRMMXphcnZSLWY3dmo0NHVXclpmZ2pldFJ4V1FfVVlnUGlYdWVvb21TMk1fY2UzbTlwUVZjV1JILWlpLWhGOU5PZ1hndl9TcFR0WG1FTVJqVzJhX2lYN0ZqN05Wbi1xbUhIY3ZVa3daYnMzVXZ4Tk9wM3hhTUJQWUxNMFk5cDB0aDY1MjVzcE9HcmZ5TW8zS0M2c2h1V3Fkb3JlRnAyMFFDTGFaN281b3l3a0JxZjE3dl9TOGc2dWVR?oc=5"
-        }
+        "RBI issues final guidelines for 'on tap' licensing of urban co-operative banks.",
+        "Commercial banks raise lending rates ahead of RBI's December monetary policy decision.",
+        "Siemens Energy India shares rise 6% after reporting strong Q4 FY26 profit growth.",
+        "AI manufacturing startup Ripik.ai secures $14 million in Series B round led by Gaja Capital."
       ]
     }
-  ],
+  },
+  "geopolitics": {
+    "kicker": "India x US | Trade",
+    "headline": "India and US Resume Trade Talks as Tariff Threat Looms",
+    "paragraphs": [
+      "India and the United States have officially resumed bilateral trade negotiations amid high stakes and looming tariff threats. Official negotiators from both sides returned to the bargaining table to address trade frictions, market access, and tariff structures affecting critical export sectors. The resumption of talks comes at a crucial moment for Indian exporters seeking regulatory certainty and tariff predictability in their largest export destination.",
+      "The outcome of the revived negotiations remains uncertain as both nations work to protect domestic industry interests while averting trade disruptions. Strategic tensions over potential import duties have kept Indian markets on alert, making trade stability with Washington a priority for corporate planners. A successful breakthrough in these talks will be vital for preserving export growth and stabilizing cross-border investment flows."
+    ],
+    "world_60": [
+      "Global markets rally as Nvidia faces US Congressional scrutiny over AI chip exports.",
+      "Oil prices settle mixed as global traders assess OPEC+ decisions and supply outlooks.",
+      "Gold slips below $3,650 as market expectations for US Fed tightening persist.",
+      "TSX futures climb as commodity prices rise ahead of Canada GDP data.",
+      "Industrial AI startup Ripik.ai secures $14 million in Series B round led by Gaja Capital."
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/US-TradeRepresentative-Seal.svg/960px-US-TradeRepresentative-Seal.svg.png",
+      "alt": "United States Trade Representative"
+    }
+  },
+  "more": {
+    "big_story": [
+      {
+        "headline": "BAT Exits ITC Hotels via ₹2,367 Crore Block Deal",
+        "text": "British American Tobacco (BAT) has exited ITC Hotels by selling its stake through a pre-market block deal worth ₹2,367 crore. The transaction marks the complete exit of the foreign investor from the Indian hospitality company. The successful sale highlights strong institutional appetite for premium Indian hospitality assets.",
+        "source": "Business Standard",
+        "published": "30 Nov 21:13 IST"
+      },
+      {
+        "headline": "RBI: UPI Dominates 87% of Payments, Cheques Process ₹38 Lakh Cr",
+        "text": "The Reserve Bank of India reported that UPI handled 87% of payment transactions in H1 2026, demonstrating rapid digital adoption. However, traditional paper cheques still moved ₹38 lakh crore during the same period. The data highlights India's dual financial landscape, where retail users embrace instant payments while institutions rely on cheques for high-value transfers.",
+        "source": "The Policy Edge",
+        "published": "01 Dec 09:50 IST"
+      }
+    ],
+    "venture_vault": [
+      {
+        "headline": "Razor Capital Raises $75 Million Fund for Growth-Stage Startups",
+        "text": "Venture firm Razor Capital has raised a $75 million second fund dedicated to backing growth-stage startups in India. The fresh capital infusion will support maturing companies looking to scale their operations across key sectors. The fund closure reflects growing investor confidence in India's venture capital ecosystem.",
+        "source": "Dealroom",
+        "published": "30 Nov 19:12 IST"
+      },
+      {
+        "headline": "Bengaluru Startup Secures $75 Million to Build Reusable Rockets",
+        "text": "A Bengaluru-based spacetech startup has raised $75 million to develop reusable launch vehicles for space missions. The funding will accelerate research and prototype testing, positioning India's private aerospace sector alongside global innovators. This capital injection underscores expanding private sector participation in India's space economy.",
+        "source": "The Times of India",
+        "published": "30 Nov 12:42 IST"
+      }
+    ],
+    "geopolitics": [
+      {
+        "headline": "India-Canada Trade Deal Advances with $50 Billion Target by 2030",
+        "text": "Bilateral trade negotiations between India and Canada have advanced, establishing an ambitious trade target of $50 billion by 2030. The proposed agreement aims to facilitate commercial movement, reduce trade barriers, and boost bilateral investments. Expanding economic ties with Canada will help India diversify its international supply chains and strengthen market access in North America.",
+        "source": "BusinessLine",
+        "published": "30 Nov 12:52 IST"
+      },
+      {
+        "headline": "India and EU to Sign Free Trade Agreement in Brussels on 16 December",
+        "text": "India and the European Union are set to sign a comprehensive Free Trade Agreement in Brussels on 16 December. The agreement promises to reduce tariffs and establish closer economic integration between both markets. Securing this accord will enhance trade opportunities for Indian businesses and mark a major milestone in India's European diplomatic strategy.",
+        "source": "Industry Odisha",
+        "published": "01 Dec 03:30 IST"
+      }
+    ]
+  },
   "sources": {
-    "market_data": "Yahoo Finance (computed, session 2026-11-30)",
-    "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in",
-    "headlines": "Google News RSS, linking to the named publishers"
+    "big_story": [
+      {
+        "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+        "source": "CNBC"
+      },
+      {
+        "title": "India's GDP growth beats forecasts as consumers keep spending",
+        "source": "Reuters"
+      },
+      {
+        "title": "India’s 7.9% GDP Growth Puts It in a Rare Global League",
+        "source": "Open Magazine"
+      },
+      {
+        "title": "India’s economy registers growth of 7.9% in July-September quarter of FY 2026-27",
+        "source": "News On AIR"
+      },
+      {
+        "title": "Banks raise lending rates ahead of RBI's December policy decision",
+        "source": "bfsi.economictimes.indiatimes.com"
+      }
+    ],
+    "venture_vault": [
+      {
+        "title": "India: Spacetech startup Astrobase raises $75m funding led by Peak XV Partners",
+        "source": "DealStreetAsia"
+      },
+      {
+        "title": "Indian Rocket Engine Startup Astrobase Raises $75M Series A",
+        "source": "Wowtale"
+      },
+      {
+        "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Astrobase raises $75 million in Series A led by Peak XV, ADIA to build reusable rockets in India",
+        "source": "Moneycontrol.com"
+      }
+    ],
+    "daily_brief_1": [
+      {
+        "title": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "ITC Hotels block deal: British American Tobacco exits company, sells entire remaining 6.3% stake for ₹2,340 crore",
+        "source": "Upstox"
+      }
+    ],
+    "daily_brief_2": [
+      {
+        "title": "India bans sugar exports with immediate effect until September 2026",
+        "source": "DD News"
+      }
+    ],
+    "daily_brief_3": [
+      {
+        "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "India's Astrobase raises $75 million in Series A round with Abu Dhabi Investment Authority participation",
+        "source": "jawlah.co"
+      },
+      {
+        "title": "Astrobase raises $75 million in Series A led by Peak XV, ADIA to build reusable rockets in India",
+        "source": "Moneycontrol.com"
+      }
+    ],
+    "also_today": [
+      {
+        "title": "RBI Issues Final Guidelines for 'On Tap' Licensing of Urban Co-operative Banks",
+        "source": "FF News"
+      },
+      {
+        "title": "Banks raise lending rates ahead of RBI's December policy decision",
+        "source": "bfsi.economictimes.indiatimes.com"
+      },
+      {
+        "title": "Siemens Energy India Q4 FY26 results: Shares surge 6% on robust profit growth",
+        "source": "Alice Blue"
+      },
+      {
+        "title": "Ripik.ai Raises $14 Mn In Series B Funding Led By Gaja Capital",
+        "source": "BW Disrupt"
+      },
+      {
+        "title": "Ripik.ai Raises $14 Million in Series B Round Led by Gaja Capital",
+        "source": "https://ascendants.in/"
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "High stakes! India, US resume trade talks as tariff threat looms",
+        "source": "The Economic Times"
+      }
+    ],
+    "world_60": [
+      {
+        "title": "Global Markets Rally as Nvidia Faces Congressional Scrutiny Over AI Chip Exports",
+        "source": "FF News"
+      },
+      {
+        "title": "Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook",
+        "source": "WSJ"
+      },
+      {
+        "title": "Gold slips below $3,650, silver weakens as Fed tightening expectations persist - Kitco AM Report",
+        "source": "Kitco"
+      },
+      {
+        "title": "TSX futures climb as metal, oil prices gain; domestic GDP data eyed",
+        "source": "Reuters"
+      },
+      {
+        "title": "Ripik.ai Raises $14 Mn In Series B Funding Led By Gaja Capital",
+        "source": "BW Disrupt"
+      }
+    ],
+    "ipo_desk": [
+      {
+        "title": "TMC Transformers IPO: Price band set at ₹611-642 per share; issue opens on December 4",
+        "source": "CNBC TV18"
+      },
+      {
+        "title": "TMC Transformers IPO Opens Dec 4: Price Band Rs 611-642",
+        "source": "Rediff Money"
+      },
+      {
+        "title": "Encube Ethicals IPO to Open on 3 December with ₹2,830 Crore Offer; Check Price Band, Lot Size and Key Dates",
+        "source": "Kotak Neo"
+      },
+      {
+        "title": "Foodlink F&B Holdings (India) IPO Subscription Status Day 3: Issue Subscribed 3.10 Times",
+        "source": "HDFC Sky"
+      }
+    ],
+    "market_data": "Yahoo Finance (computed, session 2026-12-01)",
+    "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in"
   }
 }
