@@ -1,0 +1,592 @@
+{
+  "updated_ist": "2026-12-04",
+  "cover": {
+    "big_story_teaser": "Big Tech and NSA warn AI threatens traditional encryption, urging post-quantum upgrade.",
+    "venture_teaser": "Agtech startup FarMart raises $35 million in Series C funding led by IFDK and Orios.",
+    "market_watch_teaser": "LIVE AS OF 9:53 AM IST: Nifty 50 25,614.10 ▼ 0.13%",
+    "daily_brief_teaser": "ITC targets Vahdam acquisition while RBI MPC weighs rate hike and oil slides.",
+    "inbrief_2": "ITC eyes Vahdam tea acquisition",
+    "inbrief_3": "RBI MPC weighs 50 bps rate hike",
+    "inbrief_4": "Crude oil retreats on US supply",
+    "inbrief_1": "India, Israel Revive FTA Talks"
+  },
+  "big_story": {
+    "headline": "Big Tech Sounds AI Encryption Alarm",
+    "subhead": "NSA AND TECH GIANTS URGE IMMEDIATE UPGRADES TO POST-QUANTUM CYBERSECURITY PROTOCOLS",
+    "paragraphs": [
+      "Major technology companies including OpenAI and Nvidia, alongside the US National Security Agency, have issued urgent warnings regarding artificial intelligence threats to traditional encryption. As Nvidia Chief Executive Jensen Huang travels to Capitol Hill, tech giants are backing calls to overhaul digital security systems.",
+      "Rapid advancements in AI capabilities and quantum computing have heightened risks that legacy cryptographic standards could soon be cracked by automated algorithms. Government officials and corporate leaders are pushing for a rapid transition toward post-quantum cybersecurity to safeguard global networks.",
+      "The warnings have raised concerns across global financial markets regarding potential compliance costs and system vulnerabilities. Investors will be monitoring how quickly enterprises upgrade their cybersecurity defenses to prevent potential data breaches."
+    ],
+    "pullbox": "With AI and quantum advances threatening legacy digital locks, tech giants and the NSA are demanding an immediate shift to post-quantum cybersecurity to safeguard global networks.",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Seal_of_the_U.S._National_Security_Agency.svg/960px-Seal_of_the_U.S._National_Security_Agency.svg.png",
+      "alt": "National Security Agency"
+    }
+  },
+  "explains": {
+    "title": "What is Post-Quantum Cybersecurity?",
+    "paragraphs": [
+      "Post-quantum cybersecurity refers to next-generation encryption algorithms designed to resist attacks from advanced artificial intelligence systems and quantum computers. Traditional encryption relies on mathematical problems that standard computers find impossible to crack.",
+      "As AI and quantum systems develop unprecedented processing power, legacy security methods risk becoming obsolete. Post-quantum protocols introduce mathematical architectures that keep digital communication secure against advanced computing threats."
+    ]
+  },
+  "venture_vault": {
+    "paragraphs": [
+      "Agtech startup FarMart has raised $35 million in a Series C funding round led by Impact Fund Denmark, Orios Capital, and BIO. The platform connects food businesses with agri-retailers and farmers to optimize agricultural supply chains.",
+      "The new capital will enable FarMart to expand its distribution infrastructure and enhance its digital platform. Backed by prominent impact and venture funds, the company plans to scale its supply network across global markets."
+    ]
+  },
+  "market_watch": {
+    "indian": [
+      {
+        "name": "Sensex",
+        "value": "83,421.81 ▲ 0.07%",
+        "dir": "up",
+        "live": true
+      },
+      {
+        "name": "Nifty 50",
+        "value": "25,614.10 ▼ 0.13%",
+        "dir": "down",
+        "live": true
+      },
+      {
+        "name": "Nifty Bank",
+        "value": "63,062.25 ▼ 0.34%",
+        "dir": "down",
+        "live": true
+      }
+    ],
+    "asian": [
+      {
+        "name": "Nikkei 225",
+        "value": "61,609.90 ▲ 1.61%",
+        "dir": "up",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Hang Seng",
+        "value": "22,536.62 ▼ 0.56%",
+        "dir": "down",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Shanghai Comp.",
+        "value": "3,664.02 ▼ 0.10%",
+        "dir": "down",
+        "session_date": "2026-12-03"
+      }
+    ],
+    "european": [
+      {
+        "name": "FTSE 100",
+        "value": "10,926.52 ▲ 0.02%",
+        "dir": "up",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "DAX",
+        "value": "25,812.68 ▲ 0.04%",
+        "dir": "up",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "CAC 40",
+        "value": "8,365.59 ▲ 0.08%",
+        "dir": "up",
+        "session_date": "2026-12-03"
+      }
+    ],
+    "us": [
+      {
+        "name": "S&P 500",
+        "value": "7,405.98 ▲ 0.06%",
+        "dir": "up",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,773.02 ▲ 0.34%",
+        "dir": "up",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "51,156.90 ▼ 0.20%",
+        "dir": "down",
+        "session_date": "2026-12-03"
+      }
+    ],
+    "global": [
+      {
+        "name": "Dollar Index",
+        "value": "105.04 ▲ 0.19%",
+        "dir": "up",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Brent Crude",
+        "value": "$92.94/bbl",
+        "dir": "down",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,771/oz",
+        "dir": "up",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "US 10Y Yield",
+        "value": "5.08% ▼ 0.0 bp",
+        "dir": "down",
+        "session_date": "2026-12-03"
+      }
+    ],
+    "losers": [
+      "Grasim",
+      "HDFC Life",
+      "State Bank of India"
+    ],
+    "winners": [
+      "Max Healthcare",
+      "Dr. Reddy's",
+      "Cipla"
+    ],
+    "snapshot_strip": "Pharma and Energy led; PSU Banks and Banks lagged as the Nifty fell 0.13%",
+    "date_label": "DEC 2026",
+    "close_label": "LIVE AS OF 9:53 AM IST",
+    "live": true,
+    "session_date": "2026-12-04",
+    "ipo_desk": [
+      {
+        "name": "TMC Transformers",
+        "note": "₹550 cr public issue opens today"
+      },
+      {
+        "name": "Veritas Finance",
+        "note": "Sets price band at ₹333-351 per share"
+      },
+      {
+        "name": "InCred Holdings",
+        "note": "Seeks $1 billion valuation for India IPO"
+      }
+    ]
+  },
+  "data_desk": {
+    "commodities": [
+      {
+        "name": "Gold",
+        "unit": "$/oz",
+        "price": "3,771",
+        "day": "▲ 2.48%",
+        "week": "▲ 6.65%",
+        "dir": "up",
+        "dir_week": "up",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,5.2 4.1,7.3 8.3,6.0 12.4,4.6 16.6,5.5 20.7,6.3 24.8,11.6 29.0,8.8 33.1,10.0 37.2,4.7 41.4,3.0 45.5,4.6 49.7,3.0 53.8,6.4 57.9,7.6 62.1,12.2 66.2,12.1 70.3,13.5 74.5,13.0 78.6,17.9 82.8,20.2 86.9,27.0 91.0,21.6 95.2,25.1 99.3,26.2 103.4,22.0 107.6,21.0 111.7,22.5 115.9,20.4 120.0,16.8\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"16.8\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Silver",
+        "unit": "$/oz",
+        "price": "45.93",
+        "day": "▲ 3.82%",
+        "week": "▲ 14.67%",
+        "dir": "up",
+        "dir_week": "up",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,4.7 8.3,4.1 12.4,3.8 16.6,5.1 20.7,7.2 24.8,12.2 29.0,9.6 33.1,11.4 37.2,7.3 41.4,7.1 45.5,7.8 49.7,6.6 53.8,9.0 57.9,7.7 62.1,10.8 66.2,12.4 70.3,16.0 74.5,15.2 78.6,18.9 82.8,20.0 86.9,25.4 91.0,22.0 95.2,25.8 99.3,27.0 103.4,21.9 107.6,22.3 111.7,22.5 115.9,20.2 120.0,17.4\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"17.4\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Brent Crude",
+        "unit": "$/bbl",
+        "price": "92.94",
+        "day": "▼ 2.51%",
+        "week": "▼ 1.77%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,6.8 4.1,3.8 8.3,4.6 12.4,6.2 16.6,5.0 20.7,5.3 24.8,3.0 29.0,13.9 33.1,14.9 37.2,22.5 41.4,19.4 45.5,19.4 49.7,24.3 53.8,25.2 57.9,24.1 62.1,21.5 66.2,21.5 70.3,24.4 74.5,23.8 78.6,24.8 82.8,24.8 86.9,24.3 91.0,27.0 95.2,25.3 99.3,22.6 103.4,21.8 107.6,21.7 111.7,22.4 115.9,21.9 120.0,24.0\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"24.0\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "WTI Crude",
+        "unit": "$/bbl",
+        "price": "84.36",
+        "day": "▼ 3.02%",
+        "week": "▲ 0.81%",
+        "dir": "down",
+        "dir_week": "up",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,7.7 4.1,3.9 8.3,5.4 12.4,7.2 16.6,4.3 20.7,5.1 24.8,3.0 29.0,10.7 33.1,11.0 37.2,19.0 41.4,16.6 45.5,16.3 49.7,20.3 53.8,21.1 57.9,20.6 62.1,18.4 66.2,18.6 70.3,21.4 74.5,21.1 78.6,23.9 82.8,24.0 86.9,23.2 91.0,27.0 95.2,25.1 99.3,23.5 103.4,24.1 107.6,24.8 111.7,20.7 115.9,20.2 120.0,22.8\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"22.8\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-03"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Embassy REIT",
+        "price": "₹420.77",
+        "day": "▼ 0.44%",
+        "week": "▼ 0.42%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Nexus Select REIT",
+        "price": "₹160.00",
+        "day": "▲ 1.40%",
+        "week": "▼ 0.98%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-02"
+      },
+      {
+        "name": "Mindspace REIT",
+        "price": "₹497.38",
+        "day": "▲ 0.40%",
+        "week": "▼ 0.12%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-02"
+      },
+      {
+        "name": "Brookfield REIT",
+        "price": "₹314.56",
+        "day": "▼ 0.75%",
+        "week": "▼ 1.60%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-02"
+      },
+      {
+        "name": "PowerGrid InvIT",
+        "price": "₹93.24",
+        "day": "▼ 7.48%",
+        "week": "▼ 10.54%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-03"
+      }
+    ],
+    "caps": [
+      {
+        "name": "Nifty 50",
+        "tag": "Large cap",
+        "level": "25,648.50",
+        "day": -0.08,
+        "week": -0.91,
+        "month": 9.42,
+        "day_txt": "▼ 0.08%",
+        "week_txt": "▼ 0.91%",
+        "month_txt": "▲ 9.42%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "up",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Nifty Midcap 150",
+        "tag": "Mid cap",
+        "level": "22,725.30",
+        "day": 0.04,
+        "week": 0.33,
+        "month": 6.64,
+        "day_txt": "▲ 0.04%",
+        "week_txt": "▲ 0.33%",
+        "month_txt": "▲ 6.64%",
+        "dir": "up",
+        "dir_week": "up",
+        "dir_month": "up",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Nifty Smallcap 250",
+        "tag": "Small cap",
+        "level": "18,051.10",
+        "day": 0.2,
+        "week": 1.78,
+        "month": 6.24,
+        "day_txt": "▲ 0.20%",
+        "week_txt": "▲ 1.78%",
+        "month_txt": "▲ 6.24%",
+        "dir": "up",
+        "dir_week": "up",
+        "dir_month": "up",
+        "session_date": "2026-12-03"
+      }
+    ],
+    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"100.0\" width=\"22\" height=\"0.8\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"112.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.1</text><rect x=\"62.3\" y=\"100.0\" width=\"22\" height=\"6.0\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"118.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.9</text><rect x=\"90.3\" y=\"38.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"33.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+9.4</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"99.2\" width=\"22\" height=\"0.8\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"94.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.0</text><rect x=\"169.0\" y=\"97.8\" width=\"22\" height=\"2.2\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"92.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.3</text><rect x=\"197.0\" y=\"56.3\" width=\"22\" height=\"43.7\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"51.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+6.6</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"98.7\" width=\"22\" height=\"1.3\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"93.7\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.2</text><rect x=\"275.7\" y=\"88.3\" width=\"22\" height=\"11.7\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"83.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.8</text><rect x=\"303.7\" y=\"58.9\" width=\"22\" height=\"41.1\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"53.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+6.2</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
+    "funds": [
+      {
+        "name": "ICICI Pru Large Cap",
+        "cat": "Large cap",
+        "nav": "₹125.94",
+        "day": "▼ 0.11%",
+        "week": "▼ 0.54%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "MO Midcap 150 Index",
+        "cat": "Mid cap",
+        "nav": "₹41.28",
+        "day": "▼ 1.00%",
+        "week": "▲ 0.55%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-02"
+      },
+      {
+        "name": "Nippon Small Cap",
+        "cat": "Small cap",
+        "nav": "₹206.11",
+        "day": "▲ 0.25%",
+        "week": "▲ 1.70%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Parag Parikh Flexi Cap",
+        "cat": "Flexi cap",
+        "nav": "₹96.51",
+        "day": "▼ 0.96%",
+        "week": "▲ 0.78%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-02"
+      }
+    ],
+    "date_label": "DEC 2026",
+    "close_label": "CLOSE OF DEC 3",
+    "session_date": "2026-12-03",
+    "nav_label": "NAVS AS OF DEC 2"
+  },
+  "daily_brief": {
+    "story_1": {
+      "kicker": "Corporate | M&A",
+      "headline": "ITC Nears Acquisition of Vahdam Teas",
+      "paragraphs": [
+        "Diversified conglomerate ITC is nearing an agreement to acquire premium tea brand Vahdam to expand its footprint in the tea business. The acquisition is expected to be finalized within a month as negotiations reach advanced stages. The deal marks a strategic move by ITC to bolster its consumer health and wellness beverage portfolio.",
+        "Vahdam has built a global consumer base offering direct-to-consumer Indian teas to international markets. Integrating the brand into ITC’s distribution network is expected to accelerate its premium tea ambitions."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mumbai_Bandra-Worli_Sea_Link.jpg",
+        "alt": "Mumbai"
+      }
+    },
+    "story_2": {
+      "kicker": "Economy | Monetary Policy",
+      "headline": "RBI MPC Set to Weigh Second Consecutive Rate Hike",
+      "paragraphs": [
+        "The Reserve Bank of India’s Monetary Policy Committee is scheduled to announce its key decision today. Economists expect the central bank to implement a repo rate hike of up to 50 basis points. If executed, this move will mark the RBI’s second consecutive interest-rate increase.",
+        "Bond markets remain divided on the quantum of the hike ahead of the official announcement. Rate-sensitive sectors have dragged domestic benchmarks in early trade as investors maintain caution."
+      ]
+    },
+    "story_3": {
+      "kicker": "Global | Commodities",
+      "headline": "Crude Oil Slides as US Inventories Rise",
+      "paragraphs": [
+        "Brent crude prices slipped to $92.94 per barrel, dropping nearly $2 as surging U.S. crude inventories and record output offset Middle East geopolitical risks. Mounting stockpiles countered ongoing supply concerns stemming from recent Gulf tanker attacks. Traders continue to weigh rising American supply against regional tension."
+      ]
+    },
+    "also_today": {
+      "items": [
+        "HAL secures ₹2,312 crore contract from India to supply eight Dornier aircraft for Coast Guard.",
+        "IRCTC posts 15.5% growth in Q3 net profit to ₹395 crore.",
+        "India and Israel will resume free trade negotiations in Jerusalem to lower tariffs.",
+        "Deep-tech startup Anubal Fusion raises ₹25 crore from Rainmatter and Speciale Invest."
+      ]
+    }
+  },
+  "geopolitics": {
+    "kicker": "India x Israel | Trade Pact",
+    "headline": "India and Israel to Resume Free Trade Talks in Jerusalem",
+    "paragraphs": [
+      "India and Israel are set to resume official negotiations on a bilateral free trade agreement in Jerusalem. High on the agenda for the revived talks are significant tariff cuts and expanded market access across key commercial sectors. The move marks a renewed diplomatic effort to strengthen bilateral commerce and lower trade barriers between the two economies.",
+      "The talks align with India's ongoing strategy of leveraging free trade pacts to boost export competitiveness globally. Negotiators will focus on easing regulatory friction and securing favorable tariff terms for exporters. For Indian market participants, a successful pact could open up deeper trade channels in high-value industries across the region."
+    ],
+    "world_60": [
+      "Gold surges past $3,750 per ounce as US jobless claims fall",
+      "S&P 500 slips as Nvidia and Big Tech fall on AI cybersecurity fears",
+      "India signs ₹2,312 crore deal with HAL for eight Dornier aircraft",
+      "FarMart raises $35 million in Series C funding led by IFDK and Orios",
+      "Sugar prices rise as India extends duty-free raw sugar imports"
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/3840px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+      "alt": "New Delhi"
+    }
+  },
+  "more": {
+    "big_story": [
+      {
+        "headline": "BEML Bags ₹767 Crore Defence Order Under Make in India",
+        "text": "State-owned equipment manufacturer BEML has secured a major defence order worth ₹767 crore. The contract provides a strategic boost to the government's 'Make in India' initiative, reinforcing domestic manufacturing capabilities for critical defence equipment and strengthening public sector order books.",
+        "source": "India Business Trade",
+        "published": "03 Dec 18:18 IST"
+      },
+      {
+        "headline": "Panasonic Electric Works India Targets ₹12,000 Crore Revenue",
+        "text": "Panasonic Electric Works India has outlined an ambitious growth trajectory, aiming to achieve ₹12,000 crore in revenue by FY30. The target reflects growing demand for electrical and consumer equipment in India's expanding infrastructure and housing sectors.",
+        "source": "Business Standard",
+        "published": "03 Dec 20:32 IST"
+      }
+    ],
+    "venture_vault": [
+      {
+        "headline": "Razorpay Files Updated IPO Papers as B2B Unit Turns EBITDA Positive",
+        "text": "Indian fintech major Razorpay has submitted updated draft papers for its initial public offering after its domestic B2B operations achieved EBITDA profitability. The milestone marks a crucial step forward for one of India's largest payment gateways as it prepares to list on domestic exchanges.",
+        "source": "NDTV Profit",
+        "published": "03 Dec 11:52 IST"
+      },
+      {
+        "headline": "Astrobase Secures $75 Million for 3D-Printed Engine Rockets",
+        "text": "Indian spacetech startup Astrobase has raised $75 million to advance the development of rockets powered by 3D-printed engines. The funding round highlights rising investor confidence in India's private space sector and deep-tech manufacturing capabilities.",
+        "source": "3Druck.com",
+        "published": "03 Dec 16:50 IST"
+      }
+    ],
+    "geopolitics": [
+      {
+        "headline": "India Targets $1 Trillion Exports in Current Fiscal, Says Piyush Goyal",
+        "text": "Union Commerce Minister Piyush Goyal announced that India is targeting $1 trillion in total exports in the current fiscal year. The target underscores New Delhi's foreign trade strategy to expand market share globally through strategic agreements and enhanced domestic production.",
+        "source": "DD India",
+        "published": "03 Dec 22:45 IST"
+      },
+      {
+        "headline": "India Evaluates Trade Options Amid Looming US Tariff Discussions",
+        "text": "As discussions intensify over potential US trade tariffs, policymakers and exporters in India are assessing whether to negotiate, diversify market channels, or hold firm. The strategy will be vital to safeguarding trade momentum with one of India's top bilateral trading partners.",
+        "source": "The Federal",
+        "published": "04 Dec 06:30 IST"
+      }
+    ]
+  },
+  "sources": {
+    "big_story": [
+      {
+        "title": "Big Tech races to protect encryption from AI and quantum computers",
+        "source": "The Hindu"
+      },
+      {
+        "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+        "source": "Reuters"
+      },
+      {
+        "title": "OpenAI and Big Tech push for post-quantum cybersecurity",
+        "source": "YourStory.com"
+      },
+      {
+        "title": "Big Tech Warns AI Could Break Encryption as Nvidia's Huang Heads to Capitol Hill",
+        "source": "BigGo Finance"
+      }
+    ],
+    "venture_vault": [
+      {
+        "title": "FarMart Raises $35 Mn in Series C Funding Led by Impact Fund Denmark, Orios Capital and BIO",
+        "source": "Indian Startup Times"
+      },
+      {
+        "title": "FarMart raises $35 million in funding led by IFDK, Orios Capital and BIO",
+        "source": "Moneycontrol.com"
+      }
+    ],
+    "daily_brief_1": [
+      {
+        "title": "ITC nears Vahdam acquisition to tee off tea business; deal likely in a month",
+        "source": "The Economic Times"
+      }
+    ],
+    "daily_brief_2": [
+      {
+        "title": "RBI MPC decision today: Economists expect up to 50 bps repo rate hike",
+        "source": "bfsi.economictimes.indiatimes.com"
+      },
+      {
+        "title": "India’s RBI Set for a Second Consecutive Interest-Rate Hike",
+        "source": "Bloomberg.com"
+      }
+    ],
+    "daily_brief_3": [
+      {
+        "title": "Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears",
+        "source": "WSJ"
+      },
+      {
+        "title": "Oil falls nearly $2 as market weighs mounting supply and Gulf tanker attacks",
+        "source": "Yahoo Finance"
+      }
+    ],
+    "also_today": [
+      {
+        "title": "IRCTC’s Q3 net profit rises 15.5 pc to Rs 395 crore",
+        "source": "DD News"
+      },
+      {
+        "title": "India signs ₹2,312 crore deal with HAL for eight Dornier aircraft for Coast Guard",
+        "source": "DD News"
+      },
+      {
+        "title": "Anubal Fusion Raises Rs 25 Cr From Rainmatter, Speciale Invest To Advance Fusion Research",
+        "source": "BW Disrupt"
+      },
+      {
+        "title": "India, Israel to resume free trade talks in Jerusalem; tariff cuts, market access high on agenda",
+        "source": "Moneycontrol.com"
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "Israel, India set to revive negotiations on free trade pact",
+        "source": "The Arab Weekly"
+      },
+      {
+        "title": "India, Israel to resume free trade talks in Jerusalem; tariff cuts, market access high on agenda",
+        "source": "Moneycontrol.com"
+      }
+    ],
+    "world_60": [
+      {
+        "title": "India signs ₹2,312 crore deal with HAL for eight Dornier aircraft for Coast Guard",
+        "source": "DD News"
+      },
+      {
+        "title": "FarMart Raises $35 Mn in Series C Funding Led by Impact Fund Denmark, Orios Capital and BIO",
+        "source": "Indian Startup Times"
+      },
+      {
+        "title": "US stock market today: S&P 500 slips as Nvidia, Big Tech fall on AI cybersecurity fears",
+        "source": "CNBC TV18"
+      },
+      {
+        "title": "Sugar Prices Gain as India Extends Duty-Free Raw Sugar Imports",
+        "source": "TradingView"
+      },
+      {
+        "title": "Gold surges above $3,750, silver rallies as U.S. jobless claims fall - Kitco AM Report",
+        "source": "Kitco"
+      }
+    ],
+    "ipo_desk": [
+      {
+        "title": "TMC Transformers IPO opens today: Check price band, subscription, brokerages review",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Upcoming IPO: TMC Transformers’ ₹550 cr public issue; opening date, price band, other key financials for investors",
+        "source": "Livemint"
+      },
+      {
+        "title": "India's Veritas Finance Sets Price Band Of 333-351 Rupees Per Share For IPO - Newspaper Ad",
+        "source": "TradingView"
+      },
+      {
+        "title": "KKR-backed InCred Holdings seeks $1 billion valuation in India IPO",
+        "source": "Deccan Herald"
+      }
+    ],
+    "market_data": "Yahoo Finance (computed, session 2026-12-04)",
+    "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in"
+  }
+}
