@@ -1,121 +1,121 @@
 {
-  "updated_ist": "2026-12-04",
+  "updated_ist": "2026-12-05",
   "cover": {
-    "big_story_teaser": "Big Tech and NSA warn AI threatens traditional encryption, urging post-quantum upgrade.",
-    "venture_teaser": "Agtech startup FarMart raises $35 million in Series C funding led by IFDK and Orios.",
-    "market_watch_teaser": "LIVE AS OF 9:53 AM IST: Nifty 50 25,614.10 ▼ 0.13%",
-    "daily_brief_teaser": "ITC targets Vahdam acquisition while RBI MPC weighs rate hike and oil slides.",
-    "inbrief_2": "ITC eyes Vahdam tea acquisition",
-    "inbrief_3": "RBI MPC weighs 50 bps rate hike",
-    "inbrief_4": "Crude oil retreats on US supply",
-    "inbrief_1": "India, Israel Revive FTA Talks"
+    "big_story_teaser": "RBI delivers surprise 50 bps rate hike to 6% as inflation risks rise.",
+    "venture_teaser": "FarMart raises $35 million in Series C round led by Impact Fund Denmark.",
+    "market_watch_teaser": "As of 2026-12-04 close: Nifty 50 25,698.90 ▲ 0.20%",
+    "daily_brief_teaser": "Zetwerk buys OGO Energy, OpenAI fears dent tech, and India halts sugar exports",
+    "inbrief_2": "Zetwerk acquires OGO Energy",
+    "inbrief_3": "OpenAI fears hit tech stocks",
+    "inbrief_4": "Immediate ban on sugar exports",
+    "inbrief_1": "Modi Canada Visit for Trade Deal"
   },
   "big_story": {
-    "headline": "Big Tech Sounds AI Encryption Alarm",
-    "subhead": "NSA AND TECH GIANTS URGE IMMEDIATE UPGRADES TO POST-QUANTUM CYBERSECURITY PROTOCOLS",
+    "headline": "RBI's Jumbo Rate Shock",
+    "subhead": "THE RESERVE BANK OF INDIA RAISES REPO RATE BY 50 BASIS POINTS TO 6% TO TACKLE INFLATION",
     "paragraphs": [
-      "Major technology companies including OpenAI and Nvidia, alongside the US National Security Agency, have issued urgent warnings regarding artificial intelligence threats to traditional encryption. As Nvidia Chief Executive Jensen Huang travels to Capitol Hill, tech giants are backing calls to overhaul digital security systems.",
-      "Rapid advancements in AI capabilities and quantum computing have heightened risks that legacy cryptographic standards could soon be cracked by automated algorithms. Government officials and corporate leaders are pushing for a rapid transition toward post-quantum cybersecurity to safeguard global networks.",
-      "The warnings have raised concerns across global financial markets regarding potential compliance costs and system vulnerabilities. Investors will be monitoring how quickly enterprises upgrade their cybersecurity defenses to prevent potential data breaches."
+      "The Reserve Bank of India surprised financial markets by delivering a sharper-than-expected 50 basis point hike to its benchmark repo rate, taking it to 6%. The jumbo hike signals an aggressive stance by the central bank as domestic inflation risks continue to intensify. Despite the tighter monetary policy stance, Indian stock markets closed higher in the last session, with the Sensex rising 0.52% and the Nifty 50 gaining 0.20%.",
+      "Central bank officials highlighted growing inflationary pressure as the primary driver behind the outsized policy decision. Alongside the half-point rate increase, the RBI introduced measures to deepen India's debt market by liberalising foreign investment rules. The monetary authority also announced plans allowing lenders to issue general-purpose bonds to relieve deposit pressures across the banking sector.",
+      "The larger-than-forecast rate hike aims to anchor inflation expectations, though analysts warn it may weigh on interest-sensitive sectors like housing demand. Market participants are now pricing in the potential for further monetary tightening ahead if price pressures remain stubborn. Investors will be monitoring how commercial banks transmit the rate increase to loan and deposit rates in coming weeks."
     ],
-    "pullbox": "With AI and quantum advances threatening legacy digital locks, tech giants and the NSA are demanding an immediate shift to post-quantum cybersecurity to safeguard global networks.",
+    "pullbox": "A jumbo 50 bps rate hike to 6% underscores the RBI's hawkish priority: curbing inflation even as borrowing costs for consumers and businesses rise.",
     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Seal_of_the_U.S._National_Security_Agency.svg/960px-Seal_of_the_U.S._National_Security_Agency.svg.png",
-      "alt": "National Security Agency"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+      "alt": "Reserve Bank of India"
     }
   },
   "explains": {
-    "title": "What is Post-Quantum Cybersecurity?",
+    "title": "What is the Repo Rate?",
     "paragraphs": [
-      "Post-quantum cybersecurity refers to next-generation encryption algorithms designed to resist attacks from advanced artificial intelligence systems and quantum computers. Traditional encryption relies on mathematical problems that standard computers find impossible to crack.",
-      "As AI and quantum systems develop unprecedented processing power, legacy security methods risk becoming obsolete. Post-quantum protocols introduce mathematical architectures that keep digital communication secure against advanced computing threats."
+      "The repo rate is the benchmark interest rate at which a country's central bank, such as the Reserve Bank of India, lends short-term money to commercial banks against government securities. It serves as the main lever for managing liquidity and money supply in the national economy.",
+      "When the central bank hikes the repo rate, commercial banks face higher borrowing costs, which they typically pass on to consumers through elevated interest rates on loans. This moderates aggregate credit demand and consumer spending, helping cool down economy-wide inflation."
     ]
   },
   "venture_vault": {
     "paragraphs": [
-      "Agtech startup FarMart has raised $35 million in a Series C funding round led by Impact Fund Denmark, Orios Capital, and BIO. The platform connects food businesses with agri-retailers and farmers to optimize agricultural supply chains.",
-      "The new capital will enable FarMart to expand its distribution infrastructure and enhance its digital platform. Backed by prominent impact and venture funds, the company plans to scale its supply network across global markets."
+      "Agri-tech startup FarMart has raised $35 million in a Series C funding round to expand its tech platform and supply chain network for farmers and agribusinesses. The funding round was led by Impact Fund Denmark, with participation from Orios Capital and BIO.",
+      "FarMart operates a digital platform connecting agricultural producers directly with enterprise buyers and food processors. The company plans to deploy the fresh capital to scale its supply chain infrastructure, expand its digital footprint across rural markets, and grow its international export channels."
     ]
   },
   "market_watch": {
     "indian": [
       {
         "name": "Sensex",
-        "value": "83,421.81 ▲ 0.07%",
+        "value": "83,796.94 ▲ 0.52%",
         "dir": "up",
-        "live": true
+        "session_date": "2026-12-04"
       },
       {
         "name": "Nifty 50",
-        "value": "25,614.10 ▼ 0.13%",
-        "dir": "down",
-        "live": true
+        "value": "25,698.90 ▲ 0.20%",
+        "dir": "up",
+        "session_date": "2026-12-04"
       },
       {
         "name": "Nifty Bank",
-        "value": "63,062.25 ▼ 0.34%",
-        "dir": "down",
-        "live": true
+        "value": "64,118.75 ▲ 1.33%",
+        "dir": "up",
+        "session_date": "2026-12-04"
       }
     ],
     "asian": [
       {
         "name": "Nikkei 225",
-        "value": "61,609.90 ▲ 1.61%",
-        "dir": "up",
-        "session_date": "2026-12-03"
+        "value": "59,944.73 ▼ 2.70%",
+        "dir": "down",
+        "session_date": "2026-12-04"
       },
       {
         "name": "Hang Seng",
-        "value": "22,536.62 ▼ 0.56%",
+        "value": "22,272.50 ▼ 1.17%",
         "dir": "down",
-        "session_date": "2026-12-03"
+        "session_date": "2026-12-04"
       },
       {
         "name": "Shanghai Comp.",
-        "value": "3,664.02 ▼ 0.10%",
+        "value": "3,618.69 ▼ 1.24%",
         "dir": "down",
-        "session_date": "2026-12-03"
+        "session_date": "2026-12-04"
       }
     ],
     "european": [
       {
         "name": "FTSE 100",
-        "value": "10,926.52 ▲ 0.02%",
+        "value": "10,976.26 ▲ 0.46%",
         "dir": "up",
-        "session_date": "2026-12-03"
+        "session_date": "2026-12-04"
       },
       {
         "name": "DAX",
-        "value": "25,812.68 ▲ 0.04%",
+        "value": "25,917.05 ▲ 0.40%",
         "dir": "up",
-        "session_date": "2026-12-03"
+        "session_date": "2026-12-04"
       },
       {
         "name": "CAC 40",
-        "value": "8,365.59 ▲ 0.08%",
-        "dir": "up",
-        "session_date": "2026-12-03"
+        "value": "8,347.40 ▼ 0.22%",
+        "dir": "down",
+        "session_date": "2026-12-04"
       }
     ],
     "us": [
       {
         "name": "S&P 500",
-        "value": "7,405.98 ▲ 0.06%",
-        "dir": "up",
-        "session_date": "2026-12-03"
+        "value": "7,297.07 ▼ 1.47%",
+        "dir": "down",
+        "session_date": "2026-12-04"
       },
       {
         "name": "Nasdaq",
-        "value": "24,773.02 ▲ 0.34%",
-        "dir": "up",
-        "session_date": "2026-12-03"
+        "value": "24,186.78 ▼ 2.37%",
+        "dir": "down",
+        "session_date": "2026-12-04"
       },
       {
         "name": "Dow Jones",
-        "value": "51,156.90 ▼ 0.20%",
+        "value": "50,760.80 ▼ 0.77%",
         "dir": "down",
-        "session_date": "2026-12-03"
+        "session_date": "2026-12-04"
       }
     ],
     "global": [
@@ -139,38 +139,37 @@
       },
       {
         "name": "US 10Y Yield",
-        "value": "5.08% ▼ 0.0 bp",
+        "value": "5.02% ▼ 5.4 bp",
         "dir": "down",
-        "session_date": "2026-12-03"
+        "session_date": "2026-12-04"
       }
     ],
     "losers": [
-      "Grasim",
-      "HDFC Life",
-      "State Bank of India"
+      "UltraTech Cement",
+      "Bajaj Finance",
+      "Trent"
     ],
     "winners": [
-      "Max Healthcare",
-      "Dr. Reddy's",
-      "Cipla"
+      "HCLTech",
+      "Wipro",
+      "Axis Bank"
     ],
-    "snapshot_strip": "Pharma and Energy led; PSU Banks and Banks lagged as the Nifty fell 0.13%",
+    "snapshot_strip": "PSU Banks and IT led; Auto and Energy lagged as the Nifty rose 0.20%",
     "date_label": "DEC 2026",
-    "close_label": "LIVE AS OF 9:53 AM IST",
-    "live": true,
+    "close_label": "AS OF FRIDAY'S CLOSE, DEC 4",
     "session_date": "2026-12-04",
     "ipo_desk": [
       {
-        "name": "TMC Transformers",
-        "note": "₹550 cr public issue opens today"
-      },
-      {
         "name": "Veritas Finance",
-        "note": "Sets price band at ₹333-351 per share"
+        "note": "Price band set at ₹333-351; opens Dec 9"
       },
       {
-        "name": "InCred Holdings",
-        "note": "Seeks $1 billion valuation for India IPO"
+        "name": "Monomark Engineering",
+        "note": "Day 3 issue subscribed 139.82 times"
+      },
+      {
+        "name": "Jio Platforms",
+        "note": "Sets ₹1,065-1,119 price band for mega IPO"
       }
     ]
   },
@@ -224,98 +223,98 @@
     "alternatives": [
       {
         "name": "Embassy REIT",
-        "price": "₹420.77",
-        "day": "▼ 0.44%",
-        "week": "▼ 0.42%",
-        "dir": "down",
+        "price": "₹423.03",
+        "day": "▲ 0.54%",
+        "week": "▼ 0.34%",
+        "dir": "up",
         "dir_week": "down",
-        "session_date": "2026-12-03"
+        "session_date": "2026-12-04"
       },
       {
         "name": "Nexus Select REIT",
-        "price": "₹160.00",
-        "day": "▲ 1.40%",
-        "week": "▼ 0.98%",
-        "dir": "up",
-        "dir_week": "down",
-        "session_date": "2026-12-02"
-      },
-      {
-        "name": "Mindspace REIT",
-        "price": "₹497.38",
-        "day": "▲ 0.40%",
-        "week": "▼ 0.12%",
-        "dir": "up",
-        "dir_week": "down",
-        "session_date": "2026-12-02"
-      },
-      {
-        "name": "Brookfield REIT",
-        "price": "₹314.56",
-        "day": "▼ 0.75%",
-        "week": "▼ 1.60%",
-        "dir": "down",
-        "dir_week": "down",
-        "session_date": "2026-12-02"
-      },
-      {
-        "name": "PowerGrid InvIT",
-        "price": "₹93.24",
-        "day": "▼ 7.48%",
-        "week": "▼ 10.54%",
+        "price": "₹159.91",
+        "day": "▼ 0.06%",
+        "week": "▼ 1.06%",
         "dir": "down",
         "dir_week": "down",
         "session_date": "2026-12-03"
+      },
+      {
+        "name": "Mindspace REIT",
+        "price": "₹496.83",
+        "day": "▼ 0.34%",
+        "week": "▼ 0.03%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Brookfield REIT",
+        "price": "₹315.59",
+        "day": "▲ 1.02%",
+        "week": "▼ 1.04%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "PowerGrid InvIT",
+        "price": "₹91.69",
+        "day": "▼ 1.66%",
+        "week": "▼ 11.88%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-04"
       }
     ],
     "caps": [
       {
         "name": "Nifty 50",
         "tag": "Large cap",
-        "level": "25,648.50",
-        "day": -0.08,
-        "week": -0.91,
-        "month": 9.42,
-        "day_txt": "▼ 0.08%",
-        "week_txt": "▼ 0.91%",
-        "month_txt": "▲ 9.42%",
-        "dir": "down",
-        "dir_week": "down",
+        "level": "25,698.90",
+        "day": 0.2,
+        "week": 0.36,
+        "month": 7.93,
+        "day_txt": "▲ 0.20%",
+        "week_txt": "▲ 0.36%",
+        "month_txt": "▲ 7.93%",
+        "dir": "up",
+        "dir_week": "up",
         "dir_month": "up",
-        "session_date": "2026-12-03"
+        "session_date": "2026-12-04"
       },
       {
         "name": "Nifty Midcap 150",
         "tag": "Mid cap",
-        "level": "22,725.30",
-        "day": 0.04,
-        "week": 0.33,
-        "month": 6.64,
-        "day_txt": "▲ 0.04%",
-        "week_txt": "▲ 0.33%",
-        "month_txt": "▲ 6.64%",
-        "dir": "up",
+        "level": "22,706.25",
+        "day": -0.08,
+        "week": 0.24,
+        "month": 5.5,
+        "day_txt": "▼ 0.08%",
+        "week_txt": "▲ 0.24%",
+        "month_txt": "▲ 5.50%",
+        "dir": "down",
         "dir_week": "up",
         "dir_month": "up",
-        "session_date": "2026-12-03"
+        "session_date": "2026-12-04"
       },
       {
         "name": "Nifty Smallcap 250",
         "tag": "Small cap",
-        "level": "18,051.10",
-        "day": 0.2,
-        "week": 1.78,
-        "month": 6.24,
-        "day_txt": "▲ 0.20%",
-        "week_txt": "▲ 1.78%",
-        "month_txt": "▲ 6.24%",
-        "dir": "up",
+        "level": "18,005.75",
+        "day": -0.25,
+        "week": 0.99,
+        "month": 5.53,
+        "day_txt": "▼ 0.25%",
+        "week_txt": "▲ 0.99%",
+        "month_txt": "▲ 5.53%",
+        "dir": "down",
         "dir_week": "up",
         "dir_month": "up",
-        "session_date": "2026-12-03"
+        "session_date": "2026-12-04"
       }
     ],
-    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"100.0\" width=\"22\" height=\"0.8\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"112.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.1</text><rect x=\"62.3\" y=\"100.0\" width=\"22\" height=\"6.0\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"118.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.9</text><rect x=\"90.3\" y=\"38.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"33.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+9.4</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"99.2\" width=\"22\" height=\"0.8\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"94.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.0</text><rect x=\"169.0\" y=\"97.8\" width=\"22\" height=\"2.2\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"92.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.3</text><rect x=\"197.0\" y=\"56.3\" width=\"22\" height=\"43.7\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"51.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+6.6</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"98.7\" width=\"22\" height=\"1.3\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"93.7\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.2</text><rect x=\"275.7\" y=\"88.3\" width=\"22\" height=\"11.7\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"83.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.8</text><rect x=\"303.7\" y=\"58.9\" width=\"22\" height=\"41.1\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"53.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+6.2</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
+    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"98.4\" width=\"22\" height=\"1.6\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"93.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.2</text><rect x=\"62.3\" y=\"97.2\" width=\"22\" height=\"2.8\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"92.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.4</text><rect x=\"90.3\" y=\"38.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"33.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+7.9</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"100.0\" width=\"22\" height=\"0.8\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"112.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.1</text><rect x=\"169.0\" y=\"98.1\" width=\"22\" height=\"1.9\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"93.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.2</text><rect x=\"197.0\" y=\"57.0\" width=\"22\" height=\"43.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"52.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+5.5</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"100.0\" width=\"22\" height=\"2.0\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"114.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.2</text><rect x=\"275.7\" y=\"92.3\" width=\"22\" height=\"7.7\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"87.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.0</text><rect x=\"303.7\" y=\"56.8\" width=\"22\" height=\"43.2\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"51.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+5.5</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
     "funds": [
       {
         "name": "ICICI Pru Large Cap",
@@ -359,17 +358,17 @@
       }
     ],
     "date_label": "DEC 2026",
-    "close_label": "CLOSE OF DEC 3",
-    "session_date": "2026-12-03",
+    "close_label": "AS OF FRIDAY'S CLOSE, DEC 4",
+    "session_date": "2026-12-04",
     "nav_label": "NAVS AS OF DEC 2"
   },
   "daily_brief": {
     "story_1": {
-      "kicker": "Corporate | M&A",
-      "headline": "ITC Nears Acquisition of Vahdam Teas",
+      "kicker": "India | M&A & Cleantech",
+      "headline": "Zetwerk Acquires OGO Energy for ₹8 Crore",
       "paragraphs": [
-        "Diversified conglomerate ITC is nearing an agreement to acquire premium tea brand Vahdam to expand its footprint in the tea business. The acquisition is expected to be finalized within a month as negotiations reach advanced stages. The deal marks a strategic move by ITC to bolster its consumer health and wellness beverage portfolio.",
-        "Vahdam has built a global consumer base offering direct-to-consumer Indian teas to international markets. Integrating the brand into ITC’s distribution network is expected to accelerate its premium tea ambitions."
+        "Manufacturing services platform Zetwerk has agreed to acquire a 100% stake in OGOEnergy India for ₹8 crore to strengthen its renewable energy portfolio. The deal will enable Zetwerk to enhance its power electronics capabilities and expand its presence in battery energy storage systems (BESS). Notably, the acquisition price of ₹8 crore is lower than OGO India's annual revenue of ₹9 crore.",
+        "The takeover underscores Zetwerk's strategy to capitalise on rising demand for clean energy storage solutions. Following the acquisition announcement, Zetwerk shares recorded a minor fall of 1.53%."
       ],
       "image": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mumbai_Bandra-Worli_Sea_Link.jpg",
@@ -377,176 +376,162 @@
       }
     },
     "story_2": {
-      "kicker": "Economy | Monetary Policy",
-      "headline": "RBI MPC Set to Weigh Second Consecutive Rate Hike",
+      "kicker": "Global | Tech Markets",
+      "headline": "OpenAI Revenue Concerns Trigger Global Tech Sell-Off",
       "paragraphs": [
-        "The Reserve Bank of India’s Monetary Policy Committee is scheduled to announce its key decision today. Economists expect the central bank to implement a repo rate hike of up to 50 basis points. If executed, this move will mark the RBI’s second consecutive interest-rate increase.",
-        "Bond markets remain divided on the quantum of the hike ahead of the official announcement. Rate-sensitive sectors have dragged domestic benchmarks in early trade as investors maintain caution."
+        "Global technology and semiconductor shares tumbled after reports regarding OpenAI's revenue outlook revived valuation fears across AI markets. US stock futures slipped while the Philadelphia Semiconductor Index plunged 6.4%, with Intel dropping 6% and TSMC ADR falling below $360. The sell-off reflected growing market anxiety over the pace of monetization across artificial intelligence ventures.",
+        "Concerns spread quickly across international exchanges, hitting major tech names hard. Analysts noted that sudden sentiment shifts around AI financial returns are exposing vulnerability in high-flying chipmaker valuations."
       ]
     },
     "story_3": {
-      "kicker": "Global | Commodities",
-      "headline": "Crude Oil Slides as US Inventories Rise",
+      "kicker": "India | Trade Policy",
+      "headline": "India Bans Sugar Exports Until September 2026",
       "paragraphs": [
-        "Brent crude prices slipped to $92.94 per barrel, dropping nearly $2 as surging U.S. crude inventories and record output offset Middle East geopolitical risks. Mounting stockpiles countered ongoing supply concerns stemming from recent Gulf tanker attacks. Traders continue to weigh rising American supply against regional tension."
+        "The Indian government has banned sugar exports with immediate effect until September 2026. The policy decision is designed to protect domestic supply balance and stabilize retail domestic prices. The sudden export restriction is expected to immediately tighten trade dynamics across Indian agricultural commodities."
       ]
     },
     "also_today": {
       "items": [
-        "HAL secures ₹2,312 crore contract from India to supply eight Dornier aircraft for Coast Guard.",
-        "IRCTC posts 15.5% growth in Q3 net profit to ₹395 crore.",
-        "India and Israel will resume free trade negotiations in Jerusalem to lower tariffs.",
-        "Deep-tech startup Anubal Fusion raises ₹25 crore from Rainmatter and Speciale Invest."
+        "RBI outlines Payments Vision 2028 to expand India's digital payments ecosystem.",
+        "Defence Ministry signs a ₹2,312 crore deal with HAL for eight Dornier Coast Guard aircraft.",
+        "Agtech startup FarMart raises $35 million in a Series C funding round led by Impact Fund Denmark.",
+        "PM Modi to visit Canada on December 11-12 to seal a bilateral trade deal."
       ]
     }
   },
   "geopolitics": {
-    "kicker": "India x Israel | Trade Pact",
-    "headline": "India and Israel to Resume Free Trade Talks in Jerusalem",
+    "kicker": "India x Canada | Trade Reset",
+    "headline": "PM Modi to Visit Canada Dec 11-12 to Seal Free Trade Pact",
     "paragraphs": [
-      "India and Israel are set to resume official negotiations on a bilateral free trade agreement in Jerusalem. High on the agenda for the revived talks are significant tariff cuts and expanded market access across key commercial sectors. The move marks a renewed diplomatic effort to strengthen bilateral commerce and lower trade barriers between the two economies.",
-      "The talks align with India's ongoing strategy of leveraging free trade pacts to boost export competitiveness globally. Negotiators will focus on easing regulatory friction and securing favorable tariff terms for exporters. For Indian market participants, a successful pact could open up deeper trade channels in high-value industries across the region."
+      "Prime Minister Narendra Modi is scheduled to visit Canada on December 11-12 to finalize a landmark bilateral trade deal. The high-profile trip signals a significant diplomatic reset and strategic triumph for Indian foreign policy after extended bilateral friction. Both capitals are aiming to cement closer commercial ties as momentum builds toward a formal free trade agreement.",
+      "A completed pact is expected to lower market entry barriers and boost trade flows between the two nations across key export sectors. However, business leaders will closely track final tariff structures and regulatory terms to evaluate how effectively Indian exporters can capitalize on the new framework."
     ],
     "world_60": [
-      "Gold surges past $3,750 per ounce as US jobless claims fall",
-      "S&P 500 slips as Nvidia and Big Tech fall on AI cybersecurity fears",
-      "India signs ₹2,312 crore deal with HAL for eight Dornier aircraft",
-      "FarMart raises $35 million in Series C funding led by IFDK and Orios",
-      "Sugar prices rise as India extends duty-free raw sugar imports"
+      "Oil prices fell as WTI closed at $83.15 and Brent at $91.63 per barrel amid oversupply concerns.",
+      "Wall Street forecasts crude oil could plunge to $60 next year due to a global supply glut.",
+      "Gold prices dropped Rs 2,800 to Rs 1.25 lakh per 10g as US employment unexpectedly declined.",
+      "Dutch Envoy expects the strategic India-EU trade pact to take effect by mid-2027.",
+      "Trump's 17% tariff offer may not help India catch up with 52+ economic rivals."
     ],
     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/3840px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
-      "alt": "New Delhi"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg/330px-The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg",
+      "alt": "Narendra Modi"
     }
   },
   "more": {
     "big_story": [
       {
-        "headline": "BEML Bags ₹767 Crore Defence Order Under Make in India",
-        "text": "State-owned equipment manufacturer BEML has secured a major defence order worth ₹767 crore. The contract provides a strategic boost to the government's 'Make in India' initiative, reinforcing domestic manufacturing capabilities for critical defence equipment and strengthening public sector order books.",
-        "source": "India Business Trade",
-        "published": "03 Dec 18:18 IST"
+        "headline": "Zetwerk Acquires OGOEnergy India for ₹8 Crore",
+        "text": "Contract manufacturing unicorn Zetwerk is acquiring battery energy storage solutions startup OGOEnergy India for ₹8 crore to expand its presence in clean energy storage. The deal strengthens Zetwerk's battery capabilities and positions the company to tap into India's rapidly growing renewable energy ecosystem.",
+        "source": "The Economic Times",
+        "published": "04 Dec 12:53 IST"
       },
       {
-        "headline": "Panasonic Electric Works India Targets ₹12,000 Crore Revenue",
-        "text": "Panasonic Electric Works India has outlined an ambitious growth trajectory, aiming to achieve ₹12,000 crore in revenue by FY30. The target reflects growing demand for electrical and consumer equipment in India's expanding infrastructure and housing sectors.",
-        "source": "Business Standard",
-        "published": "03 Dec 20:32 IST"
+        "headline": "RBI Governor Sanjay Malhotra Update on India's Plastic Notes",
+        "text": "Reserve Bank of India Governor Sanjay Malhotra provided an update regarding the potential introduction of polymer or plastic banknotes in the country. Adopting durable plastic currency could extend note longevity, cut printing costs, and strengthen security features against counterfeiting across India's financial ecosystem.",
+        "source": "NDTV",
+        "published": "04 Dec 14:35 IST"
       }
     ],
     "venture_vault": [
       {
-        "headline": "Razorpay Files Updated IPO Papers as B2B Unit Turns EBITDA Positive",
-        "text": "Indian fintech major Razorpay has submitted updated draft papers for its initial public offering after its domestic B2B operations achieved EBITDA profitability. The milestone marks a crucial step forward for one of India's largest payment gateways as it prepares to list on domestic exchanges.",
-        "source": "NDTV Profit",
-        "published": "03 Dec 11:52 IST"
-      },
-      {
-        "headline": "Astrobase Secures $75 Million for 3D-Printed Engine Rockets",
-        "text": "Indian spacetech startup Astrobase has raised $75 million to advance the development of rockets powered by 3D-printed engines. The funding round highlights rising investor confidence in India's private space sector and deep-tech manufacturing capabilities.",
-        "source": "3Druck.com",
-        "published": "03 Dec 16:50 IST"
+        "headline": "Gaurav Munjal’s AI Venture Magic Inc Raises $11 Million",
+        "text": "Unacademy co-founder Gaurav Munjal has launched a new artificial intelligence startup named Magic Inc, which secured $11 million in funding. The move highlights how experienced Indian founders are pivoting toward cutting-edge AI technologies to capture global enterprise and consumer market opportunities.",
+        "source": "Entrepreneur India",
+        "published": "04 Dec 19:00 IST"
       }
     ],
     "geopolitics": [
       {
-        "headline": "India Targets $1 Trillion Exports in Current Fiscal, Says Piyush Goyal",
-        "text": "Union Commerce Minister Piyush Goyal announced that India is targeting $1 trillion in total exports in the current fiscal year. The target underscores New Delhi's foreign trade strategy to expand market share globally through strategic agreements and enhanced domestic production.",
-        "source": "DD India",
-        "published": "03 Dec 22:45 IST"
+        "headline": "India Pursuing Free Trade Deals With 6 Nations Across Regions",
+        "text": "India’s Commerce Ministry announced that the nation is currently negotiating free trade agreements with six countries, including Australia, Sri Lanka, Peru, Chile, and Israel. Securing these bilateral agreements aims to boost Indian exports, expand market access, and diversify supply chain resilience for domestic industries.",
+        "source": "DD News",
+        "published": "04 Dec 13:46 IST"
       },
       {
-        "headline": "India Evaluates Trade Options Amid Looming US Tariff Discussions",
-        "text": "As discussions intensify over potential US trade tariffs, policymakers and exporters in India are assessing whether to negotiate, diversify market channels, or hold firm. The strategy will be vital to safeguarding trade momentum with one of India's top bilateral trading partners.",
-        "source": "The Federal",
-        "published": "04 Dec 06:30 IST"
+        "headline": "Shashi Tharoor Emphasizes Unified Indian Foreign Policy Vision",
+        "text": "Senior diplomat and politician Shashi Tharoor stated that national diplomacy operates on a unified Indian foreign policy rather than distinct party agendas from the BJP or Congress. His remarks highlight India's cross-party consensus on strategic autonomy, global partnerships, and national interest on the international stage.",
+        "source": "MorungExpress",
+        "published": "04 Dec 18:04 IST"
       }
     ]
   },
   "sources": {
     "big_story": [
       {
-        "title": "Big Tech races to protect encryption from AI and quantum computers",
-        "source": "The Hindu"
+        "title": "India’s RBI Delivers Bigger-Than-Forecast Half-Point Hike",
+        "source": "Bloomberg.com"
       },
       {
-        "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+        "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike",
         "source": "Reuters"
       },
       {
-        "title": "OpenAI and Big Tech push for post-quantum cybersecurity",
-        "source": "YourStory.com"
+        "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+        "source": "CNBC"
       },
       {
-        "title": "Big Tech Warns AI Could Break Encryption as Nvidia's Huang Heads to Capitol Hill",
-        "source": "BigGo Finance"
+        "title": "RBI raises repo rate to 6%, liberalises foreign investment to deepen India’s debt market",
+        "source": "ET Government"
       }
     ],
     "venture_vault": [
       {
         "title": "FarMart Raises $35 Mn in Series C Funding Led by Impact Fund Denmark, Orios Capital and BIO",
         "source": "Indian Startup Times"
-      },
-      {
-        "title": "FarMart raises $35 million in funding led by IFDK, Orios Capital and BIO",
-        "source": "Moneycontrol.com"
       }
     ],
     "daily_brief_1": [
       {
-        "title": "ITC nears Vahdam acquisition to tee off tea business; deal likely in a month",
-        "source": "The Economic Times"
+        "title": "Zetwerk Acquires OGO Energy India for ₹8 Crore to Expand Battery Storage Business; Shares Fall 1.53%",
+        "source": "HDFC Sky"
+      },
+      {
+        "title": "Zetwerk to acquire 100% OGO India to strengthen power electronics capabilities",
+        "source": "Deccan Herald"
+      },
+      {
+        "title": "Zetwerk to buy battery maker Ogo India for Rs 8 crore, less than its Rs 9 crore annual revenue",
+        "source": "Indian Startup News"
+      },
+      {
+        "title": "Zetwerk Acquires OGO Energy India for ₹8 Crore to Expand Battery and BESS Capabilities",
+        "source": "Saur Energy"
       }
     ],
     "daily_brief_2": [
       {
-        "title": "RBI MPC decision today: Economists expect up to 50 bps repo rate hike",
-        "source": "bfsi.economictimes.indiatimes.com"
+        "title": "Futures Slip on OpenAI Revenue Worries, Looming US Jobs Report",
+        "source": "Bloomberg.com"
       },
       {
-        "title": "India’s RBI Set for a Second Consecutive Interest-Rate Hike",
-        "source": "Bloomberg.com"
+        "title": "Nvidia Quarterly Filing Delay Rumor Triggers Selloff; Philadelphia Semiconductor Index Plunges 6.4%, TSMC ADR Falls Below $360",
+        "source": "BigGo Finance"
+      },
+      {
+        "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+        "source": "Investor's Business Daily"
+      },
+      {
+        "title": "Intel (NASDAQ: INTC) stock falls 6% as OpenAI revenue concerns hit semiconductor shares",
+        "source": "Beinsure"
       }
     ],
     "daily_brief_3": [
       {
-        "title": "Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears",
-        "source": "WSJ"
+        "title": "India bans sugar exports with immediate effect until September 2026",
+        "source": "DD News"
       },
       {
-        "title": "Oil falls nearly $2 as market weighs mounting supply and Gulf tanker attacks",
-        "source": "Yahoo Finance"
+        "title": "Sugar Price India, 5 Dec 2026: Policy Shift Tightens Balance",
+        "source": "CMB News"
       }
     ],
     "also_today": [
       {
-        "title": "IRCTC’s Q3 net profit rises 15.5 pc to Rs 395 crore",
-        "source": "DD News"
+        "title": "RBI announces its ‘Payments Vision 2028’, outlining roadmap to strengthen & expand India’s rapidly growing digital payments ecosystem | Akashvani News",
+        "source": "News On AIR"
       },
-      {
-        "title": "India signs ₹2,312 crore deal with HAL for eight Dornier aircraft for Coast Guard",
-        "source": "DD News"
-      },
-      {
-        "title": "Anubal Fusion Raises Rs 25 Cr From Rainmatter, Speciale Invest To Advance Fusion Research",
-        "source": "BW Disrupt"
-      },
-      {
-        "title": "India, Israel to resume free trade talks in Jerusalem; tariff cuts, market access high on agenda",
-        "source": "Moneycontrol.com"
-      }
-    ],
-    "geopolitics": [
-      {
-        "title": "Israel, India set to revive negotiations on free trade pact",
-        "source": "The Arab Weekly"
-      },
-      {
-        "title": "India, Israel to resume free trade talks in Jerusalem; tariff cuts, market access high on agenda",
-        "source": "Moneycontrol.com"
-      }
-    ],
-    "world_60": [
       {
         "title": "India signs ₹2,312 crore deal with HAL for eight Dornier aircraft for Coast Guard",
         "source": "DD News"
@@ -556,34 +541,62 @@
         "source": "Indian Startup Times"
       },
       {
-        "title": "US stock market today: S&P 500 slips as Nvidia, Big Tech fall on AI cybersecurity fears",
-        "source": "CNBC TV18"
+        "title": "PM Modi to visit Canada on December 11-12 to seal trade deal",
+        "source": "The Hindu"
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "PM Modi to visit Canada on December 11-12 to seal trade deal",
+        "source": "The Hindu"
       },
       {
-        "title": "Sugar Prices Gain as India Extends Duty-Free Raw Sugar Imports",
-        "source": "TradingView"
+        "title": "India’s Modi to visit Canada as countries look toward free trade deal",
+        "source": "Global News"
       },
       {
-        "title": "Gold surges above $3,750, silver rallies as U.S. jobless claims fall - Kitco AM Report",
-        "source": "Kitco"
+        "title": "Opinion | India-Canada Reset: A Diplomatic Triumph For Modi’s Foreign Policy And India’s Rising Global Infl",
+        "source": "News18"
+      }
+    ],
+    "world_60": [
+      {
+        "title": "Trump's 17% tariff offer may not help India catch up with 52+ rivals",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Dutch Envoy Expects India-EU Trade Pact to Take Effect by Mid-2027, Hails Strategic Partnership",
+        "source": "Open Magazine"
+      },
+      {
+        "title": "Wall Street Says Oil Could Plunge to $60 Next Year as Supply Glut Meets Slowing Demand",
+        "source": "BigGo Finance"
+      },
+      {
+        "title": "Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63",
+        "source": "EnergyNow.com"
+      },
+      {
+        "title": "Gold Prices Drop Rs 2,800 to Rs 1.25 Lakh/10gm; Silver Steady",
+        "source": "Rediff MoneyWiz"
       }
     ],
     "ipo_desk": [
       {
-        "title": "TMC Transformers IPO opens today: Check price band, subscription, brokerages review",
-        "source": "The Economic Times"
-      },
-      {
-        "title": "Upcoming IPO: TMC Transformers’ ₹550 cr public issue; opening date, price band, other key financials for investors",
-        "source": "Livemint"
+        "title": "Veritas Finance IPO to open on Dec 9; price band fixed at Rs 333-351",
+        "source": "bfsi.economictimes.indiatimes.com"
       },
       {
         "title": "India's Veritas Finance Sets Price Band Of 333-351 Rupees Per Share For IPO - Newspaper Ad",
         "source": "TradingView"
       },
       {
-        "title": "KKR-backed InCred Holdings seeks $1 billion valuation in India IPO",
-        "source": "Deccan Herald"
+        "title": "Monomark Engineering (India) IPO Subscription Status Day 3: Issue Subscribed 139.82 Times",
+        "source": "HDFC Sky"
+      },
+      {
+        "title": "Jio Platforms sets Rs 1,065-1,119 per share price band for Rs 302.13 billion IPO",
+        "source": "Indian Infrastructure Magazine"
       }
     ],
     "market_data": "Yahoo Finance (computed, session 2026-12-04)",

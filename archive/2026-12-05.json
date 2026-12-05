@@ -1,0 +1,605 @@
+{
+  "updated_ist": "2026-12-05",
+  "cover": {
+    "big_story_teaser": "RBI delivers surprise 50 bps rate hike to 6% as inflation risks rise.",
+    "venture_teaser": "FarMart raises $35 million in Series C round led by Impact Fund Denmark.",
+    "market_watch_teaser": "As of 2026-12-04 close: Nifty 50 25,698.90 ▲ 0.20%",
+    "daily_brief_teaser": "Zetwerk buys OGO Energy, OpenAI fears dent tech, and India halts sugar exports",
+    "inbrief_2": "Zetwerk acquires OGO Energy",
+    "inbrief_3": "OpenAI fears hit tech stocks",
+    "inbrief_4": "Immediate ban on sugar exports",
+    "inbrief_1": "Modi Canada Visit for Trade Deal"
+  },
+  "big_story": {
+    "headline": "RBI's Jumbo Rate Shock",
+    "subhead": "THE RESERVE BANK OF INDIA RAISES REPO RATE BY 50 BASIS POINTS TO 6% TO TACKLE INFLATION",
+    "paragraphs": [
+      "The Reserve Bank of India surprised financial markets by delivering a sharper-than-expected 50 basis point hike to its benchmark repo rate, taking it to 6%. The jumbo hike signals an aggressive stance by the central bank as domestic inflation risks continue to intensify. Despite the tighter monetary policy stance, Indian stock markets closed higher in the last session, with the Sensex rising 0.52% and the Nifty 50 gaining 0.20%.",
+      "Central bank officials highlighted growing inflationary pressure as the primary driver behind the outsized policy decision. Alongside the half-point rate increase, the RBI introduced measures to deepen India's debt market by liberalising foreign investment rules. The monetary authority also announced plans allowing lenders to issue general-purpose bonds to relieve deposit pressures across the banking sector.",
+      "The larger-than-forecast rate hike aims to anchor inflation expectations, though analysts warn it may weigh on interest-sensitive sectors like housing demand. Market participants are now pricing in the potential for further monetary tightening ahead if price pressures remain stubborn. Investors will be monitoring how commercial banks transmit the rate increase to loan and deposit rates in coming weeks."
+    ],
+    "pullbox": "A jumbo 50 bps rate hike to 6% underscores the RBI's hawkish priority: curbing inflation even as borrowing costs for consumers and businesses rise.",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+      "alt": "Reserve Bank of India"
+    }
+  },
+  "explains": {
+    "title": "What is the Repo Rate?",
+    "paragraphs": [
+      "The repo rate is the benchmark interest rate at which a country's central bank, such as the Reserve Bank of India, lends short-term money to commercial banks against government securities. It serves as the main lever for managing liquidity and money supply in the national economy.",
+      "When the central bank hikes the repo rate, commercial banks face higher borrowing costs, which they typically pass on to consumers through elevated interest rates on loans. This moderates aggregate credit demand and consumer spending, helping cool down economy-wide inflation."
+    ]
+  },
+  "venture_vault": {
+    "paragraphs": [
+      "Agri-tech startup FarMart has raised $35 million in a Series C funding round to expand its tech platform and supply chain network for farmers and agribusinesses. The funding round was led by Impact Fund Denmark, with participation from Orios Capital and BIO.",
+      "FarMart operates a digital platform connecting agricultural producers directly with enterprise buyers and food processors. The company plans to deploy the fresh capital to scale its supply chain infrastructure, expand its digital footprint across rural markets, and grow its international export channels."
+    ]
+  },
+  "market_watch": {
+    "indian": [
+      {
+        "name": "Sensex",
+        "value": "83,796.94 ▲ 0.52%",
+        "dir": "up",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Nifty 50",
+        "value": "25,698.90 ▲ 0.20%",
+        "dir": "up",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Nifty Bank",
+        "value": "64,118.75 ▲ 1.33%",
+        "dir": "up",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "asian": [
+      {
+        "name": "Nikkei 225",
+        "value": "59,944.73 ▼ 2.70%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Hang Seng",
+        "value": "22,272.50 ▼ 1.17%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Shanghai Comp.",
+        "value": "3,618.69 ▼ 1.24%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "european": [
+      {
+        "name": "FTSE 100",
+        "value": "10,976.26 ▲ 0.46%",
+        "dir": "up",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "DAX",
+        "value": "25,917.05 ▲ 0.40%",
+        "dir": "up",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "CAC 40",
+        "value": "8,347.40 ▼ 0.22%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "us": [
+      {
+        "name": "S&P 500",
+        "value": "7,297.07 ▼ 1.47%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,186.78 ▼ 2.37%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,760.80 ▼ 0.77%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "global": [
+      {
+        "name": "Dollar Index",
+        "value": "105.04 ▲ 0.19%",
+        "dir": "up",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Brent Crude",
+        "value": "$92.94/bbl",
+        "dir": "down",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,771/oz",
+        "dir": "up",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "US 10Y Yield",
+        "value": "5.02% ▼ 5.4 bp",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "losers": [
+      "UltraTech Cement",
+      "Bajaj Finance",
+      "Trent"
+    ],
+    "winners": [
+      "HCLTech",
+      "Wipro",
+      "Axis Bank"
+    ],
+    "snapshot_strip": "PSU Banks and IT led; Auto and Energy lagged as the Nifty rose 0.20%",
+    "date_label": "DEC 2026",
+    "close_label": "AS OF FRIDAY'S CLOSE, DEC 4",
+    "session_date": "2026-12-04",
+    "ipo_desk": [
+      {
+        "name": "Veritas Finance",
+        "note": "Price band set at ₹333-351; opens Dec 9"
+      },
+      {
+        "name": "Monomark Engineering",
+        "note": "Day 3 issue subscribed 139.82 times"
+      },
+      {
+        "name": "Jio Platforms",
+        "note": "Sets ₹1,065-1,119 price band for mega IPO"
+      }
+    ]
+  },
+  "data_desk": {
+    "commodities": [
+      {
+        "name": "Gold",
+        "unit": "$/oz",
+        "price": "3,771",
+        "day": "▲ 2.48%",
+        "week": "▲ 6.65%",
+        "dir": "up",
+        "dir_week": "up",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,5.2 4.1,7.3 8.3,6.0 12.4,4.6 16.6,5.5 20.7,6.3 24.8,11.6 29.0,8.8 33.1,10.0 37.2,4.7 41.4,3.0 45.5,4.6 49.7,3.0 53.8,6.4 57.9,7.6 62.1,12.2 66.2,12.1 70.3,13.5 74.5,13.0 78.6,17.9 82.8,20.2 86.9,27.0 91.0,21.6 95.2,25.1 99.3,26.2 103.4,22.0 107.6,21.0 111.7,22.5 115.9,20.4 120.0,16.8\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"16.8\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Silver",
+        "unit": "$/oz",
+        "price": "45.93",
+        "day": "▲ 3.82%",
+        "week": "▲ 14.67%",
+        "dir": "up",
+        "dir_week": "up",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,4.7 8.3,4.1 12.4,3.8 16.6,5.1 20.7,7.2 24.8,12.2 29.0,9.6 33.1,11.4 37.2,7.3 41.4,7.1 45.5,7.8 49.7,6.6 53.8,9.0 57.9,7.7 62.1,10.8 66.2,12.4 70.3,16.0 74.5,15.2 78.6,18.9 82.8,20.0 86.9,25.4 91.0,22.0 95.2,25.8 99.3,27.0 103.4,21.9 107.6,22.3 111.7,22.5 115.9,20.2 120.0,17.4\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"17.4\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Brent Crude",
+        "unit": "$/bbl",
+        "price": "92.94",
+        "day": "▼ 2.51%",
+        "week": "▼ 1.77%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,6.8 4.1,3.8 8.3,4.6 12.4,6.2 16.6,5.0 20.7,5.3 24.8,3.0 29.0,13.9 33.1,14.9 37.2,22.5 41.4,19.4 45.5,19.4 49.7,24.3 53.8,25.2 57.9,24.1 62.1,21.5 66.2,21.5 70.3,24.4 74.5,23.8 78.6,24.8 82.8,24.8 86.9,24.3 91.0,27.0 95.2,25.3 99.3,22.6 103.4,21.8 107.6,21.7 111.7,22.4 115.9,21.9 120.0,24.0\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"24.0\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "WTI Crude",
+        "unit": "$/bbl",
+        "price": "84.36",
+        "day": "▼ 3.02%",
+        "week": "▲ 0.81%",
+        "dir": "down",
+        "dir_week": "up",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,7.7 4.1,3.9 8.3,5.4 12.4,7.2 16.6,4.3 20.7,5.1 24.8,3.0 29.0,10.7 33.1,11.0 37.2,19.0 41.4,16.6 45.5,16.3 49.7,20.3 53.8,21.1 57.9,20.6 62.1,18.4 66.2,18.6 70.3,21.4 74.5,21.1 78.6,23.9 82.8,24.0 86.9,23.2 91.0,27.0 95.2,25.1 99.3,23.5 103.4,24.1 107.6,24.8 111.7,20.7 115.9,20.2 120.0,22.8\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"22.8\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-03"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Embassy REIT",
+        "price": "₹423.03",
+        "day": "▲ 0.54%",
+        "week": "▼ 0.34%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Nexus Select REIT",
+        "price": "₹159.91",
+        "day": "▼ 0.06%",
+        "week": "▼ 1.06%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Mindspace REIT",
+        "price": "₹496.83",
+        "day": "▼ 0.34%",
+        "week": "▼ 0.03%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Brookfield REIT",
+        "price": "₹315.59",
+        "day": "▲ 1.02%",
+        "week": "▼ 1.04%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "PowerGrid InvIT",
+        "price": "₹91.69",
+        "day": "▼ 1.66%",
+        "week": "▼ 11.88%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "caps": [
+      {
+        "name": "Nifty 50",
+        "tag": "Large cap",
+        "level": "25,698.90",
+        "day": 0.2,
+        "week": 0.36,
+        "month": 7.93,
+        "day_txt": "▲ 0.20%",
+        "week_txt": "▲ 0.36%",
+        "month_txt": "▲ 7.93%",
+        "dir": "up",
+        "dir_week": "up",
+        "dir_month": "up",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Nifty Midcap 150",
+        "tag": "Mid cap",
+        "level": "22,706.25",
+        "day": -0.08,
+        "week": 0.24,
+        "month": 5.5,
+        "day_txt": "▼ 0.08%",
+        "week_txt": "▲ 0.24%",
+        "month_txt": "▲ 5.50%",
+        "dir": "down",
+        "dir_week": "up",
+        "dir_month": "up",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Nifty Smallcap 250",
+        "tag": "Small cap",
+        "level": "18,005.75",
+        "day": -0.25,
+        "week": 0.99,
+        "month": 5.53,
+        "day_txt": "▼ 0.25%",
+        "week_txt": "▲ 0.99%",
+        "month_txt": "▲ 5.53%",
+        "dir": "down",
+        "dir_week": "up",
+        "dir_month": "up",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"98.4\" width=\"22\" height=\"1.6\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"93.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.2</text><rect x=\"62.3\" y=\"97.2\" width=\"22\" height=\"2.8\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"92.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.4</text><rect x=\"90.3\" y=\"38.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"33.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+7.9</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"100.0\" width=\"22\" height=\"0.8\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"112.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.1</text><rect x=\"169.0\" y=\"98.1\" width=\"22\" height=\"1.9\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"93.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.2</text><rect x=\"197.0\" y=\"57.0\" width=\"22\" height=\"43.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"52.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+5.5</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"100.0\" width=\"22\" height=\"2.0\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"114.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.2</text><rect x=\"275.7\" y=\"92.3\" width=\"22\" height=\"7.7\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"87.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.0</text><rect x=\"303.7\" y=\"56.8\" width=\"22\" height=\"43.2\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"51.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+5.5</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
+    "funds": [
+      {
+        "name": "ICICI Pru Large Cap",
+        "cat": "Large cap",
+        "nav": "₹125.94",
+        "day": "▼ 0.11%",
+        "week": "▼ 0.54%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "MO Midcap 150 Index",
+        "cat": "Mid cap",
+        "nav": "₹41.28",
+        "day": "▼ 1.00%",
+        "week": "▲ 0.55%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-02"
+      },
+      {
+        "name": "Nippon Small Cap",
+        "cat": "Small cap",
+        "nav": "₹206.11",
+        "day": "▲ 0.25%",
+        "week": "▲ 1.70%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Parag Parikh Flexi Cap",
+        "cat": "Flexi cap",
+        "nav": "₹96.51",
+        "day": "▼ 0.96%",
+        "week": "▲ 0.78%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-02"
+      }
+    ],
+    "date_label": "DEC 2026",
+    "close_label": "AS OF FRIDAY'S CLOSE, DEC 4",
+    "session_date": "2026-12-04",
+    "nav_label": "NAVS AS OF DEC 2"
+  },
+  "daily_brief": {
+    "story_1": {
+      "kicker": "India | M&A & Cleantech",
+      "headline": "Zetwerk Acquires OGO Energy for ₹8 Crore",
+      "paragraphs": [
+        "Manufacturing services platform Zetwerk has agreed to acquire a 100% stake in OGOEnergy India for ₹8 crore to strengthen its renewable energy portfolio. The deal will enable Zetwerk to enhance its power electronics capabilities and expand its presence in battery energy storage systems (BESS). Notably, the acquisition price of ₹8 crore is lower than OGO India's annual revenue of ₹9 crore.",
+        "The takeover underscores Zetwerk's strategy to capitalise on rising demand for clean energy storage solutions. Following the acquisition announcement, Zetwerk shares recorded a minor fall of 1.53%."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mumbai_Bandra-Worli_Sea_Link.jpg",
+        "alt": "Mumbai"
+      }
+    },
+    "story_2": {
+      "kicker": "Global | Tech Markets",
+      "headline": "OpenAI Revenue Concerns Trigger Global Tech Sell-Off",
+      "paragraphs": [
+        "Global technology and semiconductor shares tumbled after reports regarding OpenAI's revenue outlook revived valuation fears across AI markets. US stock futures slipped while the Philadelphia Semiconductor Index plunged 6.4%, with Intel dropping 6% and TSMC ADR falling below $360. The sell-off reflected growing market anxiety over the pace of monetization across artificial intelligence ventures.",
+        "Concerns spread quickly across international exchanges, hitting major tech names hard. Analysts noted that sudden sentiment shifts around AI financial returns are exposing vulnerability in high-flying chipmaker valuations."
+      ]
+    },
+    "story_3": {
+      "kicker": "India | Trade Policy",
+      "headline": "India Bans Sugar Exports Until September 2026",
+      "paragraphs": [
+        "The Indian government has banned sugar exports with immediate effect until September 2026. The policy decision is designed to protect domestic supply balance and stabilize retail domestic prices. The sudden export restriction is expected to immediately tighten trade dynamics across Indian agricultural commodities."
+      ]
+    },
+    "also_today": {
+      "items": [
+        "RBI outlines Payments Vision 2028 to expand India's digital payments ecosystem.",
+        "Defence Ministry signs a ₹2,312 crore deal with HAL for eight Dornier Coast Guard aircraft.",
+        "Agtech startup FarMart raises $35 million in a Series C funding round led by Impact Fund Denmark.",
+        "PM Modi to visit Canada on December 11-12 to seal a bilateral trade deal."
+      ]
+    }
+  },
+  "geopolitics": {
+    "kicker": "India x Canada | Trade Reset",
+    "headline": "PM Modi to Visit Canada Dec 11-12 to Seal Free Trade Pact",
+    "paragraphs": [
+      "Prime Minister Narendra Modi is scheduled to visit Canada on December 11-12 to finalize a landmark bilateral trade deal. The high-profile trip signals a significant diplomatic reset and strategic triumph for Indian foreign policy after extended bilateral friction. Both capitals are aiming to cement closer commercial ties as momentum builds toward a formal free trade agreement.",
+      "A completed pact is expected to lower market entry barriers and boost trade flows between the two nations across key export sectors. However, business leaders will closely track final tariff structures and regulatory terms to evaluate how effectively Indian exporters can capitalize on the new framework."
+    ],
+    "world_60": [
+      "Oil prices fell as WTI closed at $83.15 and Brent at $91.63 per barrel amid oversupply concerns.",
+      "Wall Street forecasts crude oil could plunge to $60 next year due to a global supply glut.",
+      "Gold prices dropped Rs 2,800 to Rs 1.25 lakh per 10g as US employment unexpectedly declined.",
+      "Dutch Envoy expects the strategic India-EU trade pact to take effect by mid-2027.",
+      "Trump's 17% tariff offer may not help India catch up with 52+ economic rivals."
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg/330px-The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg",
+      "alt": "Narendra Modi"
+    }
+  },
+  "more": {
+    "big_story": [
+      {
+        "headline": "Zetwerk Acquires OGOEnergy India for ₹8 Crore",
+        "text": "Contract manufacturing unicorn Zetwerk is acquiring battery energy storage solutions startup OGOEnergy India for ₹8 crore to expand its presence in clean energy storage. The deal strengthens Zetwerk's battery capabilities and positions the company to tap into India's rapidly growing renewable energy ecosystem.",
+        "source": "The Economic Times",
+        "published": "04 Dec 12:53 IST"
+      },
+      {
+        "headline": "RBI Governor Sanjay Malhotra Update on India's Plastic Notes",
+        "text": "Reserve Bank of India Governor Sanjay Malhotra provided an update regarding the potential introduction of polymer or plastic banknotes in the country. Adopting durable plastic currency could extend note longevity, cut printing costs, and strengthen security features against counterfeiting across India's financial ecosystem.",
+        "source": "NDTV",
+        "published": "04 Dec 14:35 IST"
+      }
+    ],
+    "venture_vault": [
+      {
+        "headline": "Gaurav Munjal’s AI Venture Magic Inc Raises $11 Million",
+        "text": "Unacademy co-founder Gaurav Munjal has launched a new artificial intelligence startup named Magic Inc, which secured $11 million in funding. The move highlights how experienced Indian founders are pivoting toward cutting-edge AI technologies to capture global enterprise and consumer market opportunities.",
+        "source": "Entrepreneur India",
+        "published": "04 Dec 19:00 IST"
+      }
+    ],
+    "geopolitics": [
+      {
+        "headline": "India Pursuing Free Trade Deals With 6 Nations Across Regions",
+        "text": "India’s Commerce Ministry announced that the nation is currently negotiating free trade agreements with six countries, including Australia, Sri Lanka, Peru, Chile, and Israel. Securing these bilateral agreements aims to boost Indian exports, expand market access, and diversify supply chain resilience for domestic industries.",
+        "source": "DD News",
+        "published": "04 Dec 13:46 IST"
+      },
+      {
+        "headline": "Shashi Tharoor Emphasizes Unified Indian Foreign Policy Vision",
+        "text": "Senior diplomat and politician Shashi Tharoor stated that national diplomacy operates on a unified Indian foreign policy rather than distinct party agendas from the BJP or Congress. His remarks highlight India's cross-party consensus on strategic autonomy, global partnerships, and national interest on the international stage.",
+        "source": "MorungExpress",
+        "published": "04 Dec 18:04 IST"
+      }
+    ]
+  },
+  "sources": {
+    "big_story": [
+      {
+        "title": "India’s RBI Delivers Bigger-Than-Forecast Half-Point Hike",
+        "source": "Bloomberg.com"
+      },
+      {
+        "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike",
+        "source": "Reuters"
+      },
+      {
+        "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+        "source": "CNBC"
+      },
+      {
+        "title": "RBI raises repo rate to 6%, liberalises foreign investment to deepen India’s debt market",
+        "source": "ET Government"
+      }
+    ],
+    "venture_vault": [
+      {
+        "title": "FarMart Raises $35 Mn in Series C Funding Led by Impact Fund Denmark, Orios Capital and BIO",
+        "source": "Indian Startup Times"
+      }
+    ],
+    "daily_brief_1": [
+      {
+        "title": "Zetwerk Acquires OGO Energy India for ₹8 Crore to Expand Battery Storage Business; Shares Fall 1.53%",
+        "source": "HDFC Sky"
+      },
+      {
+        "title": "Zetwerk to acquire 100% OGO India to strengthen power electronics capabilities",
+        "source": "Deccan Herald"
+      },
+      {
+        "title": "Zetwerk to buy battery maker Ogo India for Rs 8 crore, less than its Rs 9 crore annual revenue",
+        "source": "Indian Startup News"
+      },
+      {
+        "title": "Zetwerk Acquires OGO Energy India for ₹8 Crore to Expand Battery and BESS Capabilities",
+        "source": "Saur Energy"
+      }
+    ],
+    "daily_brief_2": [
+      {
+        "title": "Futures Slip on OpenAI Revenue Worries, Looming US Jobs Report",
+        "source": "Bloomberg.com"
+      },
+      {
+        "title": "Nvidia Quarterly Filing Delay Rumor Triggers Selloff; Philadelphia Semiconductor Index Plunges 6.4%, TSMC ADR Falls Below $360",
+        "source": "BigGo Finance"
+      },
+      {
+        "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+        "source": "Investor's Business Daily"
+      },
+      {
+        "title": "Intel (NASDAQ: INTC) stock falls 6% as OpenAI revenue concerns hit semiconductor shares",
+        "source": "Beinsure"
+      }
+    ],
+    "daily_brief_3": [
+      {
+        "title": "India bans sugar exports with immediate effect until September 2026",
+        "source": "DD News"
+      },
+      {
+        "title": "Sugar Price India, 5 Dec 2026: Policy Shift Tightens Balance",
+        "source": "CMB News"
+      }
+    ],
+    "also_today": [
+      {
+        "title": "RBI announces its ‘Payments Vision 2028’, outlining roadmap to strengthen & expand India’s rapidly growing digital payments ecosystem | Akashvani News",
+        "source": "News On AIR"
+      },
+      {
+        "title": "India signs ₹2,312 crore deal with HAL for eight Dornier aircraft for Coast Guard",
+        "source": "DD News"
+      },
+      {
+        "title": "FarMart Raises $35 Mn in Series C Funding Led by Impact Fund Denmark, Orios Capital and BIO",
+        "source": "Indian Startup Times"
+      },
+      {
+        "title": "PM Modi to visit Canada on December 11-12 to seal trade deal",
+        "source": "The Hindu"
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "PM Modi to visit Canada on December 11-12 to seal trade deal",
+        "source": "The Hindu"
+      },
+      {
+        "title": "India’s Modi to visit Canada as countries look toward free trade deal",
+        "source": "Global News"
+      },
+      {
+        "title": "Opinion | India-Canada Reset: A Diplomatic Triumph For Modi’s Foreign Policy And India’s Rising Global Infl",
+        "source": "News18"
+      }
+    ],
+    "world_60": [
+      {
+        "title": "Trump's 17% tariff offer may not help India catch up with 52+ rivals",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Dutch Envoy Expects India-EU Trade Pact to Take Effect by Mid-2027, Hails Strategic Partnership",
+        "source": "Open Magazine"
+      },
+      {
+        "title": "Wall Street Says Oil Could Plunge to $60 Next Year as Supply Glut Meets Slowing Demand",
+        "source": "BigGo Finance"
+      },
+      {
+        "title": "Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63",
+        "source": "EnergyNow.com"
+      },
+      {
+        "title": "Gold Prices Drop Rs 2,800 to Rs 1.25 Lakh/10gm; Silver Steady",
+        "source": "Rediff MoneyWiz"
+      }
+    ],
+    "ipo_desk": [
+      {
+        "title": "Veritas Finance IPO to open on Dec 9; price band fixed at Rs 333-351",
+        "source": "bfsi.economictimes.indiatimes.com"
+      },
+      {
+        "title": "India's Veritas Finance Sets Price Band Of 333-351 Rupees Per Share For IPO - Newspaper Ad",
+        "source": "TradingView"
+      },
+      {
+        "title": "Monomark Engineering (India) IPO Subscription Status Day 3: Issue Subscribed 139.82 Times",
+        "source": "HDFC Sky"
+      },
+      {
+        "title": "Jio Platforms sets Rs 1,065-1,119 per share price band for Rs 302.13 billion IPO",
+        "source": "Indian Infrastructure Magazine"
+      }
+    ],
+    "market_data": "Yahoo Finance (computed, session 2026-12-04)",
+    "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in"
+  }
+}
