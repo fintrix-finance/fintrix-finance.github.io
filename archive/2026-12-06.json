@@ -1,0 +1,579 @@
+{
+  "updated_ist": "2026-12-06",
+  "cover": {
+    "big_story_teaser": "RBI opens corporate debt access for FPIs and allows unlimited NRI investments.",
+    "venture_teaser": "Anubal Fusion raises ₹25 crore to advance laser fusion research in India.",
+    "market_watch_teaser": "As of 2026-12-04 close: Nifty 50 25,698.90 ▲ 0.20%",
+    "daily_brief_teaser": "Indian Oil clears ₹16,649 cr expansion while Nvidia hits financial control snags.",
+    "inbrief_2": "Indian Oil Approves Mega Projects",
+    "inbrief_3": "Nvidia Hits Control Failures",
+    "inbrief_4": "Only 6% Tech Startups Profitable",
+    "inbrief_1": "EBG Pushes EU-India FTA Roadmap"
+  },
+  "big_story": {
+    "headline": "RBI Opens Debt Market Gates",
+    "subhead": "NEW RULES EASE CORPORATE DEBT ACCESS FOR FPIS AND ALLOW UNLIMITED NRI INVESTMENTS",
+    "paragraphs": [
+      "The Reserve Bank of India has eased corporate debt market access for foreign portfolio investors while allowing Non-Resident Indians and Overseas Citizens of India to invest without limits. The central bank's operational changes aim to attract foreign capital directly into Indian corporate balance sheets. This policy shift comes as monetary authorities seek to expand domestic debt channels beyond traditional banking routes.",
+      "RBI Deputy Governor Rohit Jain emphasized the necessity of building deeper and more resilient debt markets to satisfy India's growing financing needs. By removing investment caps for NRIs and OCIs and simplifying foreign portfolio entry, the central bank is creating direct pathways for global capital to fund corporate expansion. Policymakers view liquid debt markets as essential infrastructure for sustaining national economic momentum.",
+      "For domestic corporations, broader access to offshore liquidity offers a vital alternative to bank credit and tight domestic yield conditions. Financial market participants will monitor foreign inflow volumes and corporate bond issuance rates over the coming quarters. If international participation accelerates, Indian debt markets could see enhanced liquidity and tighter credit spreads for corporate issuers."
+    ],
+    "pullbox": "By removing caps for NRI and OCI investors and streamlining foreign portfolio access, the RBI is building a deeper corporate bond market to power India's long-term capital needs.",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+      "alt": "Reserve Bank of India"
+    }
+  },
+  "explains": {
+    "title": "What is Corporate Debt?",
+    "paragraphs": [
+      "Corporate debt refers to financial capital raised by companies through fixed-income instruments such as corporate bonds and debentures rather than selling equity shares. Investors buy these debt instruments to earn regular interest payments, while issuing corporations secure capital to fund expansion or manage operational obligations.",
+      "When central banks ease market access, international funds and overseas investors can buy corporate bonds more easily. This influx of capital increases liquidity in bond markets, allowing companies to raise money at lower interest rates."
+    ]
+  },
+  "venture_vault": {
+    "paragraphs": [
+      "Deep-tech startup Anubal Fusion has raised ₹25 crore in a fresh funding round to advance its laser fusion research. The capital injection will directly fund the technology company's ongoing research and development into high-tech energy solutions.",
+      "The funding milestone highlights growing investor appetite for frontier science innovations within India's startup ecosystem. By securing capital for laser fusion development, Anubal Fusion aims to build cutting-edge clean energy capabilities inside the country."
+    ]
+  },
+  "market_watch": {
+    "indian": [
+      {
+        "name": "Sensex",
+        "value": "83,796.94 ▲ 0.52%",
+        "dir": "up",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Nifty 50",
+        "value": "25,698.90 ▲ 0.20%",
+        "dir": "up",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Nifty Bank",
+        "value": "64,118.75 ▲ 1.33%",
+        "dir": "up",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "asian": [
+      {
+        "name": "Nikkei 225",
+        "value": "59,944.73 ▼ 2.70%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Hang Seng",
+        "value": "22,272.52 ▼ 1.17%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Shanghai Comp.",
+        "value": "3,618.69 ▼ 1.24%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "european": [
+      {
+        "name": "FTSE 100",
+        "value": "10,976.26 ▲ 0.46%",
+        "dir": "up",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "DAX",
+        "value": "25,917.05 ▲ 0.40%",
+        "dir": "up",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "CAC 40",
+        "value": "8,347.40 ▼ 0.22%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "us": [
+      {
+        "name": "S&P 500",
+        "value": "7,297.07 ▼ 1.47%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,186.78 ▼ 2.37%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,760.79 ▼ 0.77%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "global": [
+      {
+        "name": "Dollar Index",
+        "value": "104.94 ▼ 0.09%",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Brent Crude",
+        "value": "$91.63/bbl",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,783/oz",
+        "dir": "up",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "US 10Y Yield",
+        "value": "5.02% ▼ 5.4 bp",
+        "dir": "down",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "losers": [
+      "UltraTech Cement",
+      "Bajaj Finance",
+      "Trent"
+    ],
+    "winners": [
+      "HCLTech",
+      "Wipro",
+      "Axis Bank"
+    ],
+    "snapshot_strip": "PSU Banks and IT led; Auto and Energy lagged as the Nifty rose 0.20%",
+    "date_label": "DEC 2026",
+    "close_label": "AS OF FRIDAY'S CLOSE, DEC 4",
+    "session_date": "2026-12-04",
+    "ipo_desk": [
+      {
+        "name": "InCred Holdings",
+        "note": "Price band ₹123-130, valuation $1.02B"
+      },
+      {
+        "name": "Veritas Finance",
+        "note": "Opens Dec 9 with price band ₹333-351"
+      },
+      {
+        "name": "Monomark Engineering",
+        "note": "Issue subscribed 139.82 times on Day 3"
+      }
+    ]
+  },
+  "data_desk": {
+    "commodities": [
+      {
+        "name": "Gold",
+        "unit": "$/oz",
+        "price": "3,783",
+        "day": "▲ 0.33%",
+        "week": "▲ 3.95%",
+        "dir": "up",
+        "dir_week": "up",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,7.3 4.1,6.0 8.3,4.6 12.4,5.5 16.6,6.3 20.7,11.6 24.8,8.8 29.0,10.0 33.1,4.7 37.2,3.0 41.4,4.6 45.5,3.0 49.7,6.4 53.8,7.6 57.9,12.2 62.1,12.1 66.2,13.5 70.3,13.0 74.5,17.9 78.6,20.2 82.8,27.0 86.9,21.6 91.0,25.1 95.2,26.2 99.3,22.0 103.4,21.0 107.6,22.5 111.7,20.4 115.9,16.8 120.0,16.3\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"16.3\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Silver",
+        "unit": "$/oz",
+        "price": "46.12",
+        "day": "▲ 0.43%",
+        "week": "▲ 6.85%",
+        "dir": "up",
+        "dir_week": "up",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,4.0 4.1,3.3 8.3,3.0 12.4,4.4 16.6,6.5 20.7,11.8 24.8,9.0 29.0,10.9 33.1,6.7 37.2,6.5 41.4,7.2 45.5,5.9 49.7,8.4 53.8,7.1 57.9,10.3 62.1,11.9 66.2,15.7 70.3,14.8 74.5,18.7 78.6,19.8 82.8,25.3 86.9,21.8 91.0,25.8 95.2,27.0 99.3,21.8 103.4,22.2 107.6,22.4 111.7,19.9 115.9,17.1 120.0,16.8\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"16.8\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Brent Crude",
+        "unit": "$/bbl",
+        "price": "91.63",
+        "day": "▼ 1.41%",
+        "week": "▼ 3.99%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.8 4.1,4.6 8.3,6.2 12.4,5.0 16.6,5.3 20.7,3.0 24.8,13.9 29.0,14.9 33.1,22.5 37.2,19.4 41.4,19.4 45.5,24.3 49.7,25.2 53.8,24.1 57.9,21.5 62.1,21.5 66.2,24.4 70.3,23.8 74.5,24.8 78.6,24.8 82.8,24.3 86.9,27.0 91.0,25.3 95.2,22.6 99.3,21.8 103.4,21.7 107.6,22.4 111.7,21.9 115.9,24.0 120.0,25.1\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"25.1\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "WTI Crude",
+        "unit": "$/bbl",
+        "price": "83.15",
+        "day": "▼ 1.43%",
+        "week": "▲ 0.08%",
+        "dir": "down",
+        "dir_week": "up",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.9 4.1,5.4 8.3,7.2 12.4,4.3 16.6,5.1 20.7,3.0 24.8,10.7 29.0,11.0 33.1,19.0 37.2,16.6 41.4,16.3 45.5,20.3 49.7,21.1 53.8,20.6 57.9,18.4 62.1,18.6 66.2,21.4 70.3,21.1 74.5,23.9 78.6,24.0 82.8,23.2 86.9,27.0 91.0,25.1 95.2,23.5 99.3,24.1 103.4,24.8 107.6,20.7 111.7,20.2 115.9,22.8 120.0,24.0\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"24.0\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Embassy REIT",
+        "price": "₹423.03",
+        "day": "▲ 0.54%",
+        "week": "▼ 0.34%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Nexus Select REIT",
+        "price": "₹160.47",
+        "day": "▲ 0.35%",
+        "week": "▼ 1.29%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Mindspace REIT",
+        "price": "₹496.83",
+        "day": "▼ 0.34%",
+        "week": "▼ 0.03%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Brookfield REIT",
+        "price": "₹315.59",
+        "day": "▲ 1.02%",
+        "week": "▼ 1.04%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "PowerGrid InvIT",
+        "price": "₹91.69",
+        "day": "▼ 1.66%",
+        "week": "▼ 11.88%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "caps": [
+      {
+        "name": "Nifty 50",
+        "tag": "Large cap",
+        "level": "25,698.90",
+        "day": 0.2,
+        "week": 0.36,
+        "month": 7.93,
+        "day_txt": "▲ 0.20%",
+        "week_txt": "▲ 0.36%",
+        "month_txt": "▲ 7.93%",
+        "dir": "up",
+        "dir_week": "up",
+        "dir_month": "up",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Nifty Midcap 150",
+        "tag": "Mid cap",
+        "level": "22,706.25",
+        "day": -0.08,
+        "week": 0.24,
+        "month": 5.5,
+        "day_txt": "▼ 0.08%",
+        "week_txt": "▲ 0.24%",
+        "month_txt": "▲ 5.50%",
+        "dir": "down",
+        "dir_week": "up",
+        "dir_month": "up",
+        "session_date": "2026-12-04"
+      },
+      {
+        "name": "Nifty Smallcap 250",
+        "tag": "Small cap",
+        "level": "18,005.75",
+        "day": -0.25,
+        "week": 0.99,
+        "month": 5.53,
+        "day_txt": "▼ 0.25%",
+        "week_txt": "▲ 0.99%",
+        "month_txt": "▲ 5.53%",
+        "dir": "down",
+        "dir_week": "up",
+        "dir_month": "up",
+        "session_date": "2026-12-04"
+      }
+    ],
+    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"98.4\" width=\"22\" height=\"1.6\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"93.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.2</text><rect x=\"62.3\" y=\"97.2\" width=\"22\" height=\"2.8\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"92.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.4</text><rect x=\"90.3\" y=\"38.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"33.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+7.9</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"100.0\" width=\"22\" height=\"0.8\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"112.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.1</text><rect x=\"169.0\" y=\"98.1\" width=\"22\" height=\"1.9\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"93.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.2</text><rect x=\"197.0\" y=\"57.0\" width=\"22\" height=\"43.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"52.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+5.5</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"100.0\" width=\"22\" height=\"2.0\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"114.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.2</text><rect x=\"275.7\" y=\"92.3\" width=\"22\" height=\"7.7\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"87.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.0</text><rect x=\"303.7\" y=\"56.8\" width=\"22\" height=\"43.2\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"51.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+5.5</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
+    "funds": [
+      {
+        "name": "ICICI Pru Large Cap",
+        "cat": "Large cap",
+        "nav": "₹125.94",
+        "day": "▼ 0.11%",
+        "week": "▼ 0.54%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "MO Midcap 150 Index",
+        "cat": "Mid cap",
+        "nav": "₹41.28",
+        "day": "▼ 1.00%",
+        "week": "▲ 0.55%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-02"
+      },
+      {
+        "name": "Nippon Small Cap",
+        "cat": "Small cap",
+        "nav": "₹206.11",
+        "day": "▲ 0.25%",
+        "week": "▲ 1.70%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-03"
+      },
+      {
+        "name": "Parag Parikh Flexi Cap",
+        "cat": "Flexi cap",
+        "nav": "₹96.51",
+        "day": "▼ 0.96%",
+        "week": "▲ 0.78%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-02"
+      }
+    ],
+    "date_label": "DEC 2026",
+    "close_label": "AS OF FRIDAY'S CLOSE, DEC 4",
+    "session_date": "2026-12-04",
+    "nav_label": "NAVS AS OF DEC 2"
+  },
+  "daily_brief": {
+    "story_1": {
+      "kicker": "Corporate | Energy Expansion",
+      "headline": "Indian Oil Approves ₹16,649 Cr Refining & Chemical Push",
+      "paragraphs": [
+        "Indian Oil Corporation has approved ₹16,649 crore for a series of new capital projects spanning ammonia production, refining capacity, and petrochemical facilities. The state-run energy major aims to expand its downstream footprint and meet rising domestic industrial demand across key chemical segments.",
+        "The heavy capital outlay underscores ongoing public sector investment in domestic energy infrastructure. The investments are designed to boost refining throughput and support India's long-term chemical manufacturing ecosystem."
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Indian_Oil_Logo.svg/960px-Indian_Oil_Logo.svg.png",
+        "alt": "Indian Oil Corporation"
+      }
+    },
+    "story_2": {
+      "kicker": "Global | Tech Governance",
+      "headline": "Nvidia Delays Report Over Financial Control Failures",
+      "paragraphs": [
+        "Semiconductor giant Nvidia has reported material weaknesses in its internal financial controls, forcing a delay in filing its latest quarterly earnings report. The disclosure comes amid an ongoing internal probe linked to Chief Executive Jensen Huang.",
+        "The accounting control issues introduce unexpected corporate governance concerns for the AI chipmaker. Market participants are monitoring the audit outcome closely as global tech valuations remain highly sensitive to leadership oversight."
+      ]
+    },
+    "story_3": {
+      "kicker": "Startups | Profitability Gap",
+      "headline": "Only 6% of New Tech Startups Profitable in India",
+      "paragraphs": [
+        "A new industry report reveals that only 6% of India's new tech startups have achieved profitability despite raising $88 billion in cumulative funding. The data highlights ongoing unit-economics hurdles across the ecosystem as venture capital funds urge founders to prioritize sustainable cash flows over growth speed."
+      ]
+    },
+    "also_today": {
+      "items": [
+        "APSEZ completes ₹682.01 crore acquisition of Karanja Terminal.",
+        "Central banks bought 40 tonnes of gold in October, marking seven straight months of buying.",
+        "Urban Company raises ₹2,500 crore via Qualified Institutional Placement.",
+        "Steel Exchange India promoter group raises company stake to 48.80%."
+      ]
+    }
+  },
+  "geopolitics": {
+    "kicker": "India | EU Trade",
+    "headline": "EBG Pushes EU-India Free Trade Agreement Roadmap",
+    "paragraphs": [
+      "The European Business Group Federation has presented recommendations for the ongoing India-EU Free Trade Agreement negotiations. European businesses are advocating a step-by-step plan to expand commercial ties and streamline cross-border market entry. The framework aims to help European companies navigate regulatory environments while investing in India's growing industrial ecosystem.",
+      "Crucial aspects of the bilateral trade talks remain focused on tariff reductions and regulatory harmonisation across major economic sectors. Aligning these standards is vital for enterprises seeking long-term commercial predictability and reduced duty burdens. A finalised trade deal would strengthen economic resilience and deepen strategic ties between India and the European Union."
+    ],
+    "world_60": [
+      "Crude oil falls below $92/bbl as rising US stockpiles weigh on Middle East risk premiums.",
+      "COMEX gold rallies 5% over the week while central banks bought 40 tonnes of gold in October.",
+      "The US Federal Reserve holds interest rates steady as inflation touches a 3-year high.",
+      "Goldman Sachs estimates Gulf crude oil exports at 15 million to 16 million bpd.",
+      "Wall Street slips under an AI sell-off while European and Australian equities rally."
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/3840px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+      "alt": "European Commission"
+    }
+  },
+  "more": {
+    "big_story": [
+      {
+        "headline": "RBI Hikes Repo Rate by 50 bps to 6%",
+        "text": "The Reserve Bank of India raised its benchmark repo rate by 50 basis points to 6%, marking the steepest hike in four years. Finance Minister Nirmala Sitharaman reassured that economic growth will persist despite higher borrowing costs. For consumers in India, the decision translates into increased EMI obligations alongside higher savings yield.",
+        "source": "The Hindu",
+        "published": "05 Dec 12:57 IST"
+      },
+      {
+        "headline": "ITC Evaluates Vahdam India Buyout at ₹1,200 Crore",
+        "text": "Indian conglomerate ITC is reportedly weighing an acquisition of specialty tea brand Vahdam India at an estimated valuation of ₹1,200 crore. The potential deal aligns with ITC's focus on expanding its premium consumer product portfolio and export market reach. This signals growing consolidation within India's fast-moving consumer goods sector.",
+        "source": "food.economictimes.indiatimes.com",
+        "published": "05 Dec 18:14 IST"
+      }
+    ],
+    "venture_vault": [
+      {
+        "headline": "Indian Startups Raise $219 Million in Weekly Funding",
+        "text": "Indian startups collectively raised approximately $219 million this week, led by emerging ventures ranging from Astrobase to Secret Alchemist. The funding inflow underscores resilient investor interest in early-stage Indian enterprises across diverse technology and consumer niches. It signals continued venture capital deployment in India's startup ecosystem.",
+        "source": "Inc42",
+        "published": "05 Dec 09:00 IST"
+      },
+      {
+        "headline": "Isomorph Secures $3.5 Million Seed Round Led by RTP Global",
+        "text": "Enterprise technology startup Isomorph has raised $3.5 million in a seed funding round led by venture firm RTP Global. The capital infusion will help the firm scale its enterprise technology solutions and support operational expansion. The investment highlights steady capital backing for Indian deep-tech and B2B software innovators.",
+        "source": "Indian Startup Times",
+        "published": "04 Dec 19:15 IST"
+      }
+    ],
+    "geopolitics": [
+      {
+        "headline": "Russia and Ukraine Look to India for Peace, Says Rajnath",
+        "text": "Defence Minister Rajnath Singh stated that both Russia and Ukraine are looking to India to help facilitate peace as Prime Minister Narendra Modi's diplomatic profile expands globally. The statement highlights India's unique position as a neutral power capable of mediating international conflicts. This underscores New Delhi's rising influence in global diplomacy.",
+        "source": "Open Magazine",
+        "published": "05 Dec 19:03 IST"
+      },
+      {
+        "headline": "India Rejects Bangladeshi Leaders' Remarks on Domestic Unrest",
+        "text": "India has officially rejected recent statements by Bangladeshi leaders regarding regional unrest, clarifying that the current situation stems purely from internal issues in Bangladesh. New Delhi reiterated its stance to prevent diplomatic misinterpretations across South Asia. The development highlights ongoing regional sensitivities along India's eastern border.",
+        "source": "The Business Standard",
+        "published": "06 Dec 06:02 IST"
+      }
+    ]
+  },
+  "sources": {
+    "big_story": [
+      {
+        "title": "RBI eases corporate debt access for FPIs, allows NRIs and OCIs to invest without limits",
+        "source": "bfsi.economictimes.indiatimes.com"
+      },
+      {
+        "title": "RBI Deputy Governor Rohit Jain calls for deeper, resilient debt markets to meet India’s financing needs",
+        "source": "News On AIR"
+      }
+    ],
+    "venture_vault": [
+      {
+        "title": "Anubal Fusion Raises ₹25 Crore to Advance Laser Fusion Research",
+        "source": "CIOL"
+      }
+    ],
+    "daily_brief_1": [
+      {
+        "title": "Indian Oil approves ₹16,649 cr for ammonia, refining, petchem projects",
+        "source": "Business Standard"
+      }
+    ],
+    "daily_brief_2": [
+      {
+        "title": "Nvidia crisis deepens as ‘material weaknesses’ in financial controls emerge",
+        "source": "South China Morning Post"
+      },
+      {
+        "title": "Nvidia finds control failures tied to Huang probe, delays quarterly report",
+        "source": "Tech Xplore"
+      }
+    ],
+    "daily_brief_3": [
+      {
+        "title": "Only 6% of India’s new tech startups are profitable despite $88 bn funding: Report",
+        "source": "The Times of India"
+      }
+    ],
+    "also_today": [
+      {
+        "title": "APSEZ completes Rs 682.01 crore Karanja Terminal acquisition",
+        "source": "Multibagg AI"
+      },
+      {
+        "title": "Central banks buy 40 tonnes of gold in October, 7th consecutive month",
+        "source": "Crypto Briefing"
+      },
+      {
+        "title": "CAM Advised On INR 2500 Crore QIP By Urban Company Limited",
+        "source": "LawBeat"
+      },
+      {
+        "title": "Steel Exchange India Promoter Group Raises Stake to 48.80%",
+        "source": "Machine Maker"
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "The EU–India Free Trade Agreement: A Step-by-Step Plan for European Businesses",
+        "source": "The European Business Review"
+      },
+      {
+        "title": "European Business Group (EBG) Federation presents recommendations for India-EU FTA",
+        "source": "The Economic Times"
+      }
+    ],
+    "world_60": [
+      {
+        "title": "Crude oil prices drop below $92/bbl; COMEX gold rallies 5% over the week, silver also surges; key details",
+        "source": "Upstox"
+      },
+      {
+        "title": "Global Markets Weekly Review: European, Australian and Canadian Equities Rally, While AI Sell-Off Weighs on Wall Street",
+        "source": "Hindusthan Samachar English"
+      },
+      {
+        "title": "Fed holds interest rates steady as inflation hits 3-year high",
+        "source": "ABC News - Breaking News, Latest News and Videos"
+      },
+      {
+        "title": "Oil Prices Fall for Second Straight Day as Rising U.S. Stockpiles, Record Output Overwhelm Middle East Risk Premium",
+        "source": "BigGo Finance"
+      },
+      {
+        "title": "Goldman Sachs Estimates Gulf Oil Exports at 15 Million to 16 Million Bpd",
+        "source": "EnergyNow.com"
+      },
+      {
+        "title": "Central banks buy 40 tonnes of gold in October, 7th consecutive month",
+        "source": "Crypto Briefing"
+      }
+    ],
+    "ipo_desk": [
+      {
+        "title": "KKR-Backed InCred Holdings Sets IPO Price Band at ₹123-130, Seeks Valuation of Up to $1.02 Billion",
+        "source": "Kotak Neo"
+      },
+      {
+        "title": "Veritas Finance IPO to open on Dec 9; price band fixed at Rs 333-351",
+        "source": "bfsi.economictimes.indiatimes.com"
+      },
+      {
+        "title": "Monomark Engineering (India) IPO Subscription Status Day 3: Issue Subscribed 139.82 Times",
+        "source": "HDFC Sky"
+      },
+      {
+        "title": "Monomark Engineering IPO booked nearly 140x on Day 3; allotment likely on December 7",
+        "source": "Moneycontrol.com"
+      }
+    ],
+    "market_data": "Yahoo Finance (computed, session 2026-12-04)",
+    "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in"
+  }
+}
