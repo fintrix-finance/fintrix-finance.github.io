@@ -1,61 +1,61 @@
 {
-  "updated_ist": "2026-12-06",
+  "updated_ist": "2026-12-07",
   "cover": {
-    "big_story_teaser": "RBI opens corporate debt access for FPIs and allows unlimited NRI investments.",
-    "venture_teaser": "Anubal Fusion raises ₹25 crore to advance laser fusion research in India.",
-    "market_watch_teaser": "As of 2026-12-04 close: Nifty 50 25,698.90 ▲ 0.20%",
-    "daily_brief_teaser": "Indian Oil clears ₹16,649 cr expansion while Nvidia hits financial control snags.",
-    "inbrief_2": "Indian Oil Approves Mega Projects",
-    "inbrief_3": "Nvidia Hits Control Failures",
-    "inbrief_4": "Only 6% Tech Startups Profitable",
-    "inbrief_1": "EBG Pushes EU-India FTA Roadmap"
+    "big_story_teaser": "SpiceJet faces survival doubts after posting a massive ₹1,809 crore loss in FY26.",
+    "venture_teaser": "IIT Bombay startup Relsym uses physics to predict when semiconductor chips will fail.",
+    "market_watch_teaser": "LIVE AS OF 9:58 AM IST: Nifty 50 25,748.95 ▲ 0.19%",
+    "daily_brief_teaser": "RBI issues AI risk guidance while Nvidia faces governance turmoil",
+    "inbrief_2": "RBI guidance on AI model risk",
+    "inbrief_3": "Nvidia hit by governance turmoil",
+    "inbrief_4": "Adani Ports buys Karanja terminal",
+    "inbrief_1": "Modi's $1 Trillion Export Push"
   },
   "big_story": {
-    "headline": "RBI Opens Debt Market Gates",
-    "subhead": "NEW RULES EASE CORPORATE DEBT ACCESS FOR FPIS AND ALLOW UNLIMITED NRI INVESTMENTS",
+    "headline": "SpiceJet Faces Survival Test",
+    "subhead": "AUDITORS RAISE GOING CONCERN WARNINGS AS AIRLINE REPORTS A MASSIVE FY26 LOSS OF ₹1,809 CRORE",
     "paragraphs": [
-      "The Reserve Bank of India has eased corporate debt market access for foreign portfolio investors while allowing Non-Resident Indians and Overseas Citizens of India to invest without limits. The central bank's operational changes aim to attract foreign capital directly into Indian corporate balance sheets. This policy shift comes as monetary authorities seek to expand domestic debt channels beyond traditional banking routes.",
-      "RBI Deputy Governor Rohit Jain emphasized the necessity of building deeper and more resilient debt markets to satisfy India's growing financing needs. By removing investment caps for NRIs and OCIs and simplifying foreign portfolio entry, the central bank is creating direct pathways for global capital to fund corporate expansion. Policymakers view liquid debt markets as essential infrastructure for sustaining national economic momentum.",
-      "For domestic corporations, broader access to offshore liquidity offers a vital alternative to bank credit and tight domestic yield conditions. Financial market participants will monitor foreign inflow volumes and corporate bond issuance rates over the coming quarters. If international participation accelerates, Indian debt markets could see enhanced liquidity and tighter credit spreads for corporate issuers."
+      "Budget carrier SpiceJet is navigating heavy turbulence after reporting an annual loss of ₹1,809 crore for FY26. The financial distress deepened in the final three months of the fiscal year, with the airline posting a ₹705 crore March quarter loss. Following the disastrous financial performance, independent auditors officially flagged severe doubts regarding the carrier's basic survival.",
+      "The mounting losses reflect severe operational headwinds, rising debt burdens, and persistent fleet grounding issues that have constrained earnings. Auditors emphasized that these massive losses severely impair SpiceJet's financial standing, casting doubt on its going-concern status. Without an immediate injection of capital or structural debt relief, the airline faces immense pressure to maintain regular flight operations.",
+      "Market analysts and industry observers are closely tracking how the carrier plans to address auditor concerns and stabilize liquidity. The ongoing crisis highlights the paper-thin margins and intense capital requirements governing the domestic aviation market. As creditors press for clarity, SpiceJet must act swiftly to rebuild investor trust and keep its remaining fleet airborne."
     ],
-    "pullbox": "By removing caps for NRI and OCI investors and streamlining foreign portfolio access, the RBI is building a deeper corporate bond market to power India's long-term capital needs.",
+    "pullbox": "A ₹1,809 crore full-year loss and a ₹705 crore March quarter hit have pushed SpiceJet into severe financial distress, drawing explicit auditor warnings about its going concern status.",
     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
-      "alt": "Reserve Bank of India"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mumbai_Bandra-Worli_Sea_Link.jpg",
+      "alt": "Mumbai"
     }
   },
   "explains": {
-    "title": "What is Corporate Debt?",
+    "title": "What is a Going Concern Warning?",
     "paragraphs": [
-      "Corporate debt refers to financial capital raised by companies through fixed-income instruments such as corporate bonds and debentures rather than selling equity shares. Investors buy these debt instruments to earn regular interest payments, while issuing corporations secure capital to fund expansion or manage operational obligations.",
-      "When central banks ease market access, international funds and overseas investors can buy corporate bonds more easily. This influx of capital increases liquidity in bond markets, allowing companies to raise money at lower interest rates."
+      "A going concern is an accounting principle assuming that a company will remain operational and meet its financial obligations indefinitely. When auditors issue a going concern warning, they formally state that severe financial distress threatens the business's ability to survive over the next twelve months.",
+      "This warning signals high default risk to investors, creditors, and suppliers. To remove the red flag, a company must rapidly secure fresh capital, restructure outstanding debts, or achieve a dramatic operational turnaround."
     ]
   },
   "venture_vault": {
     "paragraphs": [
-      "Deep-tech startup Anubal Fusion has raised ₹25 crore in a fresh funding round to advance its laser fusion research. The capital injection will directly fund the technology company's ongoing research and development into high-tech energy solutions.",
-      "The funding milestone highlights growing investor appetite for frontier science innovations within India's startup ecosystem. By securing capital for laser fusion development, Anubal Fusion aims to build cutting-edge clean energy capabilities inside the country."
+      "Deep-tech startup Relsym, founded by an IIT Bombay professor, has successfully closed its seed funding round. The startup applies advanced physics principles to analyze micro-level hardware stress and accurately predict when semiconductor chips will fail.",
+      "By forecasting chip aging before hardware failure occurs, Relsym aims to help global semiconductor firms design longer-lasting microchips. The fresh seed capital will support the commercialization of its predictive modeling tools for international hardware makers."
     ]
   },
   "market_watch": {
     "indian": [
       {
         "name": "Sensex",
-        "value": "83,796.94 ▲ 0.52%",
+        "value": "84,014.04 ▲ 0.26%",
         "dir": "up",
-        "session_date": "2026-12-04"
+        "live": true
       },
       {
         "name": "Nifty 50",
-        "value": "25,698.90 ▲ 0.20%",
+        "value": "25,748.95 ▲ 0.19%",
         "dir": "up",
-        "session_date": "2026-12-04"
+        "live": true
       },
       {
         "name": "Nifty Bank",
-        "value": "64,118.75 ▲ 1.33%",
-        "dir": "up",
-        "session_date": "2026-12-04"
+        "value": "63,914.85 ▼ 0.32%",
+        "dir": "down",
+        "live": true
       }
     ],
     "asian": [
@@ -121,7 +121,7 @@
     "global": [
       {
         "name": "Dollar Index",
-        "value": "104.94 ▼ 0.09%",
+        "value": "104.90 ▼ 0.13%",
         "dir": "down",
         "session_date": "2026-12-04"
       },
@@ -154,22 +154,23 @@
       "Wipro",
       "Axis Bank"
     ],
-    "snapshot_strip": "PSU Banks and IT led; Auto and Energy lagged as the Nifty rose 0.20%",
+    "snapshot_strip": "PSU Banks and IT led; Auto and Energy lagged as the Nifty rose 0.19%",
     "date_label": "DEC 2026",
-    "close_label": "AS OF FRIDAY'S CLOSE, DEC 4",
-    "session_date": "2026-12-04",
+    "close_label": "LIVE AS OF 9:58 AM IST",
+    "live": true,
+    "session_date": "2026-12-07",
     "ipo_desk": [
       {
-        "name": "InCred Holdings",
-        "note": "Price band ₹123-130, valuation $1.02B"
+        "name": "PRISM (OYO)",
+        "note": "₹3,350 cr issue opens Dec 11 at ₹12-13 band"
       },
       {
-        "name": "Veritas Finance",
-        "note": "Opens Dec 9 with price band ₹333-351"
+        "name": "Fibe",
+        "note": "Sets ₹170-₹179 price band for public issue"
       },
       {
-        "name": "Monomark Engineering",
-        "note": "Issue subscribed 139.82 times on Day 3"
+        "name": "Gujarat Victory Forgings",
+        "note": "Opens for subscription on December 7"
       }
     ]
   },
@@ -189,12 +190,12 @@
       {
         "name": "Silver",
         "unit": "$/oz",
-        "price": "46.12",
-        "day": "▲ 0.43%",
-        "week": "▲ 6.85%",
-        "dir": "up",
+        "price": "45.68",
+        "day": "▼ 0.53%",
+        "week": "▲ 5.83%",
+        "dir": "down",
         "dir_week": "up",
-        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,4.0 4.1,3.3 8.3,3.0 12.4,4.4 16.6,6.5 20.7,11.8 24.8,9.0 29.0,10.9 33.1,6.7 37.2,6.5 41.4,7.2 45.5,5.9 49.7,8.4 53.8,7.1 57.9,10.3 62.1,11.9 66.2,15.7 70.3,14.8 74.5,18.7 78.6,19.8 82.8,25.3 86.9,21.8 91.0,25.8 95.2,27.0 99.3,21.8 103.4,22.2 107.6,22.4 111.7,19.9 115.9,17.1 120.0,16.8\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"16.8\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,4.0 4.1,3.3 8.3,3.0 12.4,4.4 16.6,6.5 20.7,11.8 24.8,9.0 29.0,10.9 33.1,6.7 37.2,6.5 41.4,7.2 45.5,5.9 49.7,8.4 53.8,7.1 57.9,10.3 62.1,11.9 66.2,15.7 70.3,14.8 74.5,18.7 78.6,19.8 82.8,25.3 86.9,21.8 91.0,25.8 95.2,27.0 99.3,21.8 103.4,22.2 107.6,22.4 111.7,19.9 115.9,17.1 120.0,17.5\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"17.5\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
         "session_date": "2026-12-04"
       },
       {
@@ -319,261 +320,293 @@
       {
         "name": "ICICI Pru Large Cap",
         "cat": "Large cap",
-        "nav": "₹125.94",
-        "day": "▼ 0.11%",
-        "week": "▼ 0.54%",
-        "dir": "down",
-        "dir_week": "down",
-        "session_date": "2026-12-03"
+        "nav": "₹126.04",
+        "day": "▲ 0.08%",
+        "week": "▲ 0.32%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-04"
       },
       {
         "name": "MO Midcap 150 Index",
         "cat": "Mid cap",
-        "nav": "₹41.28",
-        "day": "▼ 1.00%",
-        "week": "▲ 0.55%",
+        "nav": "₹41.26",
+        "day": "▼ 0.08%",
+        "week": "▲ 0.23%",
         "dir": "down",
         "dir_week": "up",
-        "session_date": "2026-12-02"
+        "session_date": "2026-12-04"
       },
       {
         "name": "Nippon Small Cap",
         "cat": "Small cap",
-        "nav": "₹206.11",
-        "day": "▲ 0.25%",
-        "week": "▲ 1.70%",
-        "dir": "up",
+        "nav": "₹205.73",
+        "day": "▼ 0.19%",
+        "week": "▲ 1.06%",
+        "dir": "down",
         "dir_week": "up",
-        "session_date": "2026-12-03"
+        "session_date": "2026-12-04"
       },
       {
         "name": "Parag Parikh Flexi Cap",
         "cat": "Flexi cap",
-        "nav": "₹96.51",
-        "day": "▼ 0.96%",
-        "week": "▲ 0.78%",
-        "dir": "down",
+        "nav": "₹96.36",
+        "day": "▲ 0.22%",
+        "week": "▲ 0.52%",
+        "dir": "up",
         "dir_week": "up",
-        "session_date": "2026-12-02"
+        "session_date": "2026-12-04"
       }
     ],
     "date_label": "DEC 2026",
-    "close_label": "AS OF FRIDAY'S CLOSE, DEC 4",
+    "close_label": "CLOSE OF DEC 4",
     "session_date": "2026-12-04",
-    "nav_label": "NAVS AS OF DEC 2"
+    "nav_label": "NAVS AS OF DEC 4"
   },
   "daily_brief": {
     "story_1": {
-      "kicker": "Corporate | Energy Expansion",
-      "headline": "Indian Oil Approves ₹16,649 Cr Refining & Chemical Push",
+      "kicker": "Banking Policy | AI Governance",
+      "headline": "RBI Releases Model Risk Guidance for Bank AI Systems",
       "paragraphs": [
-        "Indian Oil Corporation has approved ₹16,649 crore for a series of new capital projects spanning ammonia production, refining capacity, and petrochemical facilities. The state-run energy major aims to expand its downstream footprint and meet rising domestic industrial demand across key chemical segments.",
-        "The heavy capital outlay underscores ongoing public sector investment in domestic energy infrastructure. The investments are designed to boost refining throughput and support India's long-term chemical manufacturing ecosystem."
+        "The Reserve Bank of India has released its final guidance framework on Model Risk Management, targeting the deployment of artificial intelligence and third-party software across the banking sector. The mandate requires financial institutions to implement rigorous validation protocols to minimize operational and algorithmic risks.",
+        "As Indian lenders rapidly adopt machine learning for credit assessments, fraud oversight, and customer operations, the central bank aims to protect systemic stability. Banks must now enforce board-level oversight and strict risk mitigation mechanisms when using vendor-supplied AI systems."
       ],
       "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Indian_Oil_Logo.svg/960px-Indian_Oil_Logo.svg.png",
-        "alt": "Indian Oil Corporation"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+        "alt": "Reserve Bank of India"
       }
     },
     "story_2": {
-      "kicker": "Global | Tech Governance",
-      "headline": "Nvidia Delays Report Over Financial Control Failures",
+      "kicker": "Global Tech | Governance",
+      "headline": "Nvidia Faces Governance Turmoil Amid Deepening Scandal",
       "paragraphs": [
-        "Semiconductor giant Nvidia has reported material weaknesses in its internal financial controls, forcing a delay in filing its latest quarterly earnings report. The disclosure comes amid an ongoing internal probe linked to Chief Executive Jensen Huang.",
-        "The accounting control issues introduce unexpected corporate governance concerns for the AI chipmaker. Market participants are monitoring the audit outcome closely as global tech valuations remain highly sensitive to leadership oversight."
+        "Semiconductor titan Nvidia is confronting severe investor pressure as Chief Executive Jensen Huang faces questions surrounding internal financial control failures and governance lapses. The fallout has raised broader concerns across global technology markets regarding big-tech oversight.",
+        "The mounting turmoil comes amid heightened scrutiny over financial reporting integrity and supply commitments, causing share price volatility and highlighting urgent calls for stronger corporate governance standards."
       ]
     },
     "story_3": {
-      "kicker": "Startups | Profitability Gap",
-      "headline": "Only 6% of New Tech Startups Profitable in India",
+      "kicker": "Infrastructure | Acquisition",
+      "headline": "Adani Ports Secures Karanja Terminal for ₹682 Crore",
       "paragraphs": [
-        "A new industry report reveals that only 6% of India's new tech startups have achieved profitability despite raising $88 billion in cumulative funding. The data highlights ongoing unit-economics hurdles across the ecosystem as venture capital funds urge founders to prioritize sustainable cash flows over growth speed."
+        "Adani Ports and Special Economic Zone has finalized the acquisition of Karanja Terminal for ₹682 crore, expanding its maritime footprint on India's western coast. The port developer also plans a follow-on investment of ₹2,000 crore to scale up operations."
       ]
     },
     "also_today": {
       "items": [
-        "APSEZ completes ₹682.01 crore acquisition of Karanja Terminal.",
-        "Central banks bought 40 tonnes of gold in October, marking seven straight months of buying.",
-        "Urban Company raises ₹2,500 crore via Qualified Institutional Placement.",
-        "Steel Exchange India promoter group raises company stake to 48.80%."
+        "Union Bank and IDFC First Bank eye dollar debt before RBI hedging window shuts.",
+        "Panasonic announces a ₹470 crore investment to boost its business in India.",
+        "Brightcom Group reports a 17.38% YoY revenue jump to ₹1,937.04 crore in Q2 FY27.",
+        "IIT Bombay startup Relsym secures seed funding for chip-aging prediction tech."
       ]
     }
   },
   "geopolitics": {
-    "kicker": "India | EU Trade",
-    "headline": "EBG Pushes EU-India Free Trade Agreement Roadmap",
+    "kicker": "India | Global Trade",
+    "headline": "Modi Preps 4-Nation Tour as India Eyes $1 Trillion Exports",
     "paragraphs": [
-      "The European Business Group Federation has presented recommendations for the ongoing India-EU Free Trade Agreement negotiations. European businesses are advocating a step-by-step plan to expand commercial ties and streamline cross-border market entry. The framework aims to help European companies navigate regulatory environments while investing in India's growing industrial ecosystem.",
-      "Crucial aspects of the bilateral trade talks remain focused on tariff reductions and regulatory harmonisation across major economic sectors. Aligning these standards is vital for enterprises seeking long-term commercial predictability and reduced duty burdens. A finalised trade deal would strengthen economic resilience and deepen strategic ties between India and the European Union."
+      "Ahead of Prime Minister Narendra Modi's upcoming nine-day, four-nation diplomatic tour, India's Foreign Secretary is briefing a Parliamentary House panel on strategic objectives. Commerce Minister Piyush Goyal announced that India is targeting USD 1 trillion in exports for the current fiscal year while expressing confidence in concluding the first tranche of the India-US trade deal soon. Concurrently, French Trade Minister Nicolas Forissier is visiting India to deepen bilateral trade and investment ties.",
+      "The intensive diplomatic push reflects New Delhi's strategy to broaden market access amid shifting global trade barriers and tariff threats. Securing the initial tranche of the US deal could alleviate export duties for key domestic industries, while engagement with European partners aims to attract long-term capital. However, hitting the ambitious USD 1 trillion export target will require navigating global demand volatility and negotiating complex market access conditions without harming domestic producers."
     ],
     "world_60": [
-      "Crude oil falls below $92/bbl as rising US stockpiles weigh on Middle East risk premiums.",
-      "COMEX gold rallies 5% over the week while central banks bought 40 tonnes of gold in October.",
-      "The US Federal Reserve holds interest rates steady as inflation touches a 3-year high.",
-      "Goldman Sachs estimates Gulf crude oil exports at 15 million to 16 million bpd.",
-      "Wall Street slips under an AI sell-off while European and Australian equities rally."
+      "Wall Street expands to 23/5 trading hours, broadening global equity market access for investors.",
+      "Crude oil slips for a third session on rising supply concerns and US economic uncertainty.",
+      "Gold and silver face volatile trading as markets await the upcoming US Federal Reserve policy decision.",
+      "Rupee gains support from weak US payrolls following RBI's repo rate hike to 6.00%.",
+      "Foreign portfolio investment flows and crude oil trends set to dictate market direction this week."
     ],
     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/3840px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
-      "alt": "European Commission"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Piyush_Goyal_crop.jpg/330px-Piyush_Goyal_crop.jpg",
+      "alt": "Piyush Goyal"
     }
   },
   "more": {
     "big_story": [
       {
-        "headline": "RBI Hikes Repo Rate by 50 bps to 6%",
-        "text": "The Reserve Bank of India raised its benchmark repo rate by 50 basis points to 6%, marking the steepest hike in four years. Finance Minister Nirmala Sitharaman reassured that economic growth will persist despite higher borrowing costs. For consumers in India, the decision translates into increased EMI obligations alongside higher savings yield.",
-        "source": "The Hindu",
-        "published": "05 Dec 12:57 IST"
+        "headline": "RBI Hikes Repo Rate by 50 Bps to 6% to Tame Inflation",
+        "text": "The Reserve Bank of India raised the repo rate by 50 basis points to 6% to contain rising inflation pressures across the country. Commercial banks are expected to transmit this hike immediately, raising borrowing costs for retail consumers and enterprises. This monetary tightening aims to stabilize prices but could temper India's economic growth momentum.",
+        "source": "News On AIR",
+        "published": "07 Dec 03:10 IST"
       },
       {
-        "headline": "ITC Evaluates Vahdam India Buyout at ₹1,200 Crore",
-        "text": "Indian conglomerate ITC is reportedly weighing an acquisition of specialty tea brand Vahdam India at an estimated valuation of ₹1,200 crore. The potential deal aligns with ITC's focus on expanding its premium consumer product portfolio and export market reach. This signals growing consolidation within India's fast-moving consumer goods sector.",
-        "source": "food.economictimes.indiatimes.com",
-        "published": "05 Dec 18:14 IST"
+        "headline": "Indian Oil Approves ₹16,649 Crore Investment for 4 Mega Projects",
+        "text": "State-owned Indian Oil Corporation approved a major capital expenditure of ₹16,649 crore across four projects, including a green ammonia plant in Tamil Nadu. The investment underscores India's strategic transition toward clean energy and sustainable industrial infrastructure. This initiative strengthens domestic refining capacity while advancing green energy goals.",
+        "source": "Kotak Neo",
+        "published": "06 Dec 12:17 IST"
       }
     ],
     "venture_vault": [
       {
-        "headline": "Indian Startups Raise $219 Million in Weekly Funding",
-        "text": "Indian startups collectively raised approximately $219 million this week, led by emerging ventures ranging from Astrobase to Secret Alchemist. The funding inflow underscores resilient investor interest in early-stage Indian enterprises across diverse technology and consumer niches. It signals continued venture capital deployment in India's startup ecosystem.",
-        "source": "Inc42",
-        "published": "05 Dec 09:00 IST"
+        "headline": "Trackk Secures $8 Million Series A Funding Led by Z47",
+        "text": "Trackk has raised $8 million in a Series A funding round led by venture capital firm Z47. The capital injection will enable the technology startup to expand its market footprint and accelerate product innovation. The deal reflects ongoing investor willingness to fund high-growth Indian startups with strong market fundamentals.",
+        "source": "BW Disrupt",
+        "published": "07 Dec 09:22 IST"
       },
       {
-        "headline": "Isomorph Secures $3.5 Million Seed Round Led by RTP Global",
-        "text": "Enterprise technology startup Isomorph has raised $3.5 million in a seed funding round led by venture firm RTP Global. The capital infusion will help the firm scale its enterprise technology solutions and support operational expansion. The investment highlights steady capital backing for Indian deep-tech and B2B software innovators.",
-        "source": "Indian Startup Times",
-        "published": "04 Dec 19:15 IST"
+        "headline": "OYO Parent PRISM Eyes $2.5 Billion Valuation in Indian IPO",
+        "text": "PRISM, the parent company of hospitality platform OYO, is aiming for a $2.5 billion valuation in its upcoming initial public offering in India. The domestic public listing comes as Indian equity markets experience strong primary market interest. A successful IPO would boost sentiment across India's consumer tech and startup ecosystem.",
+        "source": "Reuters",
+        "published": "07 Dec 08:40 IST"
       }
     ],
     "geopolitics": [
       {
-        "headline": "Russia and Ukraine Look to India for Peace, Says Rajnath",
-        "text": "Defence Minister Rajnath Singh stated that both Russia and Ukraine are looking to India to help facilitate peace as Prime Minister Narendra Modi's diplomatic profile expands globally. The statement highlights India's unique position as a neutral power capable of mediating international conflicts. This underscores New Delhi's rising influence in global diplomacy.",
-        "source": "Open Magazine",
-        "published": "05 Dec 19:03 IST"
+        "headline": "India and Canada Shift Toward Trade Talks After Diplomatic Freeze",
+        "text": "India and Canada are transitioning from a diplomatic freeze toward potential free trade cooperation. Both nations are seeking to revive economic dialogue and expand bilateral trade, investment, and market access. Securing stable economic ties with Canada helps India broaden its North American trade partnerships.",
+        "source": "The Pioneer",
+        "published": "06 Dec 23:58 IST"
       },
       {
-        "headline": "India Rejects Bangladeshi Leaders' Remarks on Domestic Unrest",
-        "text": "India has officially rejected recent statements by Bangladeshi leaders regarding regional unrest, clarifying that the current situation stems purely from internal issues in Bangladesh. New Delhi reiterated its stance to prevent diplomatic misinterpretations across South Asia. The development highlights ongoing regional sensitivities along India's eastern border.",
-        "source": "The Business Standard",
-        "published": "06 Dec 06:02 IST"
+        "headline": "French Minister Nicolas Forissier to Visit India to Boost Trade",
+        "text": "French Minister Nicolas Forissier is visiting India to advance bilateral trade discussions and economic cooperation. The visit highlights the growing economic relationship between Paris and New Delhi across key strategic sectors. Strengthening economic ties with France supports India's broader trade expansion strategy across European markets.",
+        "source": "The Avenue Mail",
+        "published": "06 Dec 19:24 IST"
       }
     ]
   },
   "sources": {
     "big_story": [
       {
-        "title": "RBI eases corporate debt access for FPIs, allows NRIs and OCIs to invest without limits",
-        "source": "bfsi.economictimes.indiatimes.com"
+        "title": "Spicejet flies into ₹1,809 crore loss in FY26, auditors raise ‘doubts’ over airline’s survival",
+        "source": "ET Infra"
       },
       {
-        "title": "RBI Deputy Governor Rohit Jain calls for deeper, resilient debt markets to meet India’s financing needs",
-        "source": "News On AIR"
+        "title": "SpiceJet Posts Massive Rs 1,838 Crore Loss in FY26",
+        "source": "The Avenue Mail"
+      },
+      {
+        "title": "Turbulence for SpiceJet: Airline posts Rs 705 crore March quarter loss; auditor flags survival concerns",
+        "source": "The Times of India"
       }
     ],
     "venture_vault": [
       {
-        "title": "Anubal Fusion Raises ₹25 Crore to Advance Laser Fusion Research",
-        "source": "CIOL"
+        "title": "IIT Bombay professor's chip-aging startup Relsym raises seed round",
+        "source": "Dealroom"
+      },
+      {
+        "title": "IIT Bombay startup uses physics to predict when semiconductor chips may fail",
+        "source": "India Today"
       }
     ],
     "daily_brief_1": [
       {
-        "title": "Indian Oil approves ₹16,649 cr for ammonia, refining, petchem projects",
-        "source": "Business Standard"
+        "title": "RBI's model risk framework: How India is preparing its banking system for the age of AI",
+        "source": "ET Government"
+      },
+      {
+        "title": "RBI Issues Final Guidance on Model Risk Management for AI and Third-Party Systems",
+        "source": "FF News"
       }
     ],
     "daily_brief_2": [
       {
-        "title": "Nvidia crisis deepens as ‘material weaknesses’ in financial controls emerge",
-        "source": "South China Morning Post"
+        "title": "Nvidia’s Huang to Confront More Questions as Scandal Deepens",
+        "source": "Bloomberg"
       },
       {
-        "title": "Nvidia finds control failures tied to Huang probe, delays quarterly report",
-        "source": "Tech Xplore"
+        "title": "Nvidia’s leadership turmoil reveals the urgent need for better big-tech governance",
+        "source": "NZ Herald"
       }
     ],
     "daily_brief_3": [
       {
-        "title": "Only 6% of India’s new tech startups are profitable despite $88 bn funding: Report",
-        "source": "The Times of India"
+        "title": "Adani Ports Implements Karanja Terminal Acquisition for ₹682.01 Crore",
+        "source": "Multibagg AI"
+      },
+      {
+        "title": "Adani Ports Gets Approval To Acquire Karanja Terminal For Rs 682 Crore",
+        "source": "NDTV"
+      },
+      {
+        "title": "Adani Ports acquires Karanja Terminal for ₹682 crore, plans ₹2,000 crore investment",
+        "source": "Fortune India"
       }
     ],
     "also_today": [
       {
-        "title": "APSEZ completes Rs 682.01 crore Karanja Terminal acquisition",
-        "source": "Multibagg AI"
+        "title": "India's Union Bank, IDFC First Bank eye dollar debt before RBI hedging window shuts, bankers say",
+        "source": "TradingView"
       },
       {
-        "title": "Central banks buy 40 tonnes of gold in October, 7th consecutive month",
-        "source": "Crypto Briefing"
+        "title": "Brightcom Group Q2FY27 Results: Revenue rises 17.38% YoY to ₹1,937.04 crore",
+        "source": "scanx.trade"
       },
       {
-        "title": "CAM Advised On INR 2500 Crore QIP By Urban Company Limited",
-        "source": "LawBeat"
+        "title": "Panasonic Bets Big on India With ₹470 Crore Investment",
+        "source": "India Business Trade"
       },
       {
-        "title": "Steel Exchange India Promoter Group Raises Stake to 48.80%",
-        "source": "Machine Maker"
+        "title": "IIT Bombay professor's chip-aging startup Relsym raises seed round",
+        "source": "Dealroom"
+      },
+      {
+        "title": "IIT Bombay startup uses physics to predict when semiconductor chips may fail",
+        "source": "India Today"
       }
     ],
     "geopolitics": [
       {
-        "title": "The EU–India Free Trade Agreement: A Step-by-Step Plan for European Businesses",
-        "source": "The European Business Review"
+        "title": "India targets USD 1 trillion in exports in current fiscal: Piyush Goyal",
+        "source": "DD News"
       },
       {
-        "title": "European Business Group (EBG) Federation presents recommendations for India-EU FTA",
+        "title": "Ahead of Modi’s four-nation mega tour, Foreign Secretary to brief House panel",
+        "source": "The Hindu"
+      },
+      {
+        "title": "India-US trade deal: Piyush Goyal confident of finalising first tranche soon",
         "source": "The Economic Times"
+      },
+      {
+        "title": "French trade minister Nicolas Forissier to visit India to boost trade and investment",
+        "source": "India Sentinels"
+      },
+      {
+        "title": "Four nations, nine days, and a world of deals: PM Modi's diplomatic tour",
+        "source": "Business Standard"
       }
     ],
     "world_60": [
       {
-        "title": "Crude oil prices drop below $92/bbl; COMEX gold rallies 5% over the week, silver also surges; key details",
-        "source": "Upstox"
+        "title": "Wall Street goes 23/5: What US stock market's new trading hours mean for investors",
+        "source": "The Times of India"
       },
       {
-        "title": "Global Markets Weekly Review: European, Australian and Canadian Equities Rally, While AI Sell-Off Weighs on Wall Street",
-        "source": "Hindusthan Samachar English"
+        "title": "Oil slips for third session on concerns about rising supplies, US economy",
+        "source": "Yahoo Finance"
       },
       {
-        "title": "Fed holds interest rates steady as inflation hits 3-year high",
-        "source": "ABC News - Breaking News, Latest News and Videos"
+        "title": "Gold price prediction: Gold rate, silver head for another volatile week? All you need to know",
+        "source": "The Economic Times"
       },
       {
-        "title": "Oil Prices Fall for Second Straight Day as Rising U.S. Stockpiles, Record Output Overwhelm Middle East Risk Premium",
-        "source": "BigGo Finance"
+        "title": "Rupee to receive fresh support from weak US payrolls after RBI's hefty rate hike",
+        "source": "Reuters"
       },
       {
-        "title": "Goldman Sachs Estimates Gulf Oil Exports at 15 Million to 16 Million Bpd",
-        "source": "EnergyNow.com"
-      },
-      {
-        "title": "Central banks buy 40 tonnes of gold in October, 7th consecutive month",
-        "source": "Crypto Briefing"
+        "title": "Fed policy decision, FPI flows, crude oil prices to guide markets this week",
+        "source": "Business Standard"
       }
     ],
     "ipo_desk": [
       {
-        "title": "KKR-Backed InCred Holdings Sets IPO Price Band at ₹123-130, Seeks Valuation of Up to $1.02 Billion",
+        "title": "OYO Parent PRISM Announces ₹12–13 Price Band for ₹3,350 Crore IPO Opening on 11 December 2026",
         "source": "Kotak Neo"
       },
       {
-        "title": "Veritas Finance IPO to open on Dec 9; price band fixed at Rs 333-351",
-        "source": "bfsi.economictimes.indiatimes.com"
+        "title": "India's Social Worth Technologies Sets Price Band Of 170-179 Rupees/Share For IPO, Public Filing Shows",
+        "source": "TradingView"
       },
       {
-        "title": "Monomark Engineering (India) IPO Subscription Status Day 3: Issue Subscribed 139.82 Times",
-        "source": "HDFC Sky"
+        "title": "Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation",
+        "source": "Inc42"
       },
       {
-        "title": "Monomark Engineering IPO booked nearly 140x on Day 3; allotment likely on December 7",
-        "source": "Moneycontrol.com"
+        "title": "Gujarat Victory Forgings IPO opens December 7: Should you subscribe? Check price band, dates and more",
+        "source": "CNBC TV18"
       }
     ],
-    "market_data": "Yahoo Finance (computed, session 2026-12-04)",
+    "market_data": "Yahoo Finance (computed, session 2026-12-07)",
     "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in"
   }
 }
