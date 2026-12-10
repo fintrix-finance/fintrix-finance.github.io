@@ -1,101 +1,101 @@
 {
-  "updated_ist": "2026-12-10",
+  "updated_ist": "2026-12-11",
   "cover": {
-    "big_story_teaser": "Tata Sons to outline IPO plans to RBI post-shareholder nod.",
-    "venture_teaser": "Curefoods secures ₹125 crore from BlackSoil to expand Krispy Kreme.",
-    "market_watch_teaser": "LIVE AS OF 9:58 AM IST: Nifty 50 25,887.65 ▼ 0.29%",
-    "daily_brief_teaser": "RBI hikes repo rate by 50 bps to 6% as US Fed raises target range to 4%–4.25%.",
-    "inbrief_2": "RBI Hikes Repo Rate to 6%",
-    "inbrief_3": "Fed Hikes Rate to 4.25% Range",
-    "inbrief_4": "Paytm Drops After Block Deal",
-    "inbrief_1": "Canada Names India Trusted Partner"
+    "big_story_teaser": "Broadcom's AI chip sales triple, busting fears of an infrastructure slowdown.",
+    "venture_teaser": "Curium raises $9 million in seed round led by General Catalyst and Nexus.",
+    "market_watch_teaser": "As of 2026-12-10 close: Nifty 50 25,719.45 ▼ 0.94%",
+    "daily_brief_teaser": "India's current account deficit narrows to $18.9B while Siemens Energy profit surges",
+    "inbrief_2": "Current account deficit narrows",
+    "inbrief_3": "Siemens Energy Q4 profit surges",
+    "inbrief_4": "Encube Ethicals debuts up 45%",
+    "inbrief_1": "India AI Summit Tech Sovereignty"
   },
   "big_story": {
-    "headline": "Tata Sons Gears Up for Listing",
-    "subhead": "HOLDING COMPANY TO INFORM RBI OF LISTING PLAN WITHIN SIX MONTHS OF SHAREHOLDER APPROVAL",
+    "headline": "Broadcom's AI Chip Sales Triple",
+    "subhead": "AI CHIP SALES TRIPLE AT BROADCOM, DEFYING TALK OF AN ARTIFICIAL INTELLIGENCE SPENDING PEAK",
     "paragraphs": [
-      "India's Tata Sons is set to inform the Reserve Bank of India that it will list on stock exchanges within six months of receiving shareholder approval, according to sources. The move comes as the holding giant navigates central bank regulations requiring upper-layer financial entities to go public. Market observers view the potential initial public offering as India's most anticipated stock market listing.",
-      "Under the RBI's regulatory framework for upper-layer non-banking financial entities, major holding companies face defined compliance timelines to list their equity. By providing a clear commitment tied to shareholder consent, the conglomerate aims to establish a transparent roadmap for compliance. A public listing would unlock immense market valuation across Tata Group's extensive corporate ecosystem.",
-      "Analysts note that a public offering by Tata Sons could redefine market capitalization benchmarks across Indian exchanges. Investors are tracking how shareholder consensus will be structured ahead of formal regulatory filings. As the group prepares its submission to the central bank, market participants remain focused on the official timeline for shareholder approval."
+      "Semiconductor giant Broadcom reported a massive surge in artificial intelligence chip revenue, with custom AI chip sales tripling during the quarter. The blockbuster performance provided a fresh wave of optimism for global technology markets and infrastructure investors. Broadcom's strong numbers directly challenge growing fears that enterprise spending on AI hardware had reached a temporary peak.",
+      "The company's growth reflects relentless demand from major cloud service providers building out custom AI accelerators alongside traditional graphics processing units. As big tech companies race to develop proprietary chips to handle complex machine learning workloads, Broadcom has emerged as a crucial manufacturing and design partner. This surge in custom silicon orders highlights how AI infrastructure investment is expanding beyond single-supplier reliance.",
+      "For financial markets, Broadcom's record chip demand signals that the AI investment supercycle retains substantial momentum entering 2027. Analysts note that custom silicon developments could reshape capital expenditure budgets across Silicon Valley and Asia's tech supply chain. Investors will be closely watching whether these hardware deployments translate into sustained revenue growth for software platforms in upcoming quarters."
     ],
-    "pullbox": "Tata Sons' commitment to inform the RBI of a six-month listing timeline post-shareholder approval marks a major milestone toward what could be India's largest-ever market debut.",
+    "pullbox": "Broadcom's tripling AI chip revenue proves that global infrastructure spending remains robust, dispelling fears that artificial intelligence hardware demand has peaked.",
     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Tata_logo.svg/330px-Tata_logo.svg.png",
-      "alt": "Tata Sons"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Broadcom_Headquarters_San_Jose.jpg/960px-Broadcom_Headquarters_San_Jose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Broadcom Headquarters San Jose"
     }
   },
   "explains": {
-    "title": "What is an Upper-Layer NBFC?",
+    "title": "What is Custom Silicon?",
     "paragraphs": [
-      "Non-Banking Financial Companies in India are classified into four layers by the Reserve Bank of India based on scale and systemic risk profile. Entities in the upper layer warrant enhanced regulatory oversight due to their potential impact on overall financial stability.",
-      "Under the central bank framework, companies placed in the upper layer must adhere to strict corporate governance norms, including mandatory listing on public stock exchanges within a specified timeline to ensure regulatory transparency."
+      "Custom silicon refers to microchips designed specifically for a single company's unique workloads rather than off-the-shelf processors sold to the general market. Tech giants use custom chips to optimize energy efficiency and performance for complex AI applications.",
+      "Designing proprietary chips requires deep technical partnerships with specialized semiconductor firms that provide key intellectual property and manufacturing support. This approach helps companies reduce hardware costs and gain a competitive edge in processing heavy computing tasks."
     ]
   },
   "venture_vault": {
     "paragraphs": [
-      "House of brands startup Curefoods has raised ₹125 crore in fresh funding from BlackSoil Capital. The company plans to deploy the proceeds to scale and expand its physical network of Krispy Kreme store outlets across India.",
-      "Backed by venture debt firm BlackSoil Capital, Curefoods is accelerating its offline footprint alongside its existing cloud kitchen operations. The strategic capital injection will support store expansion to meet rising consumer demand across major Indian cities."
+      "AI startup Curium has secured $9 million in a seed funding round to scale its technology platform. The investment round was led by top-tier venture capital firms General Catalyst and Nexus Venture Partners.",
+      "The capital injection will allow Curium to expand its engineering team and accelerate product development for enterprise clients. The strong backing from leading global investors highlights ongoing confidence in early-stage artificial intelligence ventures."
     ]
   },
   "market_watch": {
     "indian": [
       {
         "name": "Sensex",
-        "value": "84,592.15 ▲ 0.09%",
-        "dir": "up",
-        "live": true
+        "value": "83,968.29 ▼ 0.64%",
+        "dir": "down",
+        "session_date": "2026-12-10"
       },
       {
         "name": "Nifty 50",
-        "value": "25,887.65 ▼ 0.29%",
+        "value": "25,719.45 ▼ 0.94%",
         "dir": "down",
-        "live": true
+        "session_date": "2026-12-10"
       },
       {
         "name": "Nifty Bank",
-        "value": "64,137.60 ▼ 0.25%",
+        "value": "63,869.55 ▼ 0.66%",
         "dir": "down",
-        "live": true
+        "session_date": "2026-12-10"
       }
     ],
     "asian": [
       {
         "name": "Nikkei 225",
-        "value": "59,354.99 ▼ 1.10%",
-        "dir": "down",
-        "session_date": "2026-12-09"
+        "value": "59,814.04 ▲ 0.77%",
+        "dir": "up",
+        "session_date": "2026-12-10"
       },
       {
         "name": "Hang Seng",
-        "value": "22,443.29 ▼ 0.49%",
+        "value": "22,424.43 ▼ 0.08%",
         "dir": "down",
-        "session_date": "2026-12-09"
+        "session_date": "2026-12-10"
       },
       {
         "name": "Shanghai Comp.",
-        "value": "3,635.07 ▼ 0.12%",
-        "dir": "down",
-        "session_date": "2026-12-09"
+        "value": "3,652.71 ▲ 0.49%",
+        "dir": "up",
+        "session_date": "2026-12-10"
       }
     ],
     "european": [
       {
         "name": "FTSE 100",
-        "value": "10,978.17 ▲ 0.24%",
-        "dir": "up",
-        "session_date": "2026-12-09"
+        "value": "10,877.32 ▼ 0.92%",
+        "dir": "down",
+        "session_date": "2026-12-10"
       },
       {
         "name": "DAX",
-        "value": "25,975.26 ▲ 0.84%",
-        "dir": "up",
-        "session_date": "2026-12-09"
+        "value": "25,605.05 ▼ 1.43%",
+        "dir": "down",
+        "session_date": "2026-12-10"
       },
       {
         "name": "CAC 40",
-        "value": "8,375.78 ▲ 0.79%",
-        "dir": "up",
-        "session_date": "2026-12-09"
+        "value": "8,260.81 ▼ 1.37%",
+        "dir": "down",
+        "session_date": "2026-12-10"
       }
     ],
     "us": [
@@ -145,32 +145,27 @@
       }
     ],
     "losers": [
-      "Bharat Electronics",
-      "NTPC",
-      "Axis Bank"
+      "Reliance Industries",
+      "JSW Steel",
+      "HCLTech"
     ],
     "winners": [
-      "Titan",
-      "HCLTech",
-      "Bajaj Finserv"
+      "Bharat Electronics",
+      "Mahindra & Mahindra",
+      "Maruti Suzuki"
     ],
-    "snapshot_strip": "IT and PSU Banks led; Realty and FMCG lagged as the Nifty fell 0.29%",
+    "snapshot_strip": "Media and IT lagged as the Nifty fell 0.94%",
     "date_label": "DEC 2026",
-    "close_label": "LIVE AS OF 9:58 AM IST",
-    "live": true,
+    "close_label": "CLOSE OF DEC 10",
     "session_date": "2026-12-10",
     "ipo_desk": [
       {
-        "name": "InCred Holdings",
-        "note": "IPO opens today amid valuation interest"
+        "name": "Carlsberg India",
+        "note": "Mainboard IPO details announced"
       },
       {
-        "name": "Atomberg",
-        "note": "Seeks valuation up to $751.6 million"
-      },
-      {
-        "name": "Monomark Engineering",
-        "note": "Shares list at 24% premium on BSE"
+        "name": "EAAA India Alternatives",
+        "note": "₹1,200 crore issue to open Oct 26"
       }
     ]
   },
@@ -224,12 +219,12 @@
     "alternatives": [
       {
         "name": "Embassy REIT",
-        "price": "₹424.08",
-        "day": "▲ 0.23%",
-        "week": "▲ 0.63%",
+        "price": "₹430.75",
+        "day": "▲ 1.57%",
+        "week": "▲ 1.92%",
         "dir": "up",
         "dir_week": "up",
-        "session_date": "2026-12-08"
+        "session_date": "2026-12-09"
       },
       {
         "name": "Nexus Select REIT",
@@ -242,80 +237,80 @@
       },
       {
         "name": "Mindspace REIT",
-        "price": "₹494.91",
-        "day": "▼ 0.42%",
-        "week": "▼ 0.10%",
-        "dir": "down",
-        "dir_week": "down",
-        "session_date": "2026-12-08"
+        "price": "₹498.28",
+        "day": "▲ 0.68%",
+        "week": "▲ 0.18%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-09"
       },
       {
         "name": "Brookfield REIT",
-        "price": "₹316.96",
-        "day": "▲ 0.03%",
-        "week": "▲ 0.00%",
-        "dir": "up",
+        "price": "₹315.74",
+        "day": "▼ 0.38%",
+        "week": "▲ 0.38%",
+        "dir": "down",
         "dir_week": "up",
-        "session_date": "2026-12-08"
+        "session_date": "2026-12-09"
       },
       {
         "name": "PowerGrid InvIT",
-        "price": "₹95.34",
-        "day": "▲ 1.79%",
-        "week": "▼ 7.07%",
-        "dir": "up",
+        "price": "₹94.95",
+        "day": "▼ 0.41%",
+        "week": "▼ 5.78%",
+        "dir": "down",
         "dir_week": "down",
-        "session_date": "2026-12-08"
+        "session_date": "2026-12-09"
       }
     ],
     "caps": [
       {
         "name": "Nifty 50",
         "tag": "Large cap",
-        "level": "25,963.35",
-        "day": 0.11,
-        "week": 1.14,
-        "month": 3.73,
-        "day_txt": "▲ 0.11%",
-        "week_txt": "▲ 1.14%",
-        "month_txt": "▲ 3.73%",
-        "dir": "up",
+        "level": "25,719.45",
+        "day": -0.94,
+        "week": 0.28,
+        "month": 2.69,
+        "day_txt": "▼ 0.94%",
+        "week_txt": "▲ 0.28%",
+        "month_txt": "▲ 2.69%",
+        "dir": "down",
         "dir_week": "up",
         "dir_month": "up",
-        "session_date": "2026-12-09"
+        "session_date": "2026-12-10"
       },
       {
         "name": "Nifty Midcap 150",
         "tag": "Mid cap",
-        "level": "22,965.20",
-        "day": -0.07,
-        "week": 1.1,
-        "month": 3.12,
-        "day_txt": "▼ 0.07%",
-        "week_txt": "▲ 1.10%",
-        "month_txt": "▲ 3.12%",
+        "level": "22,787.60",
+        "day": -0.77,
+        "week": 0.27,
+        "month": 1.69,
+        "day_txt": "▼ 0.77%",
+        "week_txt": "▲ 0.27%",
+        "month_txt": "▲ 1.69%",
         "dir": "down",
         "dir_week": "up",
         "dir_month": "up",
-        "session_date": "2026-12-09"
+        "session_date": "2026-12-10"
       },
       {
         "name": "Nifty Smallcap 250",
         "tag": "Small cap",
-        "level": "18,253.10",
-        "day": 0.47,
-        "week": 1.32,
-        "month": 4.99,
-        "day_txt": "▲ 0.47%",
-        "week_txt": "▲ 1.32%",
-        "month_txt": "▲ 4.99%",
-        "dir": "up",
+        "level": "18,130.70",
+        "day": -0.67,
+        "week": 0.44,
+        "month": 3.15,
+        "day_txt": "▼ 0.67%",
+        "week_txt": "▲ 0.44%",
+        "month_txt": "▲ 3.15%",
+        "dir": "down",
         "dir_week": "up",
         "dir_month": "up",
-        "session_date": "2026-12-09"
+        "session_date": "2026-12-10"
       }
     ],
-    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"98.6\" width=\"22\" height=\"1.4\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"93.6\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.1</text><rect x=\"62.3\" y=\"85.8\" width=\"22\" height=\"14.2\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"80.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.1</text><rect x=\"90.3\" y=\"53.7\" width=\"22\" height=\"46.3\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"48.7\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+3.7</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"100.0\" width=\"22\" height=\"0.9\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"112.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.1</text><rect x=\"169.0\" y=\"86.3\" width=\"22\" height=\"13.7\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"81.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.1</text><rect x=\"197.0\" y=\"61.2\" width=\"22\" height=\"38.8\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"56.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+3.1</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"94.2\" width=\"22\" height=\"5.8\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"89.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.5</text><rect x=\"275.7\" y=\"83.6\" width=\"22\" height=\"16.4\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"78.6\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.3</text><rect x=\"303.7\" y=\"38.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"33.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+5.0</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
+    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"100.0\" width=\"22\" height=\"18.5\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"130.5\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.9</text><rect x=\"62.3\" y=\"94.5\" width=\"22\" height=\"5.5\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"89.5\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.3</text><rect x=\"90.3\" y=\"47.1\" width=\"22\" height=\"52.9\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"42.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+2.7</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"100.0\" width=\"22\" height=\"15.2\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"127.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.8</text><rect x=\"169.0\" y=\"94.7\" width=\"22\" height=\"5.3\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"89.7\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.3</text><rect x=\"197.0\" y=\"66.7\" width=\"22\" height=\"33.3\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"61.7\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.7</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"100.0\" width=\"22\" height=\"13.2\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"125.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.7</text><rect x=\"275.7\" y=\"91.3\" width=\"22\" height=\"8.7\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"86.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.4</text><rect x=\"303.7\" y=\"38.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"33.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+3.1</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
     "funds": [
       {
         "name": "ICICI Pru Large Cap",
@@ -350,26 +345,26 @@
       {
         "name": "Parag Parikh Flexi Cap",
         "cat": "Flexi cap",
-        "nav": "₹97.05",
-        "day": "▲ 0.20%",
-        "week": "▼ 0.40%",
+        "nav": "₹97.13",
+        "day": "▲ 0.08%",
+        "week": "▲ 0.64%",
         "dir": "up",
-        "dir_week": "down",
-        "session_date": "2026-12-08"
+        "dir_week": "up",
+        "session_date": "2026-12-09"
       }
     ],
     "date_label": "DEC 2026",
-    "close_label": "CLOSE OF DEC 9",
-    "session_date": "2026-12-09",
-    "nav_label": "NAVS AS OF DEC 8"
+    "close_label": "CLOSE OF DEC 10",
+    "session_date": "2026-12-10",
+    "nav_label": "NAVS AS OF DEC 9"
   },
   "daily_brief": {
     "story_1": {
-      "kicker": "India | Monetary Policy",
-      "headline": "RBI Hikes Repo Rate by 50 Bps to 6%",
+      "kicker": "India | External Trade",
+      "headline": "India's Current Account Deficit Narrows to $18.9 Billion",
       "paragraphs": [
-        "The Reserve Bank of India has hiked the benchmark repo rate by 50 basis points to 6% in its December 2026 monetary policy meeting. Central bank officials cited rising inflation pressures as the primary catalyst behind the sharper-than-expected rate movement. Experts called the aggressive monetary tightening a calculated bet to preserve institutional credibility.",
-        "The policy decision signals an explicit focus on anchoring price expectations despite potential near-term growth impacts. Commercial banks are projected to adjust borrowing rates in response to the monetary stance."
+        "India's current account deficit narrowed to $18.9 billion in October, according to official data released by the Reserve Bank of India. The moderation in the deficit highlights shifts in trade balances and service exports over the month. Economists view the metric as a key monitor of national balance-of-payments health.",
+        "The deficit reduction comes amid ongoing efforts by the central bank to maintain macroeconomic stability. Analysts note that a narrower current account deficit provides support to the domestic currency and reinforces resilience against external market shocks."
       ],
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
@@ -377,213 +372,193 @@
       }
     },
     "story_2": {
-      "kicker": "Global | Central Banks",
-      "headline": "US Fed Hikes Target Rate to 4%–4.25%",
+      "kicker": "India | Corporate Earnings",
+      "headline": "Siemens Energy India Q4 Net Profit Surges 82% to ₹653 Crore",
       "paragraphs": [
-        "The US Federal Reserve, led by Kevin Warsh, raised interest rates to a target band of 4% to 4.25% to deliver long-term price stability. The Federal Open Market Committee indicated that it will not rush to rescue equity markets, signaling two additional rate increases during 2027.",
-        "Global financial markets recalibrated swiftly following the announcement, with gold prices retreating from recent highs as traders digested the hawkish interest rate outlook."
+        "Siemens Energy India reported an 82% year-on-year surge in fourth-quarter net profit to ₹653 crore, driven by strong operational execution and demand across energy infrastructure segments. The financial performance reflects expanding capital expenditure across domestic industrial sectors.",
+        "The robust earnings growth highlights steady momentum in power transmission and renewable integration projects across India. Market experts see the results as a strong indicator of multi-quarter order book execution."
       ]
     },
     "story_3": {
-      "kicker": "India | Corporate",
-      "headline": "Paytm Shares Fall 3% After Block Deal",
+      "kicker": "Markets | Primary Market",
+      "headline": "Encube Ethicals Shares Debut at 45% Premium on Exchanges",
       "paragraphs": [
-        "Paytm shares dropped 3% following a massive ₹2,000 crore block deal on the exchanges. Early venture backers SAIF Partners and Elevation Capital sold down stakes, with institutional buyers such as Morgan Stanley taking up shares."
+        "Shares of Encube Ethicals made a stellar debut on the BSE and NSE, listing at a premium of up to 45% over their issue price. The strong initial performance follows heavy investor demand and strong subscription figures during the bidding period."
       ]
     },
     "also_today": {
       "items": [
-        "Curefoods raises ₹125 crore from BlackSoil Capital to expand Krispy Kreme outlets in India.",
-        "Nvidia warns it may face large financial fines amid an internal review of Taiwan chip shipments.",
-        "EarthEn Energy secures $4.2 million in seed funding led by Transition VC for thermal storage.",
-        "RBI shifts strategy to bring India's gold reserves home while slowing fresh bullion purchases."
+        "BNP Paribas India inks ₹550 crore office space leasing deal in Chennai.",
+        "RBI invites public comments on draft NBFC shareholding and control norms.",
+        "AI gaming startup Astrocade raises $60 million in fresh funding.",
+        "71% of Indian business leaders view tech sovereignty as strategic priority, report shows."
       ]
     }
   },
   "geopolitics": {
-    "kicker": "India x Canada | Trade",
-    "headline": "Canada Names India 'Trusted Partner' Ahead of PM Visit",
+    "kicker": "India | Tech Geopolitics",
+    "headline": "India AI Summit 2026 Pushes Tech Sovereignty Agenda",
     "paragraphs": [
-      "Ahead of Prime Minister Narendra Modi's visit, Canada has released a new foreign policy document officially designating India as a trusted partner. The strategic move reflects a diplomatic shift by Ottawa as it adopts a North Star strategy to cut its reliance on the United States amid tensions with the Trump administration. The realignment marks a sharp diplomatic turn ahead of PM Modi's four-nation tour.",
-      "Canada's strategy aims to reduce commercial vulnerability to Washington by deepening economic ties across major Asian economies. For Indian markets, closer engagement with Ottawa opens avenues in bilateral trade, energy, and cross-border capital flows. Businesses now await concrete commercial commitments as bilateral relations rebuild after extended friction."
+      "At the India AI Summit 2026, global technology leaders called for democratic and inclusive artificial intelligence frameworks to serve the Global South. The push comes as a new report reveals that 71% of Indian business leaders view tech sovereignty as a strategic priority amid rapid AI expansion. With global technology governance evolving, Indian corporate leaders are increasingly prioritizing domestic infrastructure and local data control.",
+      "As international tech giants accelerate AI deployments, balancing global integration with national tech sovereignty remains a crucial task for policymakers. Indian enterprises face the challenge of building indigenous AI capabilities while navigating international supply chain dependencies. How regulatory frameworks shape democratic AI access across developing economies will directly impact cross-border technology investments and corporate strategies."
     ],
     "world_60": [
-      "Oil prices slip on oversupply concerns and a stronger US dollar following Fed rate signals.",
-      "Gold drops nearly 2% from three-week high as US Federal Reserve signals two more 2027 rate hikes.",
-      "Nvidia warns it may owe large fines as it reviews chip shipments in Taiwan.",
-      "CIA shares intelligence on China's artificial intelligence development with top US tech firms.",
-      "Canadian Dollar falls against USD amid Bank of Canada and US Fed monetary policy divergence."
+      "EIB Group approves €12.5 billion financing for AI, quantum computing, and semiconductor projects.",
+      "Gold prices fall 1.7% after US Fed signals two more interest rate hikes in 2027.",
+      "US equities drop as the Federal Reserve signals two additional rate hikes in 2027.",
+      "Chinese tech firms try accessing Nvidia chips in America to bypass export controls.",
+      "Stronger dollar and weak stock markets weigh on global crude oil prices."
     ],
     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ottawa_-_ON_-_Stadtansicht.jpg/3840px-Ottawa_-_ON_-_Stadtansicht.jpg",
-      "alt": "Parliament Hill"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Boeing_777-337ER_-_Air_India_%28VT-ALK%29.JPG/960px-Boeing_777-337ER_-_Air_India_%28VT-ALK%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Boeing 777-337ER - Air India (VT-ALK)"
     }
   },
   "more": {
     "big_story": [
       {
-        "headline": "Fortis Healthcare to Buy Gleneagles India in ₹2,182 Crore Deal",
-        "text": "Fortis Healthcare has agreed to acquire Gleneagles India in a transaction valued at ₹2,182 crore. The major acquisition expands Fortis's hospital network and clinical footprint across the country. This consolidation highlights aggressive expansion in India's private healthcare sector to capture rising demand for specialized medical services.",
-        "source": "Equitypandit",
-        "published": "09 Dec 17:03 IST"
+        "headline": "Tata Sons Informs RBI of Listing Plans",
+        "text": "Tata Sons has formally communicated its plans to list to the Reserve Bank of India, according to reports. As the holding company for the multi-billion dollar Tata Group, listing Tata Sons could mark one of India's largest public offerings in history. This potential listing could reshape liquidity and investor interest in the Indian stock market.",
+        "source": "Reuters",
+        "published": "10 Dec 22:49 IST"
       },
       {
-        "headline": "STC India Reports Q2FY27 Standalone Net Profit of ₹14.7 Crore",
-        "text": "STC India reported its Q2FY27 financial results, posting a standalone net profit of ₹14.7 crore alongside revenue of ₹29.6 crore. The earnings reflect the company's financial health during the second quarter. For Indian market observers, the numbers offer insights into the state-backed trading corporation's operational stability.",
-        "source": "scanx.trade",
-        "published": "09 Dec 12:14 IST"
+        "headline": "Elevation Capital Divests 1.82% Paytm Stake for ₹2,000 Crore",
+        "text": "Venture capital firm Elevation Capital has sold a 1.82% stake in fintech major Paytm for nearly ₹2,000 crore via a block deal. The major secondary transaction highlights shifting institutional ownership in Paytm amid evolving Indian fintech market dynamics. For Indian markets, large block deals reflect ongoing liquidity flows and investor portfolio adjustments.",
+        "source": "Indian Startup Times",
+        "published": "10 Dec 18:07 IST"
       }
     ],
     "venture_vault": [
       {
-        "headline": "Navi Secures $100 Million Funding Led by Elevation Capital",
-        "text": "Fintech firm Navi has raised $100 million in fresh capital from Elevation Capital, bringing total investment from Prosus to $160 million. The capital injection will help scale Navi's financial services and digital lending offerings across India. The deal underscores continued investor confidence in Indian fintech startups scaling regulatory-compliant financial products.",
-        "source": "BWDisrupt",
-        "published": "08 Dec 17:12 IST"
+        "headline": "The Healthy Binge Secures ₹7.5 Crore Seed Funding",
+        "text": "D2C snack brand The Healthy Binge has raised ₹7.5 crore in a seed funding round led by Avacado LLC. The fresh infusion of funds will assist the company in scaling its operations and expanding its healthy product lineup across India. This highlights continued venture capital interest in India's fast-growing consumer wellness and D2C food market.",
+        "source": "Indian Startup Times",
+        "published": "10 Dec 17:29 IST"
       },
       {
-        "headline": "Consumer Brand Basil Secures ₹60 Crore in Series A Funding",
-        "text": "Consumer startup Basil has raised ₹60 crore in a Series A funding round led by Vertex Ventures. The company plans to utilize the funds to scale its product catalog and enhance distribution networks across key markets. The investment reflects sustained venture capital interest in emerging Indian direct-to-consumer consumer brands.",
-        "source": "https://ascendants.in/",
-        "published": "09 Dec 10:27 IST"
+        "headline": "ARKLE Energy Bags ₹200 Million Seed Capital for Battery Tech",
+        "text": "Battery startup ARKLE Energy has secured ₹200 million in seed funding to accelerate its clean energy technology development. The investment will support domestic battery technology advancements vital for India's clean energy transition. Securing early-stage capital strengthens India's self-reliance goals in EV infrastructure and storage solutions.",
+        "source": "Mercomindia.com",
+        "published": "09 Dec 11:51 IST"
       }
     ],
     "geopolitics": [
       {
-        "headline": "India and EU Set to Sign Landmark Free Trade Deal on December 16",
-        "text": "India and the European Union are set to sign their largest free trade agreement in Brussels on December 16 following approval from the EU Council. The historic pact aims to significantly boost bilateral trade, slash tariffs, and deepen economic ties between India and the 27-nation bloc. It marks a major milestone in India's global trade diplomacy.",
-        "source": "India Today",
-        "published": "10 Dec 07:43 IST"
+        "headline": "Canada Names India Trusted Partner in New Foreign Policy",
+        "text": "Canada has released its first foreign policy framework in over 20 years, officially calling India a trusted partner ahead of Prime Minister Narendra Modi's visit. The document highlights Ottawa's commitment to renewing diplomatic and trade ties with New Delhi. For India, the framework opens vital avenues for strategic and economic collaboration.",
+        "source": "The Times of India",
+        "published": "10 Dec 15:28 IST"
       },
       {
-        "headline": "Pavan Kapoor Appointed to Succeed Vikram Misri as Foreign Secretary",
-        "text": "Veteran diplomat Pavan Kapoor will succeed Vikram Misri as India's Foreign Secretary, taking charge of shaping the country's strategic foreign policy. The leadership transition comes at a critical juncture of evolving global security dynamics and economic alliances. His appointment will guide India's diplomatic posture across major geopolitical engagements.",
-        "source": "NDTV",
-        "published": "09 Dec 23:32 IST"
+        "headline": "Pavan Kapoor Appointed India's New Foreign Secretary",
+        "text": "Senior diplomat Pavan Kapoor is set to succeed Vikram Misri as India's foreign secretary, leading the country's diplomatic apparatus. The leadership transition comes at a crucial time as New Delhi navigates complex global trade negotiations and geopolitical alignments. Kapoor's experience will be essential in steering India's foreign policy priorities and bilateral relationships.",
+        "source": "PRESS Insider",
+        "published": "10 Dec 15:47 IST"
       }
     ]
   },
   "sources": {
     "big_story": [
       {
-        "title": "India's Tata Sons to tell RBI it will list within six months of shareholder approval, sources say",
-        "source": "Reuters"
+        "title": "Broadcom Shakes AI Infrastructure Peak Theory With AI Chip Sales Tripling",
+        "source": "조선일보"
       },
       {
-        "title": "Why Tata Sons IPO could become India’s most anticipated stock market listing",
-        "source": "SME Futures"
+        "title": "Broadcom Reports Strong Growth In Artificial Intelligence Chip Revenue",
+        "source": "The Daily Scrum News"
       }
     ],
     "venture_vault": [
       {
-        "title": "Curefoods Raises Rs 125 Crore from BlackSoil Capital to Expand Krispy Kreme Stores in India",
+        "title": "Curium Raises $9 Million in Seed Funding Led by General Catalyst and Nexus Venture Partners",
         "source": "Indian Startup Times"
       }
     ],
     "daily_brief_1": [
       {
-        "title": "RBI Hikes Repo Rate by 50 Bps to 6% in December 2026 Amid Rising Inflation",
-        "source": "SCC Online"
-      },
-      {
-        "title": "RBI rate hike | Calculated bet on credibility",
-        "source": "The New Indian Express"
+        "title": "India's current account deficit narrows to $18.9 bn in October: RBI data",
+        "source": "Business Standard"
       }
     ],
     "daily_brief_2": [
       {
-        "title": "US Fed Rate Hike Impact on Gold: Prices Fall Nearly 2% as Federal Reserve Signals Two More Rate Hikes in 2027",
-        "source": "Kotak Neo"
-      },
-      {
-        "title": "\"Committee will deliver price stability”: Kevin Warsh-led Fed hikes rates to 4%–4.25%; What it means for India",
-        "source": "ANI News"
+        "title": "Siemens Energy India Q4 Net Profit Surges 82% To ₹653 Crore",
+        "source": "Sahi"
       }
     ],
     "daily_brief_3": [
       {
-        "title": "Rs 2,000 crore Paytm block deal: SAIF Partners, Elevation Capital sell shares; Morgan Stanley among top bu",
-        "source": "The Economic Times"
+        "title": "Encube Ethicals shares list at up to 45% premium on BSE, NSE — should you buy, sell or hold?",
+        "source": "Moneycontrol.com"
       },
       {
-        "title": "Paytm shares fall 3% after Rs 2,000 crore block deal",
-        "source": "India Infoline"
+        "title": "Encube Ethicals shares make stellar debut, list 45% above IPO price",
+        "source": "Business Standard"
       }
     ],
     "also_today": [
       {
-        "title": "RBI is bringing India’s gold reserves home while slowing fresh purchases: What explains the shift in strategy?",
-        "source": "Livemint"
+        "title": "RBI invites public comments on draft NBFC shareholding and control norms",
+        "source": "bfsi.economictimes.indiatimes.com"
       },
       {
-        "title": "EarthEn Energy Raises $4.2 Million in Seed Funding Led by Transition VC to Scale Thermal Energy Storage",
-        "source": "Indian Startup Times"
+        "title": "BNP Paribas India inks ₹550 crore office space leasing deal in Chennai",
+        "source": "Business Standard"
       },
       {
-        "title": "Curefoods Raises Rs 125 Crore from BlackSoil Capital to Expand Krispy Kreme Stores in India",
-        "source": "Indian Startup Times"
+        "title": "AI gaming startup Astrocade raises $60 million in funding",
+        "source": "Inshorts"
       },
       {
-        "title": "Nvidia says it may owe large fines as it reviews chip shipments in Taiwan",
-        "source": "The Washington Post"
+        "title": "71% of Indian business leaders see tech sovereignty as strategic priority amid AI expansion: Report",
+        "source": "ANI News"
       }
     ],
     "geopolitics": [
       {
-        "title": "Ahead of PM Modi’s Visit, Canada Calls India a ‘Trusted Partner’ in New Foreign Policy Document",
+        "title": "Global Tech Leaders Urge Democratic, Inclusive AI to Serve Global South at India AI Summit 2026",
         "source": "DD News"
       },
       {
-        "title": "Modi’s Canada Detour Reflects Diplomatic U-Turn",
-        "source": "Foreign Policy"
-      },
-      {
-        "title": "Canada's new foreign policy document calls India a...",
-        "source": "Rediff.com"
-      },
-      {
-        "title": "Canada looks at 'North Star' to cut US dependence, names India a trusted partner amid Trump tensions",
-        "source": "The Economic Times"
+        "title": "71% of Indian business leaders see tech sovereignty as strategic priority amid AI expansion: Report",
+        "source": "ANI News"
       }
     ],
     "world_60": [
       {
-        "title": "Oil Prices Slip on Oversupply Concerns and Strong US Dollar",
-        "source": "Global Banking & Finance Review"
+        "title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
+        "source": "WSJ"
+      },
+      {
+        "title": "EIB Group Approves €12.5 Billion Financing for AI, Quantum Computing, and Semiconductors",
+        "source": "FF News"
+      },
+      {
+        "title": "Dollar Strength and Weak Stocks Weigh on Crude Oil Prices",
+        "source": "Nasdaq"
+      },
+      {
+        "title": "Gold prices fall 1.7% as Fed rate hike: Gold futures and ETF outlook",
+        "source": "Beinsure"
       },
       {
         "title": "US Fed Rate Hike Impact on Gold: Prices Fall Nearly 2% as Federal Reserve Signals Two More Rate Hikes in 2027",
         "source": "Kotak Neo"
       },
       {
-        "title": "Nvidia says it may owe large fines as it reviews chip shipments in Taiwan",
-        "source": "The Washington Post"
-      },
-      {
-        "title": "CIA shares intelligence on China's AI with top US tech firms: Report | Daily Sabah",
-        "source": "Daily Sabah"
-      },
-      {
-        "title": "Canadian Dollar seems vulnerable vs USD amid BoC-Fed divergence and weak oil prices",
-        "source": "www.tmgm.com"
+        "title": "US stocks fall as US Federal Reserve signals two more rate hikes in 2027",
+        "source": "Business Standard"
       }
     ],
     "ipo_desk": [
       {
-        "title": "InCred Holdings IPO Opens Today: Check Price Band, GMP, Subscription Status, Financials and Key Dates",
-        "source": "India Infoline"
+        "title": "Carlsberg India IPO Date, Price Band, Issue Size",
+        "source": "IPO Watch"
       },
       {
-        "title": "InCred Holdings IPO: Why the price band, growth record and valuation have drawn investor attention",
-        "source": "bfsi.economictimes.indiatimes.com"
-      },
-      {
-        "title": "Indian consumer appliances maker Atomberg seeks up to $751.6 million valuation in IPO",
-        "source": "Reuters"
-      },
-      {
-        "title": "Monomark Engineering IPO Listing: Shares List at a 24% Premium on the BSE After 139.82x Subscription During Bidding",
-        "source": "Kotak Neo"
+        "title": "EAAA India Alternatives' Rs 1,200 crore IPO to open on October 26",
+        "source": "ANI News"
       }
     ],
     "market_data": "Yahoo Finance (computed, session 2026-12-10)",
