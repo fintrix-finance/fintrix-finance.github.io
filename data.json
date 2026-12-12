@@ -1,12 +1,47 @@
 {
-  "updated_ist": "2026-12-12",
-  "lite": true,
-  "lite_note": "Lite issue. FINTRIX's AI writing pipeline was unavailable today, so instead of risking unverified text this issue carries only numbers retrieved from live market feeds and the day's real headlines with direct links. No story text was generated.",
+  "updated_ist": "2026-12-13",
+  "cover": {
+    "big_story_teaser": "Bank loans rise 20.3% while deposits grow 16.8%, putting pressure on Indian lenders.",
+    "venture_teaser": "Raphe mPhibr raises ₹200 crore at $2.25B valuation, becoming 1st defence tech unicorn.",
+    "market_watch_teaser": "As of 2026-12-11 close: Nifty 50 25,921.80 ▲ 0.79%",
+    "daily_brief_teaser": "Supreme Court pension updation, global equity pressure, and forex reserves",
+    "inbrief_2": "Supreme Court pension ruling",
+    "inbrief_3": "Global equity pressure",
+    "inbrief_4": "Forex reserves fall",
+    "inbrief_1": "Modi in Ottawa for Trade Deal"
+  },
+  "big_story": {
+    "headline": "The Great Deposit Squeeze",
+    "subhead": "BANK LOANS OUTPACE DEPOSITS WITH A 20.3% SURGE AS FUNDING PRESSURE BUILDS",
+    "paragraphs": [
+      "Indian commercial banks are confronting a growing liquidity imbalance as loan growth outpaces deposit accumulation across the system. Latest data shows that bank loans expanded by 20.3%, while deposit growth trailed at 16.8%. This widening divergence highlights intensifying competition among lenders seeking to fund rapid credit expansion.",
+      "The strong pace of loan expansion reflects high borrowing demand across domestic retail and corporate sectors. However, slower deposit growth forces banks to rely on market borrowings or raise deposit rates to attract household savings. As a consequence, financial institutions face tighter net interest margins and elevated liquidity pressure.",
+      "To manage funding needs, banks may soon offer higher interest rates on term deposits to mobilize retail capital. Systemic liquidity will remain under close observation as lenders navigate this funding gap. Investors and analysts are monitoring whether banks can attract sufficient deposits without hampering overall economic credit flow."
+    ],
+    "pullbox": "With bank loans expanding by 20.3% against deposit growth of 16.8%, Indian lenders face a liquidity gap that could drive up deposit rates across the banking system.",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+      "alt": "Reserve Bank of India"
+    }
+  },
+  "explains": {
+    "title": "What is the Credit-Deposit Ratio?",
+    "paragraphs": [
+      "The credit-deposit ratio measures how much money a commercial bank has disbursed as loans relative to the total deposits collected from depositors. It is a fundamental metric used to assess a bank's operational efficiency and liquidity position.",
+      "A rising ratio shows that a bank is deploying a higher portion of its deposits into yield-generating loans. However, if loan growth outstrips deposit growth for too long, the bank must seek alternative funding sources, raising overall cost of funds."
+    ]
+  },
+  "venture_vault": {
+    "paragraphs": [
+      "Noida-based drone manufacturer Raphe mPhibr has raised ₹200 crore in its Series C funding round at a valuation of $2.25 billion. The funding makes the startup India's first defence tech unicorn and the country's 144th unicorn overall.",
+      "Raphe mPhibr designs and manufactures specialized drone technologies tailored for strategic applications. The fresh capital will allow the company to expand its domestic manufacturing footprint and accelerate research into defense hardware."
+    ]
+  },
   "market_watch": {
     "indian": [
       {
         "name": "Sensex",
-        "value": "84,623.56 ▲ 0.93%",
+        "value": "84,605.19 ▲ 0.91%",
         "dir": "up",
         "session_date": "2026-12-11"
       },
@@ -66,47 +101,47 @@
     "us": [
       {
         "name": "S&P 500",
-        "value": "7,046.57 ▼ 2.91%",
-        "dir": "down",
-        "session_date": "2026-12-10"
+        "value": "7,066.17 ▲ 0.28%",
+        "dir": "up",
+        "session_date": "2026-12-11"
       },
       {
         "name": "Nasdaq",
-        "value": "23,334.34 ▼ 3.03%",
-        "dir": "down",
-        "session_date": "2026-12-10"
+        "value": "23,587.96 ▲ 1.09%",
+        "dir": "up",
+        "session_date": "2026-12-11"
       },
       {
         "name": "Dow Jones",
-        "value": "49,148.59 ▼ 3.13%",
+        "value": "48,993.88 ▼ 0.31%",
         "dir": "down",
-        "session_date": "2026-12-10"
+        "session_date": "2026-12-11"
       }
     ],
     "global": [
       {
         "name": "Dollar Index",
-        "value": "105.67 ▲ 0.97%",
-        "dir": "up",
-        "session_date": "2026-12-10"
+        "value": "105.49 ▼ 0.17%",
+        "dir": "down",
+        "session_date": "2026-12-11"
       },
       {
         "name": "Brent Crude",
-        "value": "$90.18/bbl",
-        "dir": "up",
-        "session_date": "2026-12-10"
+        "value": "$83.04/bbl",
+        "dir": "down",
+        "session_date": "2026-12-11"
       },
       {
         "name": "Gold",
-        "value": "$3,746/oz",
+        "value": "$3,744/oz",
         "dir": "down",
-        "session_date": "2026-12-10"
+        "session_date": "2026-12-11"
       },
       {
         "name": "US 10Y Yield",
-        "value": "4.93% ▼ 0.8 bp",
+        "value": "4.88% ▼ 4.6 bp",
         "dir": "down",
-        "session_date": "2026-12-10"
+        "session_date": "2026-12-11"
       }
     ],
     "losers": [
@@ -122,100 +157,114 @@
     "snapshot_strip": "Auto and Realty led; IT and Metal lagged as the Nifty rose 0.79%",
     "date_label": "DEC 2026",
     "close_label": "AS OF FRIDAY'S CLOSE, DEC 11",
-    "session_date": "2026-12-11"
+    "session_date": "2026-12-11",
+    "ipo_desk": [
+      {
+        "name": "Svatantra Microfin",
+        "note": "₹104-110 price band, opens Dec 16"
+      },
+      {
+        "name": "Carlsberg India",
+        "note": "IPO details and price band in focus"
+      },
+      {
+        "name": "Razorpay",
+        "note": "IPO issue date and price band watched"
+      }
+    ]
   },
   "data_desk": {
     "commodities": [
       {
         "name": "Gold",
         "unit": "$/oz",
-        "price": "3,746",
-        "day": "▼ 1.47%",
-        "week": "▼ 0.67%",
+        "price": "3,744",
+        "day": "▼ 0.06%",
+        "week": "▼ 1.05%",
         "dir": "down",
         "dir_week": "down",
-        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,6.3 4.1,11.6 8.3,8.8 12.4,10.0 16.6,4.7 20.7,3.0 24.8,4.6 29.0,3.0 33.1,6.4 37.2,7.6 41.4,12.2 45.5,12.1 49.7,13.5 53.8,13.0 57.9,17.9 62.1,20.2 66.2,27.0 70.3,21.6 74.5,25.1 78.6,26.2 82.8,22.0 86.9,21.0 91.0,22.5 95.2,20.4 99.3,16.8 103.4,16.3 107.6,16.2 111.7,15.7 115.9,15.5 120.0,17.8\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"17.8\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
-        "session_date": "2026-12-10"
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,11.6 4.1,8.8 8.3,10.0 12.4,4.7 16.6,3.0 20.7,4.6 24.8,3.0 29.0,6.4 33.1,7.6 37.2,12.2 41.4,12.1 45.5,13.5 49.7,13.0 53.8,17.9 57.9,20.2 62.1,27.0 66.2,21.6 70.3,25.1 74.5,26.2 78.6,22.0 82.8,21.0 86.9,22.5 91.0,20.4 95.2,16.8 99.3,16.3 103.4,16.2 107.6,15.7 111.7,15.5 115.9,17.8 120.0,17.9\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"17.9\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-11"
       },
       {
         "name": "Silver",
         "unit": "$/oz",
-        "price": "43.90",
-        "day": "▼ 3.44%",
-        "week": "▼ 4.40%",
+        "price": "43.68",
+        "day": "▼ 0.50%",
+        "week": "▼ 4.38%",
         "dir": "down",
         "dir_week": "down",
-        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.7 4.1,9.7 8.3,6.5 12.4,8.7 16.6,3.9 20.7,3.6 24.8,4.5 29.0,3.0 33.1,5.8 37.2,4.3 41.4,8.0 45.5,9.8 49.7,14.1 53.8,13.1 57.9,17.5 62.1,18.8 66.2,25.1 70.3,21.1 74.5,25.6 78.6,27.0 82.8,21.0 86.9,21.5 91.0,21.7 95.2,19.0 99.3,15.7 103.4,16.2 107.6,18.2 111.7,17.7 115.9,16.6 120.0,19.6\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"19.6\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
-        "session_date": "2026-12-10"
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,9.7 4.1,6.5 8.3,8.7 12.4,3.9 16.6,3.6 20.7,4.5 24.8,3.0 29.0,5.8 33.1,4.3 37.2,8.0 41.4,9.8 45.5,14.1 49.7,13.1 53.8,17.5 57.9,18.8 62.1,25.1 66.2,21.1 70.3,25.6 74.5,27.0 78.6,21.0 82.8,21.5 86.9,21.7 91.0,19.0 95.2,15.7 99.3,16.2 103.4,18.2 107.6,17.7 111.7,16.6 115.9,19.6 120.0,20.0\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"20.0\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-11"
       },
       {
         "name": "Brent Crude",
         "unit": "$/bbl",
-        "price": "90.18",
-        "day": "▲ 0.54%",
-        "week": "▼ 2.97%",
-        "dir": "up",
+        "price": "83.04",
+        "day": "▼ 7.92%",
+        "week": "▼ 9.37%",
+        "dir": "down",
         "dir_week": "down",
-        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,5.3 4.1,3.0 8.3,13.9 12.4,14.9 16.6,22.5 20.7,19.4 24.8,19.4 29.0,24.3 33.1,25.2 37.2,24.1 41.4,21.5 45.5,21.5 49.7,24.4 53.8,23.8 57.9,24.8 62.1,24.8 66.2,24.3 70.3,27.0 74.5,25.3 78.6,22.6 82.8,21.8 86.9,21.7 91.0,22.4 95.2,21.9 99.3,24.0 103.4,25.1 107.6,26.6 111.7,25.8 115.9,26.7 120.0,26.3\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"26.3\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
-        "session_date": "2026-12-10"
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,11.9 8.3,12.7 12.4,19.0 16.6,16.4 20.7,16.4 24.8,20.4 29.0,21.1 33.1,20.3 37.2,18.1 41.4,18.1 45.5,20.5 49.7,20.0 53.8,20.8 57.9,20.8 62.1,20.4 66.2,22.6 70.3,21.2 74.5,19.0 78.6,18.4 82.8,18.2 86.9,18.8 91.0,18.5 95.2,20.1 99.3,21.0 103.4,22.2 107.6,21.7 111.7,22.4 115.9,22.0 120.0,27.0\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"27.0\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-11"
       },
       {
         "name": "WTI Crude",
         "unit": "$/bbl",
-        "price": "81.91",
-        "day": "▼ 0.12%",
-        "week": "▼ 2.90%",
+        "price": "77.20",
+        "day": "▼ 5.75%",
+        "week": "▼ 7.16%",
         "dir": "down",
         "dir_week": "down",
-        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,5.1 4.1,3.0 8.3,10.7 12.4,11.0 16.6,19.0 20.7,16.6 24.8,16.3 29.0,20.3 33.1,21.1 37.2,20.6 41.4,18.4 45.5,18.6 49.7,21.4 53.8,21.1 57.9,23.9 62.1,24.0 66.2,23.2 70.3,27.0 74.5,25.1 78.6,23.5 82.8,24.1 86.9,24.8 91.0,20.7 95.2,20.2 99.3,22.8 103.4,24.0 107.6,25.6 111.7,24.9 115.9,25.2 120.0,25.3\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"25.3\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
-        "session_date": "2026-12-10"
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,9.8 8.3,10.2 12.4,17.3 16.6,15.1 20.7,14.8 24.8,18.4 29.0,19.1 33.1,18.7 37.2,16.7 41.4,16.9 45.5,19.4 49.7,19.1 53.8,21.6 57.9,21.6 62.1,21.0 66.2,24.4 70.3,22.7 74.5,21.2 78.6,21.8 82.8,22.4 86.9,18.8 91.0,18.3 95.2,20.6 99.3,21.7 103.4,23.1 107.6,22.5 111.7,22.7 115.9,22.8 120.0,27.0\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"27.0\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-11"
       }
     ],
     "alternatives": [
       {
         "name": "Embassy REIT",
-        "price": "₹426.67",
-        "day": "▼ 0.95%",
-        "week": "▲ 1.40%",
-        "dir": "down",
+        "price": "₹432.05",
+        "day": "▲ 1.26%",
+        "week": "▲ 2.13%",
+        "dir": "up",
         "dir_week": "up",
-        "session_date": "2026-12-10"
+        "session_date": "2026-12-11"
       },
       {
         "name": "Nexus Select REIT",
-        "price": "₹160.34",
-        "day": "▼ 1.02%",
-        "week": "▲ 0.27%",
-        "dir": "down",
+        "price": "₹161.81",
+        "day": "▲ 0.92%",
+        "week": "▲ 0.84%",
+        "dir": "up",
         "dir_week": "up",
-        "session_date": "2026-12-10"
+        "session_date": "2026-12-11"
       },
       {
         "name": "Mindspace REIT",
-        "price": "₹498.88",
-        "day": "▲ 0.12%",
-        "week": "▲ 0.07%",
+        "price": "₹500.11",
+        "day": "▲ 0.25%",
+        "week": "▲ 0.66%",
         "dir": "up",
         "dir_week": "up",
-        "session_date": "2026-12-10"
+        "session_date": "2026-12-11"
       },
       {
         "name": "Brookfield REIT",
-        "price": "₹315.22",
-        "day": "▼ 0.16%",
-        "week": "▲ 0.91%",
+        "price": "₹314.27",
+        "day": "▼ 0.30%",
+        "week": "▼ 0.42%",
         "dir": "down",
-        "dir_week": "up",
-        "session_date": "2026-12-10"
+        "dir_week": "down",
+        "session_date": "2026-12-11"
       },
       {
         "name": "PowerGrid InvIT",
-        "price": "₹94.61",
-        "day": "▼ 0.36%",
-        "week": "▲ 1.47%",
+        "price": "₹94.57",
+        "day": "▼ 0.04%",
+        "week": "▲ 3.14%",
         "dir": "down",
         "dir_week": "up",
-        "session_date": "2026-12-10"
+        "session_date": "2026-12-11"
       }
     ],
     "caps": [
@@ -313,286 +362,222 @@
     "session_date": "2026-12-11",
     "nav_label": "NAVS AS OF DEC 10"
   },
-  "lite_headlines": [
-    {
-      "label": "India Business",
-      "items": [
-        {
-          "title": "RBI seeks comment on framework for long-term bank bonds",
-          "source": "Law.asia",
-          "published": "11 Dec 14:53 IST",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kRXZodGVoeXRhMUNqeVFNR2hUYlBkSV9tcktjTjhWeTFmRDhudFJ6S1BoajRUX2tOeHlFSjdmLWtsa0M4ZnNJc3lVVE5EQXhHeGhIWUU2RFNWUm4wZTBN?oc=5"
-        },
-        {
-          "title": "Indian rupee reprises role as carry-trade favourite, thanks to RBI",
-          "source": "Reuters",
-          "published": "11 Dec 12:40 IST",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVVJwMlZuQVJRN3Z5YU5XdGJXQ214LXlCcmlWQl80VllkX2xYZ2lGY1o1VUsxeFdUWHZOQmN4Tl9sNXF6dXlmTVk2QXl4QnpqWmNib1h4UjFIN1MyeE1kaS14TXBabEhzRlNDblp2UzJnejZPQm1IUUJ5Q0JweTE1SFc2bHE3MU1ldER6eHk3VGZzZk5NMFd2bUg2Ujk1Y2p1RVYxeVhjSzdqQ0k?oc=5"
-        },
-        {
-          "title": "RBI cancels registrations of 63 NBFCs, including 27 that surrendered licences",
-          "source": "bfsi.economictimes.indiatimes.com",
-          "published": "11 Dec 20:41 IST",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMjgtNEtPcmdXVzNqX3Z5QWpINWl5VWlyaGFXeVJNSzlfbTlJQWtUZW9uVVFhb2o1X1NtM3FoVTZxVFZTX2QtTGlkUnI1eFBGZE83dmN6WFJ6LW82N0hnS1pPVldPUndXVDFfdGZueHJtdHdjbndYYmREaDhPWF9CSWFpekxIMjdrbTBWbVV1MXlPSXBFOGhCY3RjNEQzZ1Vsc1pReHR2SWtJX0p4cGNWb0tWaDNrUGVJUkpJMVoxa21OMG0zN0VpTzQ3eFl3U1V5dEtr0gHYAUFVX3lxTE1XSC1ZX1pUdmpWa0phd3gwYW1tUU9kd3ZnOTRJZmFmc2h4QVVSSmdWYk4zZlZkd1d2b0R5c3hGV0twYTVlekZ0T2R4R3hvSlR1NUJqRmNPMEtwd0RhLUN1MHJSRzRFS0VMVzNYb25nQ0x4d19UNWdNT3JuYU4tYkVGWE1nZVgzWmFPWHNFbWFBQ3hPc3RmWHI2OHpfRlZUb0pIdzM4a196SGRpYkVUejdqTVVPckgtQ3dlOGsyUXFUQ05ON1NRWHZya0VPSEJXSmFTRE5qNEx4Ng?oc=5"
-        },
-        {
-          "title": "India's RBI Proposes Banks Shall Put In Place A Comprehensive Grievance Redress Policy",
-          "source": "TradingView",
-          "published": "11 Dec 18:19 IST",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVDZTb3JzZWtaS3RtSTJzbnBFcmxVMktJX296QWVCRzMxWm1fWkVBcmpyYWNxa0JUX3BZM0NkREd6Um44YTVtRW5OU2RQR1hGSXM2eG84UTN1MDZwSWc4a0lRbXVWWkx4VnpWRzV2eGtMQVIyTlVCbENJbFZiNzRuOFpVbk9leVVXRXh2ZEN5eEZ0X0Vyd25qUVVlS2VqbDZidWFJVmdvUXFUc29TZE0yZGt0bzNscjlEeVdaYjhOVWtUWi1VMloydFo4OXVjOGk0bEE4SktrZ1k4MURLUlpzNUR6bTVvYTN3M0V2RA?oc=5"
-        },
-        {
-          "title": "RBI Unveils New Ethical Framework for AI Adoption in India's Financial Sector",
-          "source": "FF News",
-          "published": "11 Dec 11:20 IST",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOam1WSlRySVNvX205bjhMREp3aHhreVRfLW5wNUJyeGw1T3A1MlBBSVRCNzM0cGdfbUUyUXhYTnNGb3AzaUxvNjA1d3VEV3VCYXNsU1ZXVGN4a2s2cUN4bUVBZXFRa3F1UmZXRW9QM0lFcnVHMDkySkF3LTJCdWFTM3gxcGpoZFk0cE9jNG8wcjlPWmNEaHBRMg?oc=5"
-        },
-        {
-          "title": "On Rahul Gandhi's 'Indian Economy' Remark, BJP Cites Telangana Example",
-          "source": "NDTV",
-          "published": "11 Dec 16:59 IST",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSDFJXzhsd0JOYjZFUnhwQ3dCZVRvWEN3MGFyaUpkNVVSWmh3N2tnbUd3dUJ1VDJfVldnZ0EyMXFVcVBKUmNpYmpIXzBSb19tYl9SR3ExZXhMRkdNUTEwbGtJRFB2U05qcUdELXF6ZWdhR3FwcXVXdHFBa0czbURtci1ac0VicXh2SWVwNkNGSDk5OEMwcmdMWDZBVlhmZUVRdmllRzEwdTFPUlA4YzRuTWdhWVdBM1V4OUxN0gHDAUFVX3lxTE5yY1VxSzA1UGtVbFZpV19sUzBYOXFzNlNlbjdUX3lKaXh3cHVsSU1uQnhrUW9TemQtWWhJWUo1alk4NW9JYW9xaGNuaFJnNERPazNHdHZvTDJFSFdxX0tVbmZFQ0JKV0xzcEoxclcwN1RmOGF3cjl4anZzU2VJZlNvSktnMzdOUkVXVHJ0QW9SR2FzWlNCTHY4US1udnd5WnVuRFJpYUNBYjNBVFJpQTQ3MDkwT1RRT1NvMlh5UG54U2RFTQ?oc=5"
-        }
+  "daily_brief": {
+    "story_1": {
+      "kicker": "Judiciary & Banking",
+      "headline": "Supreme Court Rules on Public Sector Bank Pensions",
+      "paragraphs": [
+        "In a significant ruling for public sector banking personnel, the Supreme Court has declared that public sector bank retirees are entitled to pension updation on the Reserve Bank of India pattern starting from March 2019. The verdict brings clarity to long-standing demands regarding retirement benefits in the banking sector.",
+        "The judgment establishes important precedents for financial institutions and retirement frameworks across the industry, ensuring structured parity for retirees."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+        "alt": "Supreme court"
+      }
+    },
+    "story_2": {
+      "kicker": "Global Markets",
+      "headline": "Global Equities Under Pressure as India Holds Firm",
+      "paragraphs": [
+        "Global equity markets faced sustained downward pressure over the week, with major international indices slipping amid shifting macroeconomic sentiment. However, Indian markets demonstrated notable resilience, holding firm supported by strong domestic buying and steady local inflows.",
+        "Market participants noted that domestic participation acted as a crucial cushion against international volatility, even as overseas markets contended with broader corrections."
       ]
     },
-    {
-      "label": "Corporate & Deals",
-      "items": [
-        {
-          "title": "Cyril Amarchand Mangaldas advises Adani Ports on Rs 682 crore Karanja Terminal acquisition under IBC",
-          "source": "ETLegalWorld",
-          "published": "11 Dec 12:46 IST",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNT21ucVF4bGs5dmhiNkxxRzh3N09rX3RTVFdHQXFTQ1huM3pyOThwamFmaVdsckkzbU4yRm1PbS00bE9MaGRkOXVVbjJDTkxfWW5fc3puT0QtLWNERVNrWVpNcjg5NGd6WUY3TVZJQmE0azVFX2FCelhfamtsQ0xLU1hDSXFRQmhjamJ6aTgtdUdjOW5XSHZCazZtTDZQeDE0S2Z5SkI3YjUzclRYakxjWTFBUjRSUWdnZHRqS0tZOUJrbUVNMEpieC1oLWktaVB0Q25IcnlOcUUwYTBrV3RxZnRXZFUwUUJFT09iRnFWSUZzN090THhzZzNiSE9jTTUwMmxFVWVpZzDSAY4CQVVfeXFMUEZ4WGcyR25iYzJpMm1VdHlWS05fdmFvN3JSdURUaThaUFVOc3ZMM192cEEtZE1pXzZLZkZvTTJkSThHTEdQbkx1aUhUN2g1WVNHOUttdVBwNGZuaUsyUHUwbnp3Zm4tZjQyTm9yMUhCa1Vab19CSnhXYTd2NXE1U2VjMDVEbnJ3Qll2TDNEM0hXWVRYNmktekc2OFBubGVEWksxanRhTEpGeGRvWFVYcEExY0ZHVkhqX29wVW5OY2tkc2J3a3FGamR3VnpfV0VkTkxod2J2V1BXVkFhQ0h3Xy1ZazI2RzdxSGs1Y0paNXpiU2lyXzZ3dFJJdG90alZwNldRbnhPU1ViRW9MTm53?oc=5"
-        },
-        {
-          "title": "Philips India FY26 Revenue Up 9.7%, Profit Jumps 18%",
-          "source": "Rediff MoneyWiz",
-          "published": "11 Dec 14:18 IST",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVXA0ZXE4NHJCcF9NWl9Za0FlcmNVVEhqSEtpWDJGUGoyaUt1ZFB3X0tERTRBZ05FaDlvWThKWjhud0NDbko5X2xHdHlfdFNIbEktRFBabGJ0eXBtRjVCcy1qQ01fcW5tMTA1b1FzNUljSllKOXZsN2ZLaWVPbzJlU2hUb29RN1drMDY4WjBram9neHZycFVSNUF0UFE1LS0yMk9j0gGoAUFVX3lxTFAxamk0OEdiOWUtTFFYUmNldGxBRmUxNWc4ZThWQnBJcEFlNXdNbjRUUHlBQTdqU012TXFlQTRHTE5LUEhaMkF0RF9XeHBHR0FEUHN1aFIxOWJtRkxPSjEzc2ptb2VTdFV1dllSYnlmc2FsYVJDT0JWX29LMTFHLXVMVGFfazM2Nm1wQmkzQmdHMGlXY1N3d2MzVW5yWWNjd2VEckJfYWl6Qw?oc=5"
-        },
-        {
-          "title": "France likely to integrate Indian weapons on Rafale jets in ₹3.25 lakh crore deal",
-          "source": "Hindustan Times",
-          "published": "11 Dec 09:29 IST",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVnRpTDQ4bmUtZHphX1JvcHp2NUwtSmRHV0FrYTRWcnJ5RWUtN0xRWHJuQ0RORE5sVWJSWmdZbE9Hd0VUTDc3MUV4WTdpWFNqU1lENnBCQVZkQnpqQlJ4NDd0am5sT3BzRkpuNGR3bldvMW5GQTFFWTRORmVfOUJPR0ZyVDdGZWVza09IeXRXYjM1aFpWVmRwZEJWb3pUbkFOb1Y5bXluMzhicnRjYzNrbzNzdFItaFdIWkhqM3lHcGxSSnpOUTdqc1Jab1BpejlQT2Z2WGRUc2ZOdjFMOWhj0gHkAUFVX3lxTE51c2w1R0lidWtCeTJIcXpRc0RWOWxDSlNVazFITU5IU1JodENER19HTE5tY09nOTBPVndQRGNUczZnZWkzbjh1X1FObEotcFNLaXpBNWUtX1QwWXpoMGVtc21xTTRKck9tNi1pb0pnRndOcWd5aHhiSXQxazFyaHljdkNXbTNBVUZkUjB2MHlkajZVb3Y5ZVZROFZ4TkFyMVp1LWJpVU8zLXVjaTNNN29GazZRNG1RbTdmeVdvN0NXUVd2Qmd0eFVwajRCaHF2QjlybjNsUHJ1NGpCUE9OUzlxakowQQ?oc=5"
-        },
-        {
-          "title": "GQG EXITING. INDIA TAKES OVER ADANI.",
-          "source": "BW Businessworld",
-          "published": "11 Dec 17:40 IST",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeTd0YV85dHpuVEh3MUJNR0FkWjVFcWdkX3V2WUotS19kdWs1RVp6RUZyS04zR3prMXAzMGczVkdBcjBDMlpJd2wyN2ZsbzU3Vnl5T1otOE9IRzZMSUpyNWZndDBCdmNYTDRST1JxRUhwdl9lZnVyUlJCSHozb0VqdXNpLUc?oc=5"
-        }
+    "story_3": {
+      "kicker": "Foreign Reserves",
+      "headline": "India's Forex Reserves Decline",
+      "paragraphs": [
+        "The Reserve Bank of India reported that the country's foreign exchange reserves fell by USD 802 million to stand at USD 698.59 billion. The adjustment reflects ongoing central bank interventions and valuation changes in global currency markets."
       ]
     },
-    {
-      "label": "Startups",
+    "also_today": {
       "items": [
-        {
-          "title": "TBX Raises $30 Million in Series C Funding Round Led by Unbound",
-          "source": "Indian Startup Times",
-          "published": "11 Dec 17:31 IST",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON29BZi1jNjhOVEpQWGlpTGZ2MmxQUThIc2J5bnpEMS1XOTJSZ2UtRWZiaFpXcEtxVUUzMFhlVlYyLVQ0NW1uV0RGY1E4ZnZYYTJyRWxfbWhaWnVjeWRaQkZHVGFZS3Y0VV9lc1VOS09vNzhsUUx2bFdQS1pEQV90UmpIWFotdGdocjRKUEhOejFabHVfaVZ2TTNFaG5oZnQwWHBLQjB3?oc=5"
-        },
-        {
-          "title": "[Weekly funding roundup Dec 5-11] VC inflows surge on the back of $100M deals",
-          "source": "YourStory.com",
-          "published": "11 Dec 20:02 IST",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORkdjbUVkV2tCMGVOZDg3TTc3Q3lXWjlsVlp2ZEpxYTVrV0ZuZUlSMlE5a1lvaTNJaXV2X095a0N4NGJITUVYZ25iajFVQXA0TlF5UmNqb2ptMjk0eWk1aEEwM3VJaEI4dDFOeWY0d3NmMHhZNE16OXdqWU9jdVgwQWhpVFR4SldaUTN0bzhqZVJ0RVU?oc=5"
-        },
-        {
-          "title": "AI's funding boom is hiding a growing investor divide",
-          "source": "ET Entrepreneur",
-          "published": "11 Dec 11:40 IST",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRjNZZGpick9nRlNJeDJTNVNMQWswMFFZQ1c5TlJQXzFDSXp3OV9uWWMyUU1qdWM0TDJ2UUo5SGxKUmxEOEVlQnJOQ0pWZGZMaXJzVjY0NEtVT1ZGbW9rOXp1am40VHJOMWtlNTVPeW93ZDR5UUpwTF9tQkZQZmVsb1Nab1NkcU5QcnMzYzhNYURTRWx6QjBjT0EycHp6akV3MDl0Q1doWkJYRkVHSFZzZmRCRi1QVU1tUGpFai1ORERsSndpOE4w0gHMAUFVX3lxTE5FMFBkRk5GOXRhVWwwTXRGSmtsVEdRVUQ3M1ZzZ1pPV041aC1WTWhoUHVxZXJVYkVBWHhkS3puZVlEMTZ2Qml3XzhsTzZlc1pWZU9ady1BT3VuSkZfbWlYWlpUSFFKUlRQb1BRcHpiYWNyTVJ2Vzh0aHRiaDZLNXdIUzRiLUFyS1IyN1loNzdlajM0YUItYTlqaFgxMDQtYW1ua1ZuRHNKRHBFWEtzMFg5Q2ZMa0p0R1VVSlhaSHZ4d3BFZ3I2VllFMEV4QQ?oc=5"
-        },
-        {
-          "title": "{Funding Alert} Consumer Health Startup Frido Raises $26.9 Mn to Expand Manufacturing and Retail Presence",
-          "source": "Indian Retailer",
-          "published": "11 Dec 11:22 IST",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHVwVTA1dzFDUHI5MGpZZEpVTEhfUS1hd2hacktoUTNVaUY2dlFkRm80MHBwQVFMZ3lWTXlvZUQzLTNrVGxfNzlFTENFZExWOTJSdFN4OWVfMjl0YThrMGxkeXgwNU9pcWVYRFFDTU1PTTBzc09SRGNmc0NFVlZaREdEekxRQzV4OTBPZVhMYUdwdmJCa0lsV21OeTdFZVlMLXVnZ2tDcDczalNTQ0FkYnE4eks2R3JPUjJnVFNZWXZ1bm8?oc=5"
-        },
-        {
-          "title": "ZFunds Raises Rs 50 Crore in Series A Round Led by Elevation Capital",
-          "source": "Indian Startup Times",
-          "published": "11 Dec 17:26 IST",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1p5ZG5zd3JaanNhcVFqZ2JEN1B5eDJJeXF4V2p4RmR5MWpFWHJJNFhIcEI4cm9FRFdONDl0ZGtkX2ZSUV9WelZiVWlTVHFyOWFTWk5KWU1ETndQN1Jpd2V3V0c2OFNsUmZmYXF3bjUtT3hlakVpVjh5bWFXaGoxRzZETVRoc3NfNkk0MnFZVy1kM3kyWEl1VlE2SXhxQk40NnlBUWR6UnVicTlLQkE?oc=5"
-        },
-        {
-          "title": "Frido raises Rs 250 crore from Claypond Capital, OrbiMed to expand consumer health business",
-          "source": "BMI",
-          "published": "11 Dec 12:56 IST",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbWJaUnJwOTNDYzE0Z1BqV1BGUS1rSnd0XzMyMHpXVURHeUhsVGtEbWtiaGFhamtDVi1PeTdIZGU4WDRxSGZ6NkZLemU1TDc2VXBJSkNuSWI4U1ZZcHVVd21IYVhORHIwemVlemI5NTNNZldjMEdua25URzBoWHRZc2FtRExGcFljdkhUc0h2UVFjQ0VjZE12R1hRUDdNNFFfMzJnVi1BZ3E4Wml1OFNpUUltV1l6blJxSFEzWjdZRkVjVXhMQUxrVElfRHY5U3JyZ18talcxbVoxNW9PT2s5ZldzWXR6NFU0WUMw0gHrAUFVX3lxTFBtYlpScnA5M0NjMTRnUGpXUEZRLWtKd3RfMzIweldVREd5SGxUa0Rta2JoYWFqa0NWLU95N0hkZThYNHFIZno2Rkt6ZTVMNzZVcElKQ25JYjhTVllwdVV3bUhhWE5EcjB6ZWV6Yjk1M01mV2MwR25rblRHMGhYdFlzYW1ETEZwWWN2SFRzSHZRUWNDRWNkTXZHWFFQN000UV8zMmdWLUFncThaaXU4U2lRSW1XWXpuUnFIUTNaN1lGRWNVeExBTGtUSV9EdjlTcnJnXy1qVzFtWjE1b09PazlmV3NZdHo0VTRZQzA?oc=5"
-        }
-      ]
-    },
-    {
-      "label": "IPO Desk",
-      "items": [
-        {
-          "title": "Ananya Birla’s Svatantra Microfin IPO Sets ₹104-110 Price Band for ₹2,115 Crore Public Issue Opening on 16 December",
-          "source": "Kotak Neo",
-          "published": "11 Dec 12:15 IST",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcE44SkFxQ1c3RUJJejViVEVZUVlVUFJIcFJFZldsbGlQbEw1UWxLOU90eGlFVkFvalYwSVhkNDBXNmtFNzVKX1NXakUtcDlQRW1lQWRzTWI3S2hPUjMxZGRzUVlJOV9nbmQ4ZDhZQ0E1bjMwM2Y5MXlIdjdROFQ2NjdvQTgtRzZiLWFmYUdDSkdmYjZDeXU5WEpmeGJqM1pCNnREcUl2bkZlWlVQTDFCVmUyQVRSUFNlU21UZVB3OWlBTlVZVVAxOEV0NDF4RW5UTjV6c2s3S2poZVJVMi1j?oc=5"
-        },
-        {
-          "title": "Svatantra Microfin IPO: Ananya Birla’s firm sets price band at ₹104-110;\ntargets ₹10,200 crore valuation",
-          "source": "Fortune India",
-          "published": "11 Dec 09:43 IST",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTF9aa2RYRkFrV2loRjNObjJIRTNqb0lMTkVIZWJyNVpqZHF6Tk1PNkhLa0lIZjFrYzdwOWptLWVtWWtBYTUzWWgyWE15LUY0T0VpakdwelMxUTdjSjNlY002XzA5UXdZUXd6T3BuR2M1R0xkRVRlcHc4QkdhSXFUUUNuNmRwaFZUY2dVTXJkbUtuZWFYclBlNHJxOTBQcUYtM2QxeFp6cXRaSF90Y2RXazI1bGZPWjN4TjhSMGd3SkZncmN0YmFNOUJWT3JuMnQwYzRjd19QeDFfcVVwOHfSAesBQVVfeXFMTmNVUmlGeS0zQnRFTFo1bHVCeFptcjhJWUVwUGRpX2J3a0o2VUZvYXZnWjRxSkF3Y2lCMGEwZlF5QlpOcHdaNnpxUVd1U241TW9BMV8zMm1BRHdtRWtjWlZIbDJtSEh6YzhoYUdOVzJSeFBFOFVpUjU2RW1Xbk13eFI1djdMN0NxYXBxVnlMNk0tNDhXb25IZkJjR0QydHhpRllfUVVEZ1gwdW5ibkQ1RFhTaG12TW55YlZPbXFrQ2tlbUpUbFBYS1ZscmVHUEdpZ2ZIVHMyYlE5dW1wbWJOd011aDk2cnBic2ZMVQ?oc=5"
-        },
-        {
-          "title": "Carlsberg India IPO Date, Price Band, Issue Size",
-          "source": "IPO Watch",
-          "published": "11 Dec 21:09 IST",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeTNQSUZYMWZ4eVRDOW5PSWI2ZnpfSlZiLVcxUzhHVG5aU0VrWXhIdDVqZFBMQTJOaWZCZGJ2OC0wanIwR0pxNWJ2NVNIYmxTdmtrN09qeHNqU3pu?oc=5"
-        },
-        {
-          "title": "Silverton Industries' ₹425-cr IPO to open on Dec 16; price band fixed at ₹68-72",
-          "source": "ET Manufacturing",
-          "published": "11 Dec 14:18 IST",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbXlsSkdMZUN0NUNqeEItcWloZlJvRlF3ekpRQXVZLVpwajZJQ3RPc1UxNjNWYTA5dDY0LWRuWTF6elRFWFlQMXlSZk9uV1ZGMmpRU2FvLWpONDRxT296Y2psMkMtUE1YRzQ5bklBV3U3RjkwdDFtM052dDk0ZGh1QkdtNWx0RkJpdzhfZkxXNUZOd3lSWWlXSmpHSjh1RjZtZ1ZQcG9EWkQ5SzNWbS1FaHZqQmhyRUdVd2l2R3UyR0tEZ3U5ZUtoZHRpc3BSS1dmZkJEckREbkw1QmNJSWdENjB2bTnSAeoBQVVfeXFMTzV5aExKVjVzVUIyUFYtM3ZBa0ZkdlNsZFhnVXlHN01NVFhGeUtQd1ZiUzdWVDN0eDN1QjZQTnU1VWlLenpZLW02QTB0aWhKM2ZZN0llWU9NUGllSW4wcE02ME5uYi1RcW85b1RnU29MRTAtT2w2V0pDNXhjRmxqczFpYjZncEcxMUFiWUVnTUktT3dJT281T005RV8yOU5LZmxtUnFBOHRIbDZVT2M3b01FQmxzWUZoTUJNanB0SUk3eVRzU3RQQUdmVXAyX3NhM0FVYXFuM1lkdmtremtoSFJYVW1OZy11U0RR?oc=5"
-        },
-        {
-          "title": "TMC Transformers shares list at over 9% premium over IPO price",
-          "source": "Business Standard",
-          "published": "11 Dec 10:03 IST",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1lEMkpXbWJmbGwyTFJwaV9oVkxGazBwU0ZMak9ZUmV0NzZwa1RhV2tjVkZTVmZEbHlxenpXTXZlc25KNGNvQjZpdVhUUW5OX3lxZXFfR3pyODBmVnJPVXZUdE5OUEtQWEs0RWlyVFJpbmlkcFlwOVRVdkw5dDN0ZEhfVUU1WlpWUFlCaHhlLUZVM2h4NXhYd1lCaVN0blFCWEFsSndVUkhUOEZ2ZFBNMFZGb0tSLWpmeXV3WlpKY0RPQVZBYjQ00gHMAUFVX3lxTFBJTVVsc1hyZERNOHZyQjk5UWx0MEREUm81YTJaOThJSTl1a3lVRDVJaE9fSkdrM2NwNVpKMF9KUENYZkp3SVRGT0Q5MFB6R3o0eUFjcnhlMF80RkRkaVVwQ0x4aDI2ckZUZWR0bk5WR2M3TjEtOEhQNXdHN0dWTEpKbUgzVDhpMmM5UjVfakg3Nzl2eGhWdkdKeVF5SWxmc0Foclk3cXpyVExpYTBjRHo0UE9tYnR6em1zTV9VZUJ5QUFYZjVCaVlBM0JEZQ?oc=5"
-        },
-        {
-          "title": "India's Svatantra Microfin Sets Price Band Of 104-110 Rupees Per Share For IPO - Newspaper Ad",
-          "source": "TradingView",
-          "published": "11 Dec 04:22 IST",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNFJMd2FlMFZDT2N3NmV6Z2VBYW5KSXMtRlpIQUFOWm90TV9nUVhTbExlcGg4Wmgtc1AyTzJxRGo1TVVUVHZMaTY4RUpIam1OLU1iZUVDMG5ZekM2aU52RU5xZ193UjZTOHAyZGZWeFdyMTk1QXB0WEdUU1JWT2xKUHVwQ0swQkJ3cFF1SjNobGhTSXh5ODNUbHVidG5TU1Fra05zMzNwTll1Tml3QVJxWHJhNjhKZnB2TXpwNUhvSFRybnIwbUtXM2xMZVZYNzBvVnRNQmp2OVdxeTlvRGhmejk3MGV2YWxVSG4yRldmWldxSUU?oc=5"
-        }
-      ]
-    },
-    {
-      "label": "Tech & AI",
-      "items": [
-        {
-          "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘To",
-          "source": "Benzinga",
-          "published": "11 Dec 15:29 IST",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOHVLeGZfM2Y0VzRQYVAxX2xxVDlWTVpKeF9rRnVVcFhWRVQtVWN3anUyenlZU21GTEs1LWlRNG9VQ3N4Z3BLZzhMLXRlWm5hNW9rMGJWTUhqWVZONE9vS2dCd0EzSGlsQlItUVlyc0NXRW5DWXJsU0k2UlQ3U3VDZ25ocWFqYmN1Y0RtYlZlNjhOZG0zSndDbURrQlJMUnBuNFM2UGpfWU94RmZKOHBnSjlHZXJRcDlrWHRGNFhYNUw2MXhoY1dkRnpmLTB3ekVva2NDSXhzWVFzcnp0MHItNFh4SUhfOURsRU44MDlfQ3lNdng1SGpzS0lRQUwzZXBJODhlTU5fRkhFdw?oc=5"
-        },
-        {
-          "title": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
-          "source": "South China Morning Post",
-          "published": "11 Dec 10:40 IST",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeV93WVBZYUhycVZWNnFDcllPUl8yZ0hSSkFzS3VOV2ZIX3gtdVgzY21YejItNlhxSVFhdjRYY21hamJlY3lrXzU0akZRZWVRcVpIbTltWllZZXEwMGNiaGNmQVp6OTJvb3JSTmwtVFYxeHQ3NWc2TGpXVzVUWVo5MWtXUkNPcFNiOWU4SVdSbDhZeHh1SC1idDZRWmc2WnMzcVpJV1JjUjdwZG0zM1hHWmFIT0VKaUNrMkI4UdIBvAFBVV95cUxPNlRWX0E2YXI2V1Y0eXJnSHd0bW8tc1NuSjJrdHFNWmFxejcwOFhaYlN0Y3RJVDU4cUVJZXdnVV9mdU9JMWhlYVl2cXpmTEdNekdHQlZwcXpjcHpyWF9DZUo3QXhNLTJIQzRGZzZUZmZ6eDJnbDRMeW0tcTZZTW45eDQ3cVV5UU1pXzdUR21kaUxXY1VJOHVmRFVqRy1mbVQtSS1kM3FxVmFqaFhjbnVQUnJTNk1MaEtZcVRvQw?oc=5"
-        },
-        {
-          "title": "Explained: What is Physical AI, the next major chapter in artificial intelligence",
-          "source": "The Times of India",
-          "published": "11 Dec 20:41 IST",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS0kybmNUUUpOb0dNTjhSSEltaFczdDg1Wm9qbmpqUTBFNWJFbmlQVWx1V0VJYmNYQmM1U1dGaGJFNjFLajhQUjRXQkhTV0dTM1cyM1F4Tmg3S0VWOHJtSDdQS2lmRDVNaWYyNjZDZk5mSkRUQkhCY2JyODNmNEVENUJ1ekV3UFlTRlhTeFlMT3ZjbEt4WG1RUFRMYVhFRE0xekZuTlNlcHJnenp3Ym5pUi12UVdIMzQ3eTlTYk12MUU4TVVGS2VZR3FIcDl6aXNiZHlhbzlKbkVCLUExSlpLbGtpUnc0d0tZQkRZY1VDT3B0R1BJ?oc=5"
-        },
-        {
-          "title": "How artificial intelligence is transforming global trade and international supply chains",
-          "source": "Intelligent CIO",
-          "published": "11 Dec 22:29 IST",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlg4TDhfaHdST3pqRXQ5eUdqRjk0cFZPajhFb2dTd2R6dGJ6V3BtdTZjaVp6VGFpWGFrTWN1clpaeDQ2aHVRMi1vc1E2ZldCdlFVeUxXTlJia3NKRWxHM3RZaE9pcmFZRUM4RElXbFN5RUxURy1idmFWSDZCNEtzb290bGVIRGxrd2w3SUlzZ1l4cktnaXZaREtCU2pSVXozX3BHWDYzeV9DUFpZVmRQZ1M3V1E5cHRVNTdpeUcxdUJCMkUtRGNNT2xFa3llRDRmNlE?oc=5"
-        },
-        {
-          "title": "B.Tech in Artificial Intelligence and Machine Learning: Eligibility, Colleges & Career Options",
-          "source": "PW",
-          "published": "11 Dec 22:43 IST",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSEJ5STJoV3RmcGdkM2V6Y1lXMDhoSjk0V0QycGVGS3U0SDM0UHVEN1pUQnRaeEdFc3JsbHlhQlo0VEpkX0tlbG80RmtMR1VDMENLbGNjWTlFcU9SVEIzcEJOQ3lORk1VdGVnNTN3UzViZkplVzFsTmwzU0V6Mk15WTJ4cG1SVDNuNXRMQ2hEbHZfZw?oc=5"
-        },
-        {
-          "title": "NVIDIA Leases AI Chips to Block Smuggling to China",
-          "source": "조선일보",
-          "published": "11 Dec 21:19 IST",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlB5MzdMNExkamVXVzc2NXdJUlZlTG51RkFaZ0FrM2dyNXJDQkdWUHlwZXNWRFFRN0JrZ3paYk9iQTRub1ltc0NGZGVtdnhNZG1KSy0yNEZJN3JYSnZqMGZSQlBwSTJ5TEpxbFE0TTI3bzlSc2RLaVYtak5lRGZ0bnNwWklwLWRF?oc=5"
-        }
-      ]
-    },
-    {
-      "label": "Geopolitics",
-      "items": [
-        {
-          "title": "India’s Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
-          "source": "Los Angeles Times",
-          "published": "11 Dec 22:39 IST",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNR216am9obVVJY1pCS3pLM2Y3ekxiZmU2cXJSRlVLektfMkVpbVdLRWh2VGJLVGoxTjQwR01PbUgzT01MODZPZjBsZG9MTXNROVF4bG9DOUxVVG9XMUo3YThkb1dyVTFXT09GdkxlTllzRkRjRUVYV3JzM1gwV3RFWnhpR3RISTJ0Rnh3S3RyR2pOTzRGMmZodHZ0UFhrNEQ4VHdHYVI5V3FnM0FNTU55RHJjdmpQb0NQdEFWOGNtTHZkMHZxbVo4bDA1MUpLYk4xR1Z1Rk05MG9SNWVzMHc?oc=5"
-        },
-        {
-          "title": "PM Modi Thanks Czech PM Andrej Babis for Warm Welcome, Says Prague Visit Reflects Growing Importance of Europe in India’s Foreign Policy",
-          "source": "DD News",
-          "published": "11 Dec 09:41 IST",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdlZ2cU1xNDkzdE5oSXQ3cWJmbXZPeDJ3OXh3Z2ZyUmV2cW56Y0psajFYMUlWZUdVN29qSFZQRTU1eUk2VUQ4LU9EczZjR1VLZnFxcWdhQTlKSnQ2WXJaLWhHbHRkWWI1QmQtZmtyX1JuNlVxOW5WbzFOVzNNZ3ZyOTFNa3ZiU1NGU3hOcW85XzFXNkV4RlRYUFV2SC1yX25faTQ2RXJDRjY4Q25nNTBNX1lha1g5YmZiVVQtaEJVZTBXODZmYl9QLUpxSDZGTkdDdFk3ajNDUDNVd0dQSjJmVzZQa3pIVEVYbktyb00xakdZQQ?oc=5"
-        },
-        {
-          "title": "Free trade agreements and India’s export competitiveness",
-          "source": "INSIGHTS IAS",
-          "published": "11 Dec 15:47 IST",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObDdSLUpCZ1ducHZIR3BITWRHYzdWYWlfeDdKLXZEM2xaYUFMckJkS3BDdmtnTHd4RkpRTUZLTlJVZjF6QUtuSTd5dURjMGhaeV9uM2xpa0ZLb1JrMW1MckpBWVNnd0lzdFBqTHBYeGt6MndvUkVkdkV0ZEFFRHVoRkNDampqYnFTSEhVaEtRUWRiOTRrLUotd1ZtS21hS1Np?oc=5"
-        },
-        {
-          "title": "Watch: From Canada to Brussels: Decoding Modi’s mega 9 day foreign tour",
-          "source": "The Hindu",
-          "published": "11 Dec 20:15 IST",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRGRCb0JjRXhudnFMSERHX1JIaXNfVW4tM19CanRPcDdpU2ZnSF9uQkRvN3ZrUGVyX25ZR2dsbU5DaWhQNHpDWTJQVVBhcXJYMkwweXhMb2RBQlI5TUZ0ekJ3bk5nWEw0cHJ1YlB1bXZsTk05Zm1vRlBYMkM0YUlYdzN0ZzFyVmQ3bVIxZ0R1LXJ4M29taW1qQTgtaUF1d3BhWDlSbW41UjZuLVhoWWF4ZFpISjdHVkk5bkg4UlZBQXdZT3BuXy1tNHVycElzSVdzcko1MTBFSlTSAdgBQVVfeXFMTURkQm9CY0V4bnZxTEhER19SSGlzX1VuLTNfQmp0T3A3aVNmZ0hfbkJEbzd2a1Blcl9uWUdnbG1OQ2loUDR6Q1kyUFVQYXFyWDJMMHl4TG9kQUJSOU1GdHpCd25OZ1hMNHBydWJQdW12bE5NOWZtb0ZQWDJDNGFJWHczdGcxclZkN21SMWdEdS1yeDNvbWltakE4LWlBdXdwYVg5Um1uNVI2bi1YaFlheGRaSEo3R1ZJOW5IOFJWQUF3WU9wbl8tbTR1cnBJc0lXc3JKNTEwRUpU?oc=5"
-        },
-        {
-          "title": "Carney Rolls Out Red Carpet for India’s Modi, Mending Ties After Murder Case",
-          "source": "Bloomberg.com",
-          "published": "11 Dec 16:30 IST",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUGQ4bHJfajFrbWxtbUtOczNpR3lMU19JcUdTZnd1VjVvdjRiWUNBUHA3dU5oSjdwZnZpYmZQRTk2b0hZQXFDYnBQM19jNmhmOUluQ0VFYlpzd293S0QweGlyYm1FdUQ5TVRRMUUwaHoyam03aDgzQUMzcDdiUm1haDNFMGNwMzJVdjJrazRMSjZfcTA3ZG9SSDhIOXM0Qk9SNlJqS3ZKZXM0djVhcE5rc0o1TEJ2OEplX0JlUjgtSUxlQQ?oc=5"
-        },
-        {
-          "title": "EU greenlights signing of landmark free trade agreement with India",
-          "source": "safety4sea",
-          "published": "11 Dec 18:06 IST",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWF0czc3MXBVR0hPTVp3cWZWZUl6LU5GbTFsaWhqaXhCa21NejB4V0FlbmpEOTZJNFFoZnJhdFpJaHR3OWt6bmdnbkVOU1VsRWZ0dnU5LXozRWg4dm5lRHRrRmltdENxVE5ZX1lVMGRDN0R2QURzTl9HMkU4VjdMTjFFTWJiMVJRbkxESTZLTkJmdzJY?oc=5"
-        }
-      ]
-    },
-    {
-      "label": "Global Markets",
-      "items": [
-        {
-          "title": "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook",
-          "source": "WSJ",
-          "published": "12 Dec 00:48 IST",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmt4WEtONFZDejJmcVRjS3N2dHpqU0FObVpldW1nRHZMUEFORElyMlZKY3BYZVhmM2p2Nm9FQURmcHRCRmZnT0NsaFdOVE9MN2NUVkZwQUtyNFBDYUxLOFd4MldqZEYzcnd3Ml9uME8wSWM2Rml4RXVrQkd0dGdwNkllSzVPWkRvM09IUnAzZWpkRmZkeXdDLW0yMzF4bmxCNDE0ZA?oc=5"
-        },
-        {
-          "title": "US stocks bounce back as oil prices tumble",
-          "source": "Reuters",
-          "published": "11 Dec 21:53 IST",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5"
-        },
-        {
-          "title": "Markets log weekly gains amid inflation concerns as oil prices decline",
-          "source": "Business Standard",
-          "published": "11 Dec 22:52 IST",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONkVGb0U4SmxlVDk5MjktTmtRWndwdHpUWGNjRTlVa2taZDFLQjJsTVFpTnZjUGpHNTNTdGRyd0hGOWhjcUJRMFdGTHlVX0g3TTFQV2twOExITUNuRW5fS3FfZ2l4MERYa3Iyb1NjUUVFdlYtTy0zQkZnaW5sRTBpbzNTdWdmaW1wcUdxVFJXSDlPY29vVWNOYjA4OTczb3dtYUptMkphaUNsRVFZS0pJa19WRTdYbE80VjRRQTRmOWR1aFdMaHlsN2tEWGxUbDgzVURR?oc=5"
-        },
-        {
-          "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-          "source": "The Guardian",
-          "published": "11 Dec 23:12 IST",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5"
-        },
-        {
-          "title": "Treasury Issuance Lifts the Gold Price and Squeezes Stock Valuations",
-          "source": "www.stonex.com",
-          "published": "11 Dec 19:47 IST",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMzIxdDVEcm5ZM3ByNXI0emFNR0w4Q2lYWDRlVjBoZjYwbzgwbURaM2dIR3A1SWlzZldKazI1TEJmQUd3ZDZTeF9zSlcxV0U1TVB0ODl2aUhtWlppU0s5SkZsVkNQdUEza0RhbjJJcmZmM0lBaFJjZmxpM3BVUzFRb3h3ZTZlX3NxWDhIZERNRzcwWGNWQm1wejZjWE91N05keGNVbTFVVDZKWEU?oc=5"
-        },
-        {
-          "title": "Wall Street’s Oil Trade Reverses: Airline Stocks Rally 16%; Exxon, Chevron Drop 5% As Brent Slides Below $85",
-          "source": "NDTV Profit",
-          "published": "11 Dec 23:45 IST",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVnp4blNkUzlRSHVjVnZ1VUd4NGZHY3R1ZDBUdzJhOVVXZmdmRm9PaTdlUXhDRDhpOEhfOFVmN0NUYWFrMGlFNll4WkZsRm42U0RLV1BhQUtYanNRazV2QkNXa2EwUk1Fa2N5YzZweVpJbFUtT2RwTmN0aUZDWHVfcWVPTWZfVXRNaEdQcWtIakJ3ZTdMS1RUcmhSVVdvcWU5N2QwN01QSEh3WFJhaDlmZkUtUTE1c1BtRG9iTHRxMTFiQ052X2lEVWExS2lEMDRFMnhYUXYycmZKbEl6XzNR0gHnAUFVX3lxTE9FV1JhZTdzdFkwR0E4X05nTmhVTzVDanFUTXJtNWp2Q25rYWxoM1NJd3FwVktZa1g5Y014QkNYZzlpbnRfNWdFUURCdHZjYU5pQ2FBZHpMZTI1a2hBSDhtNEJwRWZSOVhNYTVLUGNfQU9kWk0wU2NZdkJ5ZFhMRWVVYWVja1M2T2drMTJjcndCWlc2NlNwTzBBMkV2VDhCWDRVR1JFTW9GZ0JDNkZLeDQ5X3puejYzXzNjRFFlN0xJaDFBQXB2YlZScGJ2azJGaWJKX2RrcnVOdkpKdDl4WW1oeFlleUhlOA?oc=5"
-        }
+        "RBI fixes premature redemption price of SGB 2019-20 Series VII at Rs 12,887 per unit.",
+        "Raphe mPhibr raises Rs 200 crore at a valuation of $2.25 billion to become a unicorn.",
+        "EU and India scheduled to sign a Free Trade Agreement next week, confirmed Von der Leyen.",
+        "Flipkart co-founder Sachin Bansal moves Karnataka High Court over ED show-cause notice."
       ]
     }
-  ],
+  },
+  "geopolitics": {
+    "kicker": "India x Canada | Trade Pact",
+    "headline": "Modi Lands in Ottawa to Sign Trade Deal as US Talks Stall",
+    "paragraphs": [
+      "Prime Minister Narendra Modi has arrived in Ottawa as part of his four-nation tour from December 10 to 17 to deepen strategic bilateral partnerships. Canadian Prime Minister Mark Carney and Modi are scheduled to announce official trade talks at a late-afternoon signing ceremony, marking a major diplomatic pivot two years after bilateral expulsions. The deal gains momentum as US trade talks drag on and growing trade tensions under US President Donald Trump draw Canada and India closer together.",
+      "The trade pact offers Indian businesses expanded market access and supply chain stability while negotiations with Washington remain stalled. However, exporters are watching closely to see how fast terms can be implemented amidst lingering political sensitivities and broader global trade shifts. With New Delhi aggressively pursuing bilateral agreements on multiple fronts, the rapid shift towards Ottawa aims to cushion domestic industries against rising protectionism."
+    ],
+    "world_60": [
+      "Crude oil tanks 7% over the week while Wall Street rebounds and Nifty faces key resistance at 26,150.",
+      "Gold holds $3,700 per ounce on Wall Street despite hawkish Fed signals and silver price declines.",
+      "Anthropic will join the Nasdaq 100 index on December 21 alongside GM, Hilton, and Medline.",
+      "EU and India are scheduled to sign a Free Trade Agreement next week, confirms Von der Leyen.",
+      "Raphe mPhibr turns India's first defencetech unicorn after raising Rs 200 crore at $2.25 billion valuation."
+    ],
+    "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg",
+      "alt": "Mark Carney"
+    }
+  },
+  "more": {
+    "big_story": [
+      {
+        "headline": "BNP Paribas India Signs ₹550 Crore Office Lease Deal in Chennai",
+        "text": "Financial services major BNP Paribas India has secured a massive commercial office leasing agreement worth ₹550 crore in Chennai. The investment highlights expanding institutional operations and sustained corporate confidence in South India's key commercial real estate markets, generating modern operational infrastructure and high-skilled employment.",
+        "source": "Realty Plus Magazine",
+        "published": "12 Dec 14:53 IST"
+      }
+    ],
+    "venture_vault": [
+      {
+        "headline": "Consumer Health Startup Frido Secures ₹250 Crore Expansion Fund",
+        "text": "Consumer health brand Frido has raised ₹250 crore in a fresh funding round from Claypond Capital and OrbiMed. The company plans to use the capital to expand its health product range and scale commercial operations nationwide. The deal underlines steady venture capital interest in specialized healthcare and wellness brands across India.",
+        "source": "BMI",
+        "published": "11 Dec 12:56 IST"
+      }
+    ],
+    "geopolitics": [
+      {
+        "headline": "India Extends Duty-Free Raw Sugar Imports Policy Until 2027",
+        "text": "The Indian government has permitted duty-free raw sugar imports to continue through 2027 to stabilize domestic supply chains and control domestic market prices. This trade policy measure ensures steady raw material availability for domestic refiners while safeguarding consumers against potential international commodity price fluctuations.",
+        "source": "Rediff MoneyWiz",
+        "published": "12 Dec 22:42 IST"
+      },
+      {
+        "headline": "Bangladesh Adviser Criticizes India’s Regional Diplomatic Strategy",
+        "text": "A senior adviser to the Bangladeshi Prime Minister stated that India is using former leader Sheikh Hasina as a tool of hegemonic foreign policy. The comments highlight persistent political friction between the neighboring South Asian nations, presenting fresh challenges to cross-border diplomacy and trade cooperation in the region.",
+        "source": "New Age BD",
+        "published": "12 Dec 15:28 IST"
+      }
+    ]
+  },
   "sources": {
+    "big_story": [
+      {
+        "title": "Bank Loans Up 20.3%, Deposits Up Just 16.8%: Is India’s Banking System Under Funding Pressure?",
+        "source": "NiftyTrader"
+      }
+    ],
+    "venture_vault": [
+      {
+        "title": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
+        "source": "BWDisrupt"
+      },
+      {
+        "title": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man",
+        "source": "Instagram"
+      }
+    ],
+    "daily_brief_1": [
+      {
+        "title": "Public Sector Bank Retirees Entitled To Pension Updation On RBI Pattern From March 2019: Supreme Court",
+        "source": "Live Law"
+      }
+    ],
+    "daily_brief_2": [
+      {
+        "title": "Weekly Review: Global equity markets under pressure, India holds firm on domestic buying",
+        "source": "The New Indian Express"
+      }
+    ],
+    "daily_brief_3": [
+      {
+        "title": "India's Forex Reserves Fall USD 802 Million to USD 698.59 Billion: RBI",
+        "source": "KNN India"
+      }
+    ],
+    "also_today": [
+      {
+        "title": "RBI fixes premature redemption price of SGB 2019-20 Series VII at Rs 12,887 per unit",
+        "source": "News On AIR"
+      },
+      {
+        "title": "Flipkart co-founder Sachin Bansal has moved the Karnataka High Court after receiving a fresh show-cause notice from the Enforcement Directorate (ED) over alleged foreign investment violations involving Rs 1,160.15 crore linked to Flipkart's 2014 acquisition",
+        "source": "Instagram"
+      },
+      {
+        "title": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
+        "source": "BWDisrupt"
+      },
+      {
+        "title": "EU, India to Sign Free Trade Agreement Next Week, Von der Leyen Confirms",
+        "source": "DD News"
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "Carney, Modi to announce trade talks at late-afternoon signing ceremony",
+        "source": "The New Indian Express"
+      },
+      {
+        "title": "PM Modi’s Dec 10-17 four-nation tour to deepen India’s bilateral partnerships: MEA",
+        "source": "DD News"
+      },
+      {
+        "title": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On",
+        "source": "Bloomberg.com"
+      },
+      {
+        "title": "India’s Modi arrives in Canada with a trade deal in sight 2 years after diplomatic expulsions",
+        "source": "Arab News"
+      },
+      {
+        "title": "Modi arrives in Ottawa as Trump’s trade war draws Canada and India closer",
+        "source": "WRAL"
+      },
+      {
+        "title": "India’s Modi visits Canada with free trade deal in sight",
+        "source": "Northwest Arkansas Democrat-Gazette"
+      }
+    ],
+    "world_60": [
+      {
+        "title": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
+        "source": "BWDisrupt"
+      },
+      {
+        "title": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man",
+        "source": "Instagram"
+      },
+      {
+        "title": "Anthropic to join Nasdaq 100 on December 21 alongside GM, Hilton, Kimberly-Clark and Medline",
+        "source": "ANI News"
+      },
+      {
+        "title": "EU, India to Sign Free Trade Agreement Next Week, Von der Leyen Confirms",
+        "source": "DD News"
+      },
+      {
+        "title": "Markets likely to remain range-bound amid global cues, crude oil weakness; Nifty faces key resistance at 26,150",
+        "source": "ANI News"
+      },
+      {
+        "title": "Wall Street still split on gold’s near-term trajectory after hawkish Fed, Main Street retains bullish bias as gold holds $3,700",
+        "source": "Kitco"
+      },
+      {
+        "title": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know",
+        "source": "Upstox"
+      }
+    ],
+    "ipo_desk": [
+      {
+        "title": "Svatantra Microfin IPO Opens December 16 at ₹104-110",
+        "source": "Multibagg AI"
+      },
+      {
+        "title": "Svatantra Microfin IPO: Ananya Birla’s firm sets price band at ₹104-110;\ntargets ₹10,200 crore valuation",
+        "source": "Fortune India"
+      },
+      {
+        "title": "Carlsberg India IPO Date, Price Band, Issue Size",
+        "source": "IPO Watch"
+      },
+      {
+        "title": "Razorpay IPO: Check Issue Date, Price Band, Size, Review, Details",
+        "source": "Kotak Neo"
+      }
+    ],
     "market_data": "Yahoo Finance (computed, session 2026-12-11)",
-    "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in",
-    "headlines": "Google News RSS, linking to the named publishers"
+    "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in"
   }
 }

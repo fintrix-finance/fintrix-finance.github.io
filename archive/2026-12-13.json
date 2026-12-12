@@ -1,0 +1,583 @@
+{
+  "updated_ist": "2026-12-13",
+  "cover": {
+    "big_story_teaser": "Bank loans rise 20.3% while deposits grow 16.8%, putting pressure on Indian lenders.",
+    "venture_teaser": "Raphe mPhibr raises ₹200 crore at $2.25B valuation, becoming 1st defence tech unicorn.",
+    "market_watch_teaser": "As of 2026-12-11 close: Nifty 50 25,921.80 ▲ 0.79%",
+    "daily_brief_teaser": "Supreme Court pension updation, global equity pressure, and forex reserves",
+    "inbrief_2": "Supreme Court pension ruling",
+    "inbrief_3": "Global equity pressure",
+    "inbrief_4": "Forex reserves fall",
+    "inbrief_1": "Modi in Ottawa for Trade Deal"
+  },
+  "big_story": {
+    "headline": "The Great Deposit Squeeze",
+    "subhead": "BANK LOANS OUTPACE DEPOSITS WITH A 20.3% SURGE AS FUNDING PRESSURE BUILDS",
+    "paragraphs": [
+      "Indian commercial banks are confronting a growing liquidity imbalance as loan growth outpaces deposit accumulation across the system. Latest data shows that bank loans expanded by 20.3%, while deposit growth trailed at 16.8%. This widening divergence highlights intensifying competition among lenders seeking to fund rapid credit expansion.",
+      "The strong pace of loan expansion reflects high borrowing demand across domestic retail and corporate sectors. However, slower deposit growth forces banks to rely on market borrowings or raise deposit rates to attract household savings. As a consequence, financial institutions face tighter net interest margins and elevated liquidity pressure.",
+      "To manage funding needs, banks may soon offer higher interest rates on term deposits to mobilize retail capital. Systemic liquidity will remain under close observation as lenders navigate this funding gap. Investors and analysts are monitoring whether banks can attract sufficient deposits without hampering overall economic credit flow."
+    ],
+    "pullbox": "With bank loans expanding by 20.3% against deposit growth of 16.8%, Indian lenders face a liquidity gap that could drive up deposit rates across the banking system.",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+      "alt": "Reserve Bank of India"
+    }
+  },
+  "explains": {
+    "title": "What is the Credit-Deposit Ratio?",
+    "paragraphs": [
+      "The credit-deposit ratio measures how much money a commercial bank has disbursed as loans relative to the total deposits collected from depositors. It is a fundamental metric used to assess a bank's operational efficiency and liquidity position.",
+      "A rising ratio shows that a bank is deploying a higher portion of its deposits into yield-generating loans. However, if loan growth outstrips deposit growth for too long, the bank must seek alternative funding sources, raising overall cost of funds."
+    ]
+  },
+  "venture_vault": {
+    "paragraphs": [
+      "Noida-based drone manufacturer Raphe mPhibr has raised ₹200 crore in its Series C funding round at a valuation of $2.25 billion. The funding makes the startup India's first defence tech unicorn and the country's 144th unicorn overall.",
+      "Raphe mPhibr designs and manufactures specialized drone technologies tailored for strategic applications. The fresh capital will allow the company to expand its domestic manufacturing footprint and accelerate research into defense hardware."
+    ]
+  },
+  "market_watch": {
+    "indian": [
+      {
+        "name": "Sensex",
+        "value": "84,605.19 ▲ 0.91%",
+        "dir": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Nifty 50",
+        "value": "25,921.80 ▲ 0.79%",
+        "dir": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Nifty Bank",
+        "value": "64,552.90 ▲ 1.07%",
+        "dir": "up",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "asian": [
+      {
+        "name": "Nikkei 225",
+        "value": "57,564.61 ▼ 3.76%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Hang Seng",
+        "value": "22,227.41 ▼ 0.88%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Shanghai Comp.",
+        "value": "3,629.10 ▼ 0.65%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "european": [
+      {
+        "name": "FTSE 100",
+        "value": "10,790.92 ▼ 0.79%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "DAX",
+        "value": "25,315.60 ▼ 1.13%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "CAC 40",
+        "value": "8,230.29 ▼ 0.37%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "us": [
+      {
+        "name": "S&P 500",
+        "value": "7,066.17 ▲ 0.28%",
+        "dir": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,587.96 ▲ 1.09%",
+        "dir": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "48,993.88 ▼ 0.31%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "global": [
+      {
+        "name": "Dollar Index",
+        "value": "105.49 ▼ 0.17%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Brent Crude",
+        "value": "$83.04/bbl",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,744/oz",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "US 10Y Yield",
+        "value": "4.88% ▼ 4.6 bp",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "losers": [
+      "Dr. Reddy's",
+      "Infosys",
+      "Adani Enterprises"
+    ],
+    "winners": [
+      "Tata Motors PV",
+      "Axis Bank",
+      "InterGlobe Aviation"
+    ],
+    "snapshot_strip": "Auto and Realty led; IT and Metal lagged as the Nifty rose 0.79%",
+    "date_label": "DEC 2026",
+    "close_label": "AS OF FRIDAY'S CLOSE, DEC 11",
+    "session_date": "2026-12-11",
+    "ipo_desk": [
+      {
+        "name": "Svatantra Microfin",
+        "note": "₹104-110 price band, opens Dec 16"
+      },
+      {
+        "name": "Carlsberg India",
+        "note": "IPO details and price band in focus"
+      },
+      {
+        "name": "Razorpay",
+        "note": "IPO issue date and price band watched"
+      }
+    ]
+  },
+  "data_desk": {
+    "commodities": [
+      {
+        "name": "Gold",
+        "unit": "$/oz",
+        "price": "3,744",
+        "day": "▼ 0.06%",
+        "week": "▼ 1.05%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,11.6 4.1,8.8 8.3,10.0 12.4,4.7 16.6,3.0 20.7,4.6 24.8,3.0 29.0,6.4 33.1,7.6 37.2,12.2 41.4,12.1 45.5,13.5 49.7,13.0 53.8,17.9 57.9,20.2 62.1,27.0 66.2,21.6 70.3,25.1 74.5,26.2 78.6,22.0 82.8,21.0 86.9,22.5 91.0,20.4 95.2,16.8 99.3,16.3 103.4,16.2 107.6,15.7 111.7,15.5 115.9,17.8 120.0,17.9\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"17.9\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Silver",
+        "unit": "$/oz",
+        "price": "43.68",
+        "day": "▼ 0.50%",
+        "week": "▼ 4.38%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,9.7 4.1,6.5 8.3,8.7 12.4,3.9 16.6,3.6 20.7,4.5 24.8,3.0 29.0,5.8 33.1,4.3 37.2,8.0 41.4,9.8 45.5,14.1 49.7,13.1 53.8,17.5 57.9,18.8 62.1,25.1 66.2,21.1 70.3,25.6 74.5,27.0 78.6,21.0 82.8,21.5 86.9,21.7 91.0,19.0 95.2,15.7 99.3,16.2 103.4,18.2 107.6,17.7 111.7,16.6 115.9,19.6 120.0,20.0\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"20.0\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Brent Crude",
+        "unit": "$/bbl",
+        "price": "83.04",
+        "day": "▼ 7.92%",
+        "week": "▼ 9.37%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,11.9 8.3,12.7 12.4,19.0 16.6,16.4 20.7,16.4 24.8,20.4 29.0,21.1 33.1,20.3 37.2,18.1 41.4,18.1 45.5,20.5 49.7,20.0 53.8,20.8 57.9,20.8 62.1,20.4 66.2,22.6 70.3,21.2 74.5,19.0 78.6,18.4 82.8,18.2 86.9,18.8 91.0,18.5 95.2,20.1 99.3,21.0 103.4,22.2 107.6,21.7 111.7,22.4 115.9,22.0 120.0,27.0\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"27.0\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "WTI Crude",
+        "unit": "$/bbl",
+        "price": "77.20",
+        "day": "▼ 5.75%",
+        "week": "▼ 7.16%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,9.8 8.3,10.2 12.4,17.3 16.6,15.1 20.7,14.8 24.8,18.4 29.0,19.1 33.1,18.7 37.2,16.7 41.4,16.9 45.5,19.4 49.7,19.1 53.8,21.6 57.9,21.6 62.1,21.0 66.2,24.4 70.3,22.7 74.5,21.2 78.6,21.8 82.8,22.4 86.9,18.8 91.0,18.3 95.2,20.6 99.3,21.7 103.4,23.1 107.6,22.5 111.7,22.7 115.9,22.8 120.0,27.0\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"27.0\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Embassy REIT",
+        "price": "₹432.05",
+        "day": "▲ 1.26%",
+        "week": "▲ 2.13%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Nexus Select REIT",
+        "price": "₹161.81",
+        "day": "▲ 0.92%",
+        "week": "▲ 0.84%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Mindspace REIT",
+        "price": "₹500.11",
+        "day": "▲ 0.25%",
+        "week": "▲ 0.66%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Brookfield REIT",
+        "price": "₹314.27",
+        "day": "▼ 0.30%",
+        "week": "▼ 0.42%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "PowerGrid InvIT",
+        "price": "₹94.57",
+        "day": "▼ 0.04%",
+        "week": "▲ 3.14%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "caps": [
+      {
+        "name": "Nifty 50",
+        "tag": "Large cap",
+        "level": "25,921.80",
+        "day": 0.79,
+        "week": 0.87,
+        "month": 2.64,
+        "day_txt": "▲ 0.79%",
+        "week_txt": "▲ 0.87%",
+        "month_txt": "▲ 2.64%",
+        "dir": "up",
+        "dir_week": "up",
+        "dir_month": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Nifty Midcap 150",
+        "tag": "Mid cap",
+        "level": "22,816.80",
+        "day": 0.13,
+        "week": 0.49,
+        "month": 0.97,
+        "day_txt": "▲ 0.13%",
+        "week_txt": "▲ 0.49%",
+        "month_txt": "▲ 0.97%",
+        "dir": "up",
+        "dir_week": "up",
+        "dir_month": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Nifty Smallcap 250",
+        "tag": "Small cap",
+        "level": "18,086.95",
+        "day": -0.24,
+        "week": 0.45,
+        "month": 1.62,
+        "day_txt": "▼ 0.24%",
+        "week_txt": "▲ 0.45%",
+        "month_txt": "▲ 1.62%",
+        "dir": "down",
+        "dir_week": "up",
+        "dir_month": "up",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"81.4\" width=\"22\" height=\"18.6\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"76.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.8</text><rect x=\"62.3\" y=\"79.6\" width=\"22\" height=\"20.4\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"74.6\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.9</text><rect x=\"90.3\" y=\"38.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"33.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+2.6</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"96.9\" width=\"22\" height=\"3.1\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"91.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.1</text><rect x=\"169.0\" y=\"88.5\" width=\"22\" height=\"11.5\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"83.5\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.5</text><rect x=\"197.0\" y=\"77.2\" width=\"22\" height=\"22.8\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"72.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.0</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"100.0\" width=\"22\" height=\"5.6\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"117.6\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.2</text><rect x=\"275.7\" y=\"89.4\" width=\"22\" height=\"10.6\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"84.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.5</text><rect x=\"303.7\" y=\"62.0\" width=\"22\" height=\"38.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"57.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.6</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
+    "funds": [
+      {
+        "name": "ICICI Pru Large Cap",
+        "cat": "Large cap",
+        "nav": "₹125.76",
+        "day": "▼ 0.69%",
+        "week": "▼ 0.14%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-10"
+      },
+      {
+        "name": "MO Midcap 150 Index",
+        "cat": "Mid cap",
+        "nav": "₹41.41",
+        "day": "▼ 0.77%",
+        "week": "▲ 0.27%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-10"
+      },
+      {
+        "name": "Nippon Small Cap",
+        "cat": "Small cap",
+        "nav": "₹206.39",
+        "day": "▼ 0.53%",
+        "week": "▲ 0.14%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-10"
+      },
+      {
+        "name": "Parag Parikh Flexi Cap",
+        "cat": "Flexi cap",
+        "nav": "₹96.55",
+        "day": "▼ 0.60%",
+        "week": "▲ 0.42%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-10"
+      }
+    ],
+    "date_label": "DEC 2026",
+    "close_label": "AS OF FRIDAY'S CLOSE, DEC 11",
+    "session_date": "2026-12-11",
+    "nav_label": "NAVS AS OF DEC 10"
+  },
+  "daily_brief": {
+    "story_1": {
+      "kicker": "Judiciary & Banking",
+      "headline": "Supreme Court Rules on Public Sector Bank Pensions",
+      "paragraphs": [
+        "In a significant ruling for public sector banking personnel, the Supreme Court has declared that public sector bank retirees are entitled to pension updation on the Reserve Bank of India pattern starting from March 2019. The verdict brings clarity to long-standing demands regarding retirement benefits in the banking sector.",
+        "The judgment establishes important precedents for financial institutions and retirement frameworks across the industry, ensuring structured parity for retirees."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+        "alt": "Supreme court"
+      }
+    },
+    "story_2": {
+      "kicker": "Global Markets",
+      "headline": "Global Equities Under Pressure as India Holds Firm",
+      "paragraphs": [
+        "Global equity markets faced sustained downward pressure over the week, with major international indices slipping amid shifting macroeconomic sentiment. However, Indian markets demonstrated notable resilience, holding firm supported by strong domestic buying and steady local inflows.",
+        "Market participants noted that domestic participation acted as a crucial cushion against international volatility, even as overseas markets contended with broader corrections."
+      ]
+    },
+    "story_3": {
+      "kicker": "Foreign Reserves",
+      "headline": "India's Forex Reserves Decline",
+      "paragraphs": [
+        "The Reserve Bank of India reported that the country's foreign exchange reserves fell by USD 802 million to stand at USD 698.59 billion. The adjustment reflects ongoing central bank interventions and valuation changes in global currency markets."
+      ]
+    },
+    "also_today": {
+      "items": [
+        "RBI fixes premature redemption price of SGB 2019-20 Series VII at Rs 12,887 per unit.",
+        "Raphe mPhibr raises Rs 200 crore at a valuation of $2.25 billion to become a unicorn.",
+        "EU and India scheduled to sign a Free Trade Agreement next week, confirmed Von der Leyen.",
+        "Flipkart co-founder Sachin Bansal moves Karnataka High Court over ED show-cause notice."
+      ]
+    }
+  },
+  "geopolitics": {
+    "kicker": "India x Canada | Trade Pact",
+    "headline": "Modi Lands in Ottawa to Sign Trade Deal as US Talks Stall",
+    "paragraphs": [
+      "Prime Minister Narendra Modi has arrived in Ottawa as part of his four-nation tour from December 10 to 17 to deepen strategic bilateral partnerships. Canadian Prime Minister Mark Carney and Modi are scheduled to announce official trade talks at a late-afternoon signing ceremony, marking a major diplomatic pivot two years after bilateral expulsions. The deal gains momentum as US trade talks drag on and growing trade tensions under US President Donald Trump draw Canada and India closer together.",
+      "The trade pact offers Indian businesses expanded market access and supply chain stability while negotiations with Washington remain stalled. However, exporters are watching closely to see how fast terms can be implemented amidst lingering political sensitivities and broader global trade shifts. With New Delhi aggressively pursuing bilateral agreements on multiple fronts, the rapid shift towards Ottawa aims to cushion domestic industries against rising protectionism."
+    ],
+    "world_60": [
+      "Crude oil tanks 7% over the week while Wall Street rebounds and Nifty faces key resistance at 26,150.",
+      "Gold holds $3,700 per ounce on Wall Street despite hawkish Fed signals and silver price declines.",
+      "Anthropic will join the Nasdaq 100 index on December 21 alongside GM, Hilton, and Medline.",
+      "EU and India are scheduled to sign a Free Trade Agreement next week, confirms Von der Leyen.",
+      "Raphe mPhibr turns India's first defencetech unicorn after raising Rs 200 crore at $2.25 billion valuation."
+    ],
+    "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg",
+      "alt": "Mark Carney"
+    }
+  },
+  "more": {
+    "big_story": [
+      {
+        "headline": "BNP Paribas India Signs ₹550 Crore Office Lease Deal in Chennai",
+        "text": "Financial services major BNP Paribas India has secured a massive commercial office leasing agreement worth ₹550 crore in Chennai. The investment highlights expanding institutional operations and sustained corporate confidence in South India's key commercial real estate markets, generating modern operational infrastructure and high-skilled employment.",
+        "source": "Realty Plus Magazine",
+        "published": "12 Dec 14:53 IST"
+      }
+    ],
+    "venture_vault": [
+      {
+        "headline": "Consumer Health Startup Frido Secures ₹250 Crore Expansion Fund",
+        "text": "Consumer health brand Frido has raised ₹250 crore in a fresh funding round from Claypond Capital and OrbiMed. The company plans to use the capital to expand its health product range and scale commercial operations nationwide. The deal underlines steady venture capital interest in specialized healthcare and wellness brands across India.",
+        "source": "BMI",
+        "published": "11 Dec 12:56 IST"
+      }
+    ],
+    "geopolitics": [
+      {
+        "headline": "India Extends Duty-Free Raw Sugar Imports Policy Until 2027",
+        "text": "The Indian government has permitted duty-free raw sugar imports to continue through 2027 to stabilize domestic supply chains and control domestic market prices. This trade policy measure ensures steady raw material availability for domestic refiners while safeguarding consumers against potential international commodity price fluctuations.",
+        "source": "Rediff MoneyWiz",
+        "published": "12 Dec 22:42 IST"
+      },
+      {
+        "headline": "Bangladesh Adviser Criticizes India’s Regional Diplomatic Strategy",
+        "text": "A senior adviser to the Bangladeshi Prime Minister stated that India is using former leader Sheikh Hasina as a tool of hegemonic foreign policy. The comments highlight persistent political friction between the neighboring South Asian nations, presenting fresh challenges to cross-border diplomacy and trade cooperation in the region.",
+        "source": "New Age BD",
+        "published": "12 Dec 15:28 IST"
+      }
+    ]
+  },
+  "sources": {
+    "big_story": [
+      {
+        "title": "Bank Loans Up 20.3%, Deposits Up Just 16.8%: Is India’s Banking System Under Funding Pressure?",
+        "source": "NiftyTrader"
+      }
+    ],
+    "venture_vault": [
+      {
+        "title": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
+        "source": "BWDisrupt"
+      },
+      {
+        "title": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man",
+        "source": "Instagram"
+      }
+    ],
+    "daily_brief_1": [
+      {
+        "title": "Public Sector Bank Retirees Entitled To Pension Updation On RBI Pattern From March 2019: Supreme Court",
+        "source": "Live Law"
+      }
+    ],
+    "daily_brief_2": [
+      {
+        "title": "Weekly Review: Global equity markets under pressure, India holds firm on domestic buying",
+        "source": "The New Indian Express"
+      }
+    ],
+    "daily_brief_3": [
+      {
+        "title": "India's Forex Reserves Fall USD 802 Million to USD 698.59 Billion: RBI",
+        "source": "KNN India"
+      }
+    ],
+    "also_today": [
+      {
+        "title": "RBI fixes premature redemption price of SGB 2019-20 Series VII at Rs 12,887 per unit",
+        "source": "News On AIR"
+      },
+      {
+        "title": "Flipkart co-founder Sachin Bansal has moved the Karnataka High Court after receiving a fresh show-cause notice from the Enforcement Directorate (ED) over alleged foreign investment violations involving Rs 1,160.15 crore linked to Flipkart's 2014 acquisition",
+        "source": "Instagram"
+      },
+      {
+        "title": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
+        "source": "BWDisrupt"
+      },
+      {
+        "title": "EU, India to Sign Free Trade Agreement Next Week, Von der Leyen Confirms",
+        "source": "DD News"
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "Carney, Modi to announce trade talks at late-afternoon signing ceremony",
+        "source": "The New Indian Express"
+      },
+      {
+        "title": "PM Modi’s Dec 10-17 four-nation tour to deepen India’s bilateral partnerships: MEA",
+        "source": "DD News"
+      },
+      {
+        "title": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On",
+        "source": "Bloomberg.com"
+      },
+      {
+        "title": "India’s Modi arrives in Canada with a trade deal in sight 2 years after diplomatic expulsions",
+        "source": "Arab News"
+      },
+      {
+        "title": "Modi arrives in Ottawa as Trump’s trade war draws Canada and India closer",
+        "source": "WRAL"
+      },
+      {
+        "title": "India’s Modi visits Canada with free trade deal in sight",
+        "source": "Northwest Arkansas Democrat-Gazette"
+      }
+    ],
+    "world_60": [
+      {
+        "title": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
+        "source": "BWDisrupt"
+      },
+      {
+        "title": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man",
+        "source": "Instagram"
+      },
+      {
+        "title": "Anthropic to join Nasdaq 100 on December 21 alongside GM, Hilton, Kimberly-Clark and Medline",
+        "source": "ANI News"
+      },
+      {
+        "title": "EU, India to Sign Free Trade Agreement Next Week, Von der Leyen Confirms",
+        "source": "DD News"
+      },
+      {
+        "title": "Markets likely to remain range-bound amid global cues, crude oil weakness; Nifty faces key resistance at 26,150",
+        "source": "ANI News"
+      },
+      {
+        "title": "Wall Street still split on gold’s near-term trajectory after hawkish Fed, Main Street retains bullish bias as gold holds $3,700",
+        "source": "Kitco"
+      },
+      {
+        "title": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know",
+        "source": "Upstox"
+      }
+    ],
+    "ipo_desk": [
+      {
+        "title": "Svatantra Microfin IPO Opens December 16 at ₹104-110",
+        "source": "Multibagg AI"
+      },
+      {
+        "title": "Svatantra Microfin IPO: Ananya Birla’s firm sets price band at ₹104-110;\ntargets ₹10,200 crore valuation",
+        "source": "Fortune India"
+      },
+      {
+        "title": "Carlsberg India IPO Date, Price Band, Issue Size",
+        "source": "IPO Watch"
+      },
+      {
+        "title": "Razorpay IPO: Check Issue Date, Price Band, Size, Review, Details",
+        "source": "Kotak Neo"
+      }
+    ],
+    "market_data": "Yahoo Finance (computed, session 2026-12-11)",
+    "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in"
+  }
+}
