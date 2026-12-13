@@ -1,0 +1,565 @@
+{
+  "updated_ist": "2026-12-14",
+  "cover": {
+    "big_story_teaser": "Tuborg maker Carlsberg India prepares for Dalal Street debut with 8.64 crore share IPO.",
+    "venture_teaser": "Raphe mPhibr raises ₹200 crore to become India's first defencetech unicorn.",
+    "market_watch_teaser": "As of 2026-12-11 close: Nifty 50 25,921.80 ▲ 0.79%",
+    "daily_brief_teaser": "RBI issues AI framework as India and Canada seal CEPA pact",
+    "inbrief_2": "Gold buying leads Poland and China",
+    "inbrief_3": "Poland and China Lead Global Gold",
+    "inbrief_4": "India-Canada CEPA agreement",
+    "inbrief_1": "Baidu uses banned Nvidia AI chips"
+  },
+  "big_story": {
+    "headline": "Carlsberg India Taps Markets",
+    "subhead": "TUBORG MAKER LAUNCHES 8.64 CRORE SHARE IPO AS PART OF ₹5,000 CRORE D-STREET RUSH",
+    "paragraphs": [
+      "Carlsberg India is gearing up for its Dalal Street debut on 17 December, launching a public issue consisting entirely of an offer for sale of 8.64 crore shares by its promoter. The listing marks a significant milestone for the beer maker behind popular brands like Tuborg and Carlsberg in the Indian market. The company is heading to the primary market alongside seven other issuers in what is shaping up to be a busy week for domestic equity markets.",
+      "The corporate move comes as part of a massive fundraising wave on Dalal Street, with eight companies seeking to raise over ₹5,000 crore from investors. Other prominent names opening their initial public offers in the same week include Svatantra Microfin and NDR InvIT Trust. Because the Carlsberg issue is a pure offer for sale, all proceeds from the share sale will go directly to the selling promoter entity rather than expanding the operational balance sheet of the Indian business.",
+      "Market participants are watching subscriber appetite closely as year-end listing schedules tighten across Indian stock exchanges. The issue gives domestic retail and institutional investors a rare opportunity to gain direct exposure to a multinational alcoholic beverage giant operating in India. Analysts will be monitoring valuation pricing and gray market demand to gauge how investors weigh consumer sector growth against full promoter divestment."
+    ],
+    "pullbox": "Carlsberg India's upcoming IPO features a pure offer for sale of 8.64 crore shares, highlighting strong promoter liquidity seeking in a busy week where eight issuers aim to tap over ₹5,000 crore.",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/74/Carlsberg_Group_logo.svg/330px-Carlsberg_Group_logo.svg.png",
+      "alt": "Carlsberg Group"
+    }
+  },
+  "explains": {
+    "title": "What is an Offer for Sale?",
+    "paragraphs": [
+      "An Offer for Sale (OFS) is a market mechanism through which existing shareholders, usually promoters or early investors, sell their equity stake to the public. Unlike a fresh issue of shares, an OFS does not create new shares or alter the total share capital of the company.",
+      "In an OFS, the capital raised flows entirely to the selling shareholders rather than entering the company's bank accounts. Companies use this route to meet public shareholding norms or allow early backers to exit, while investors gain ownership without diluting existing per-share metrics."
+    ]
+  },
+  "venture_vault": {
+    "paragraphs": [
+      "Noida-based drone maker Raphe mPhibr has raised ₹200 crore (about $21.6 million) in a Series C funding round. The fresh capital injection elevates the startup to a valuation of $2.25 billion, officially making it India's first defencetech unicorn and the 144th unicorn in the country overall.",
+      "The startup designs and manufactures unmanned aerial systems and advanced drone technology locally. The landmark valuation reflects surging investor enthusiasm for indigenous defense technology and hardware innovation, positioning Raphe mPhibr at the forefront of India's evolving aerospace and security ecosystem."
+    ]
+  },
+  "market_watch": {
+    "indian": [
+      {
+        "name": "Sensex",
+        "value": "84,605.19 ▲ 0.91%",
+        "dir": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Nifty 50",
+        "value": "25,921.80 ▲ 0.79%",
+        "dir": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Nifty Bank",
+        "value": "64,552.90 ▲ 1.07%",
+        "dir": "up",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "asian": [
+      {
+        "name": "Nikkei 225",
+        "value": "57,564.61 ▼ 3.76%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Hang Seng",
+        "value": "22,227.41 ▼ 0.88%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Shanghai Comp.",
+        "value": "3,629.10 ▼ 0.65%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "european": [
+      {
+        "name": "FTSE 100",
+        "value": "10,790.92 ▼ 0.79%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "DAX",
+        "value": "25,315.60 ▼ 1.13%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "CAC 40",
+        "value": "8,230.29 ▼ 0.37%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "us": [
+      {
+        "name": "S&P 500",
+        "value": "7,066.17 ▲ 0.28%",
+        "dir": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,587.96 ▲ 1.09%",
+        "dir": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "48,993.88 ▼ 0.31%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "global": [
+      {
+        "name": "Dollar Index",
+        "value": "105.51 ▼ 0.15%",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Brent Crude",
+        "value": "$83.04/bbl",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,744/oz",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "US 10Y Yield",
+        "value": "4.88% ▼ 4.6 bp",
+        "dir": "down",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "losers": [
+      "Dr. Reddy's",
+      "Infosys",
+      "Adani Enterprises"
+    ],
+    "winners": [
+      "Tata Motors PV",
+      "Axis Bank",
+      "InterGlobe Aviation"
+    ],
+    "snapshot_strip": "Auto and Realty led; IT and Metal lagged as the Nifty rose 0.79%",
+    "date_label": "DEC 2026",
+    "close_label": "CLOSE OF DEC 11",
+    "session_date": "2026-12-11",
+    "ipo_desk": [
+      {
+        "name": "Carlsberg India",
+        "note": "Opens 17 December with 8.64 crore shares"
+      },
+      {
+        "name": "OYO",
+        "note": "Sets ₹12-13 band, targets Dec 18 listing"
+      }
+    ]
+  },
+  "data_desk": {
+    "commodities": [
+      {
+        "name": "Gold",
+        "unit": "$/oz",
+        "price": "3,744",
+        "day": "▼ 0.06%",
+        "week": "▼ 1.05%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,11.6 4.1,8.8 8.3,10.0 12.4,4.7 16.6,3.0 20.7,4.6 24.8,3.0 29.0,6.4 33.1,7.6 37.2,12.2 41.4,12.1 45.5,13.5 49.7,13.0 53.8,17.9 57.9,20.2 62.1,27.0 66.2,21.6 70.3,25.1 74.5,26.2 78.6,22.0 82.8,21.0 86.9,22.5 91.0,20.4 95.2,16.8 99.3,16.3 103.4,16.2 107.6,15.7 111.7,15.5 115.9,17.8 120.0,17.9\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"17.9\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Silver",
+        "unit": "$/oz",
+        "price": "43.68",
+        "day": "▼ 0.50%",
+        "week": "▼ 4.38%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,9.7 4.1,6.5 8.3,8.7 12.4,3.9 16.6,3.6 20.7,4.5 24.8,3.0 29.0,5.8 33.1,4.3 37.2,8.0 41.4,9.8 45.5,14.1 49.7,13.1 53.8,17.5 57.9,18.8 62.1,25.1 66.2,21.1 70.3,25.6 74.5,27.0 78.6,21.0 82.8,21.5 86.9,21.7 91.0,19.0 95.2,15.7 99.3,16.2 103.4,18.2 107.6,17.7 111.7,16.6 115.9,19.6 120.0,20.0\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"20.0\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Brent Crude",
+        "unit": "$/bbl",
+        "price": "83.04",
+        "day": "▼ 7.92%",
+        "week": "▼ 9.37%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,11.9 8.3,12.7 12.4,19.0 16.6,16.4 20.7,16.4 24.8,20.4 29.0,21.1 33.1,20.3 37.2,18.1 41.4,18.1 45.5,20.5 49.7,20.0 53.8,20.8 57.9,20.8 62.1,20.4 66.2,22.6 70.3,21.2 74.5,19.0 78.6,18.4 82.8,18.2 86.9,18.8 91.0,18.5 95.2,20.1 99.3,21.0 103.4,22.2 107.6,21.7 111.7,22.4 115.9,22.0 120.0,27.0\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"27.0\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "WTI Crude",
+        "unit": "$/bbl",
+        "price": "77.20",
+        "day": "▼ 5.75%",
+        "week": "▼ 7.16%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,9.8 8.3,10.2 12.4,17.3 16.6,15.1 20.7,14.8 24.8,18.4 29.0,19.1 33.1,18.7 37.2,16.7 41.4,16.9 45.5,19.4 49.7,19.1 53.8,21.6 57.9,21.6 62.1,21.0 66.2,24.4 70.3,22.7 74.5,21.2 78.6,21.8 82.8,22.4 86.9,18.8 91.0,18.3 95.2,20.6 99.3,21.7 103.4,23.1 107.6,22.5 111.7,22.7 115.9,22.8 120.0,27.0\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"27.0\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Embassy REIT",
+        "price": "₹432.05",
+        "day": "▲ 1.26%",
+        "week": "▲ 2.13%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Nexus Select REIT",
+        "price": "₹161.81",
+        "day": "▲ 0.92%",
+        "week": "▲ 0.84%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Mindspace REIT",
+        "price": "₹500.11",
+        "day": "▲ 0.25%",
+        "week": "▲ 0.66%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Brookfield REIT",
+        "price": "₹314.27",
+        "day": "▼ 0.30%",
+        "week": "▼ 0.42%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "PowerGrid InvIT",
+        "price": "₹94.57",
+        "day": "▼ 0.04%",
+        "week": "▲ 3.14%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "caps": [
+      {
+        "name": "Nifty 50",
+        "tag": "Large cap",
+        "level": "25,921.80",
+        "day": 0.79,
+        "week": 0.87,
+        "month": 2.64,
+        "day_txt": "▲ 0.79%",
+        "week_txt": "▲ 0.87%",
+        "month_txt": "▲ 2.64%",
+        "dir": "up",
+        "dir_week": "up",
+        "dir_month": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Nifty Midcap 150",
+        "tag": "Mid cap",
+        "level": "22,816.80",
+        "day": 0.13,
+        "week": 0.49,
+        "month": 0.97,
+        "day_txt": "▲ 0.13%",
+        "week_txt": "▲ 0.49%",
+        "month_txt": "▲ 0.97%",
+        "dir": "up",
+        "dir_week": "up",
+        "dir_month": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Nifty Smallcap 250",
+        "tag": "Small cap",
+        "level": "18,086.95",
+        "day": -0.24,
+        "week": 0.45,
+        "month": 1.62,
+        "day_txt": "▼ 0.24%",
+        "week_txt": "▲ 0.45%",
+        "month_txt": "▲ 1.62%",
+        "dir": "down",
+        "dir_week": "up",
+        "dir_month": "up",
+        "session_date": "2026-12-11"
+      }
+    ],
+    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"81.4\" width=\"22\" height=\"18.6\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"76.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.8</text><rect x=\"62.3\" y=\"79.6\" width=\"22\" height=\"20.4\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"74.6\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.9</text><rect x=\"90.3\" y=\"38.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"33.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+2.6</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"96.9\" width=\"22\" height=\"3.1\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"91.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.1</text><rect x=\"169.0\" y=\"88.5\" width=\"22\" height=\"11.5\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"83.5\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.5</text><rect x=\"197.0\" y=\"77.2\" width=\"22\" height=\"22.8\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"72.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.0</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"100.0\" width=\"22\" height=\"5.6\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"117.6\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.2</text><rect x=\"275.7\" y=\"89.4\" width=\"22\" height=\"10.6\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"84.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.5</text><rect x=\"303.7\" y=\"62.0\" width=\"22\" height=\"38.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"57.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.6</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
+    "funds": [
+      {
+        "name": "ICICI Pru Large Cap",
+        "cat": "Large cap",
+        "nav": "₹126.80",
+        "day": "▲ 0.83%",
+        "week": "▲ 0.60%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "MO Midcap 150 Index",
+        "cat": "Mid cap",
+        "nav": "₹41.46",
+        "day": "▲ 0.13%",
+        "week": "▲ 0.48%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Nippon Small Cap",
+        "cat": "Small cap",
+        "nav": "₹206.57",
+        "day": "▲ 0.09%",
+        "week": "▲ 0.41%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-11"
+      },
+      {
+        "name": "Parag Parikh Flexi Cap",
+        "cat": "Flexi cap",
+        "nav": "₹96.55",
+        "day": "▼ 0.60%",
+        "week": "▲ 0.42%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-10"
+      }
+    ],
+    "date_label": "DEC 2026",
+    "close_label": "CLOSE OF DEC 11",
+    "session_date": "2026-12-11",
+    "nav_label": "NAVS AS OF DEC 10"
+  },
+  "daily_brief": {
+    "story_1": {
+      "kicker": "RBI Policy",
+      "headline": "RBI Issues Responsible AI Framework for Financial Sector",
+      "paragraphs": [
+        "The Reserve Bank of India has officially issued a comprehensive framework for the responsible adoption of artificial intelligence within the nation's financial sector. This new regulatory guidance arrives as digital transformation accelerates across banking and financial institutions, aiming to balance technology-driven innovation with rigorous risk management.",
+        "Financial firms will need to align their internal technology rollouts with these new regulatory standards. The move underscores the central bank's proactive stance in governing emerging financial technologies safely."
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+        "alt": "Reserve Bank of India"
+      }
+    },
+    "story_2": {
+      "kicker": "Global Markets",
+      "headline": "Poland and China Lead Global Gold Buying Waves",
+      "paragraphs": [
+        "Global gold accumulation trends have shifted into focus as major central banks adjust their sovereign reserves. Recent market data shows Poland and China leading global gold buying sprees with substantial additions of 140 and 129 tonnes respectively.",
+        "In contrast, India's central bank added a much more modest quantum to its holdings during the same tracking period. These divergent sovereign purchasing patterns highlight varying reserve management strategies across key emerging and developed economies."
+      ]
+    },
+    "story_3": {
+      "kicker": "Trade Pact",
+      "headline": "The Asymmetric Gains of India-Canada CEPA",
+      "paragraphs": [
+        "The newly finalized India-Canada Comprehensive Economic Partnership Agreement introduces significant trade structural shifts, including zero duty on ninety-seven percent of exports. Analysts are closely examining the multi-year cushions provided on imports to assess the balance of bilateral benefits."
+      ]
+    },
+    "also_today": {
+      "items": [
+        "Moneyview reported a 169 percent year-on-year surge in net profit for its second quarter.",
+        "Raphe mPhibr raised funds at a high valuation to become India's latest unicorn startup.",
+        "Emami posted a profit decline for its latest quarter following a localized tax hike.",
+        "The Reserve Bank of India fixed the premature redemption price for a specific sovereign gold bond series."
+      ]
+    }
+  },
+  "geopolitics": {
+    "kicker": "US x China | Tech Sanctions",
+    "headline": "Baidu Allegedly Used 6,144 Banned Nvidia GPUs for AI",
+    "paragraphs": [
+      "Deleted GitHub bug report posts indicate that Chinese tech giant Baidu trained AI models using 6,144 banned Nvidia B300 GPUs. The hardware was reportedly disguised as a B30Z cluster to circumvent strict US semiconductor export controls. Notably, this disguised cluster packs three times the number of chips that DeepSeek used to train its V3 model.",
+      "The revelation underscores the persistent challenges Washington faces in enforcing technological sanctions against Beijing as Chinese firms seek high-end compute power. For global technology markets and supply chains, evidence of illicit GPU clusters could trigger tighter US regulatory enforcement. It also signals intensifying geopolitical friction over artificial intelligence hardware dominance."
+    ],
+    "world_60": [
+      "RBI fixes premature redemption price of SGB 2019-20 Series VII at Rs 12,887 per unit.",
+      "Indian benchmark indices open flat as US Fed signals two more rate hikes in 2027.",
+      "Amway India's net loss widens to ₹85 crore in FY26 despite 2.3% revenue growth.",
+      "Fintech Moneyview Q2FY27 PAT rises 169% YoY, guiding full-year PAT above ₹800 crore.",
+      "Global oil prices tumble on emerging Iran war peace hopes and political shifts."
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Entrance_of_Baidu_headquarters_at_Shangdi_%2820220509112334%29.jpg/960px-Entrance_of_Baidu_headquarters_at_Shangdi_%2820220509112334%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Entrance of Baidu headquarters at Shangdi (20220509112334)"
+    }
+  },
+  "more": {
+    "big_story": [
+      {
+        "headline": "Crystal Crop Signs ₹1,700 Crore Loan Deal for FMC India Deal",
+        "text": "Crystal Crop Protection has signed a ₹1,700 crore loan deal to fund its acquisition of FMC India. The deal allows the Indian agrochemical major to expand its product portfolio and strengthen its market presence across the country's agricultural sector.",
+        "source": "scanx.trade",
+        "published": "13 Dec 07:15 IST"
+      },
+      {
+        "headline": "OYO Generates 83.99% of FY26 Operating Revenue Internationally",
+        "text": "Hospitality technology platform OYO reported that 83.99% of its FY26 operating revenue came from markets outside India. This significant international footprint highlights how Indian home-grown startups are scaling globally and diversifying their earnings away from purely domestic reliance.",
+        "source": "Multibagg AI",
+        "published": "13 Dec 14:30 IST"
+      }
+    ],
+    "venture_vault": [
+      {
+        "headline": "Corporate Banking Startup TBX Secures $30 Million Series C",
+        "text": "Corporate banking startup TBX has raised $30 million in a Series C funding round to further scale its platform. The capital injection underscores growing investor confidence in B2B fintech solutions servicing India's expanding corporate sector.",
+        "source": "India News Network",
+        "published": "12 Dec 13:05 IST"
+      }
+    ],
+    "geopolitics": [
+      {
+        "headline": "India and Canada Reset Relations with Trade and Defense Pacts",
+        "text": "Prime Minister Mark Carney and Prime Minister Narendra Modi have agreed to new trade and defense pacts, marking a significant reset in Canada-India relations. The bilateral agreement strengthens security cooperation and deepens commercial ties between the two economies.",
+        "source": "Bloomberg",
+        "published": "13 Dec 22:00 IST"
+      },
+      {
+        "headline": "India-Canada Trade Pact Targets $100 Billion in Investments",
+        "text": "India and Canada signed a landmark trade pact providing duty-free access to almost all goods, while Ottawa agreed to facilitate $100 billion in investments. The trade agreement opens critical foreign capital pathways and boosts market access for Indian exporters.",
+        "source": "Deccan Herald",
+        "published": "13 Dec 19:12 IST"
+      }
+    ]
+  },
+  "sources": {
+    "big_story": [
+      {
+        "title": "Carlsberg India IPO Opens on 17 December With 8.64 Crore Shares in Pure OFS as Promoter Sells Its Stake",
+        "source": "Kotak Neo"
+      },
+      {
+        "title": "Carlsberg India IPO timeline: Tuborg maker gears up for D-Street debut next week - Check key dates, OFS, valuation",
+        "source": "Livemint"
+      },
+      {
+        "title": "Carlsberg India IPO to hit Dalal Street on December 17 with pure OFS",
+        "source": "Moneycontrol.com"
+      },
+      {
+        "title": "IPO Calendar: Carlsberg, Svatantra Microfin to lead Rs 5,000 crore-plus fundraising week",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Eight IPOs, including Carlsberg, Svatantra Microfin, to open next week",
+        "source": "Business Standard"
+      }
+    ],
+    "venture_vault": [
+      {
+        "title": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
+        "source": "BWDisrupt"
+      },
+      {
+        "title": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man",
+        "source": "Instagram"
+      }
+    ],
+    "daily_brief_1": [
+      {
+        "title": "RBI issues framework for responsible adoption of AI in financial sector",
+        "source": "News On AIR"
+      }
+    ],
+    "daily_brief_2": [
+      {
+        "title": "Poland and China Lead Global Gold Buying With 140 and 129 Tonnes as India's RBI Adds Just 0.3 Tonnes",
+        "source": "Kotak Neo"
+      }
+    ],
+    "daily_brief_3": [
+      {
+        "title": "Zero Duty On 97% Exports, 10-Year Cushion On Imports: The Asymmetric Gains Of India-Canada CEPA",
+        "source": "NDTV Profit"
+      }
+    ],
+    "also_today": [
+      {
+        "title": "Missed EMIs after a job loss? Why RBI’s proposed ₹50 lakh wilful defaulter rule could change everything for borrowers",
+        "source": "Livemint"
+      },
+      {
+        "title": "Week ahead: India inflation, RBI minutes, US tech earnings and global rate decisions in focus",
+        "source": "Upstox"
+      },
+      {
+        "title": "Moneyview Q2FY27 Results: Net profit up 169% YoY, guides FY27 PAT above ₹800 crore",
+        "source": "scanx.trade"
+      },
+      {
+        "title": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
+        "source": "BWDisrupt"
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the chips DeepSeek used for V3",
+        "source": "Tom's Hardware"
+      }
+    ],
+    "world_60": [
+      {
+        "title": "RBI fixes premature redemption price of SGB 2019-20 Series VII at Rs 12,887 per unit",
+        "source": "News On AIR"
+      },
+      {
+        "title": "Sensex, Nifty open flat as Fed signals two more hikes in 2027",
+        "source": "DD India"
+      },
+      {
+        "title": "Amway India loss widens to ₹85 crore in FY26 despite 2.3% revenue growth",
+        "source": "Business Standard"
+      },
+      {
+        "title": "Moneyview Q2FY27 Results: Net profit up 169% YoY, guides FY27 PAT above ₹800 crore",
+        "source": "scanx.trade"
+      },
+      {
+        "title": "Oil prices fall sharply on Iran war peace hopes and political shifts",
+        "source": "India News Network"
+      }
+    ],
+    "ipo_desk": [
+      {
+        "title": "Carlsberg India IPO Opens on 17 December With 8.64 Crore Shares in Pure OFS as Promoter Sells Its Stake",
+        "source": "Kotak Neo"
+      },
+      {
+        "title": "Oravel Stays Limited IPO Sets ₹12-13 Band, Targets Dec 18 Listing",
+        "source": "Multibagg AI"
+      }
+    ],
+    "market_data": "Yahoo Finance (computed, session 2026-12-11)",
+    "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in"
+  }
+}
