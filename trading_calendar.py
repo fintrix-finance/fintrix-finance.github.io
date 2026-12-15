@@ -4,7 +4,9 @@ On days the Indian stock market is shut (weekends + NSE trading holidays) the
 issue still publishes: news refreshes and the market sections carry the last
 session's close, labelled with that session's date. Holidays come from the NSE
 website's live holiday API; if NSE is unreachable, the embedded official NSE
-circular for 2026 (NSE/CMTR/71775) is used instead.
+circulars are used instead: NSE/CMTR/71775 (trading holidays for the calendar
+year 2026) as amended by NSE/CMTR/72260 (15-Jan-2026, Municipal Corporation
+Election in Maharashtra).
 """
 
 import json
@@ -13,6 +15,7 @@ from datetime import datetime, timedelta
 
 NSE_HOLIDAYS_EMBEDDED = {
     2026: {
+        "01-15": "Municipal Corporation Election - Maharashtra",
         "01-26": "Republic Day", "03-03": "Holi", "03-26": "Shri Ram Navami",
         "03-31": "Shri Mahavir Jayanti", "04-03": "Good Friday",
         "04-14": "Dr. Baba Saheb Ambedkar Jayanti", "05-01": "Maharashtra Day",
