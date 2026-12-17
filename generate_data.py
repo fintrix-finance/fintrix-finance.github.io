@@ -59,6 +59,7 @@ Runs on Python 3.9+ with no extra packages to install.
 import glob
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -1258,13 +1259,61 @@ def headline_block(items):
 
 # ---------------------------------------------------------------- Gemini
 
+# The free tier answers a burst of load with the same 503/429 for minutes at a
+# time, so repeated attempts are spaced out (exponential, capped) and jittered -
+# two runs retrying the same outage never land on the same moment. A rejected
+# answer is retried with the rejection fed back to the model, never by
+# re-sending the identical prompt. The checks themselves are never relaxed:
+# they still decide what gets published.
+RETRY_BASE_SECONDS = 4.0
+RETRY_MAX_SECONDS = 60.0
+TRIES_PER_MODEL = 3
+
+CORRECTION_TEMPLATE = (
+    "\n\nCORRECTION - the answer you just gave was rejected by the data check "
+    "that runs on every answer: {problem}\n"
+    "Answer the whole request again from the top, as JSON only. Every number, "
+    "price, percentage and date you state must appear in the headlines or the "
+    "verified market summary supplied above, copied exactly as written there. "
+    "If a number is not in that material, write it in words instead of "
+    "inventing, rounding or estimating it. Keep the required structure and "
+    "every required field."
+)
+
+
+def backoff_delay(attempt, retry_after=None):
+    """Seconds to wait before the next attempt: exponential, capped, jittered.
+
+    A Retry-After from the server wins (still capped), because that is the wait
+    the API itself asked for. Otherwise the delay doubles per attempt and is
+    drawn from the top half of that window, so retries spread out instead of
+    hammering in lockstep but never fire instantly."""
+    wait = 0.0
+    if retry_after:
+        try:
+            wait = float(retry_after)
+        except (TypeError, ValueError):
+            wait = 0.0
+    if wait > 0:
+        return min(wait, RETRY_MAX_SECONDS)
+    ceiling = min(RETRY_MAX_SECONDS, RETRY_BASE_SECONDS * (2 ** max(0, attempt - 1)))
+    return random.uniform(ceiling / 2.0, ceiling)
+
+
+class AnswerRejected(ValueError):
+    """The answer arrived but our own check refused it (not an API failure)."""
+
+
 def call_gemini(api_key, model, prompt):
     """One generateContent call (no Search grounding - not free on Gemini 3.x).
     Returns parsed JSON dict or raises."""
     url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % model
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.3, "response_mime_type": "application/json"},
+        # No temperature (or any sampling parameter): the newest Gemini models
+        # reject them with 400 INVALID_ARGUMENT. The checks in generate(), not
+        # the sampler, are what keep the figures honest.
+        "generationConfig": {"response_mime_type": "application/json"},
     }
     req = urllib.request.Request(
         url,
@@ -1291,18 +1340,24 @@ def call_gemini(api_key, model, prompt):
 
 
 def generate(api_key, prompt, label, check=None):
-    """Run one prompt through the model fallbacks (two tries per model).
-    If a check function returns an error string, that answer is discarded and
-    the next try is made. Returns parsed JSON dict, or None if every try failed."""
+    """Run one prompt through the model fallbacks (TRIES_PER_MODEL tries per model).
+
+    API failures (503/429/timeouts) are retried after backoff_delay(). An answer
+    our check rejects is retried with the reason fed back to the model, so the
+    next attempt fixes the figure instead of repeating it. Returns parsed JSON
+    dict, or None if every try failed."""
     last_err = None
+    correction = ""
+    retries = 0  # counts every retry in this call, across models: one outage
+                 # that hits every model must still space its attempts out
     for model in MODELS:
-        for attempt in (1, 2):
+        for attempt in range(1, TRIES_PER_MODEL + 1):
             try:
                 print("Trying %s with model %s (try %d)..." % (label, model, attempt))
-                result = call_gemini(api_key, model, prompt)
+                result = call_gemini(api_key, model, prompt + correction)
                 problem = check(result) if check else None
                 if problem:
-                    raise ValueError(problem)
+                    raise AnswerRejected(problem)
                 return result
             except urllib.error.HTTPError as e:
                 detail = e.read().decode("utf-8", "replace")[:300]
@@ -1312,12 +1367,59 @@ def generate(api_key, prompt, label, check=None):
                     print("  Gemini rejected the API key - the writing pipeline is "
                           "unavailable, so this run publishes a lite issue.")
                     return None
-                if e.code in (404,):
-                    break  # model not available - go to the next one
-                time.sleep(5)
-            except (RuntimeError, ValueError, urllib.error.URLError, TimeoutError) as e:
+                if e.code in (400, 404):
+                    break  # this model will not answer this key/request - next model
+                if attempt == TRIES_PER_MODEL:
+                    break
+                retry_after = e.headers.get("Retry-After") if e.headers else None
+                retries += 1
+                delay = backoff_delay(retries, retry_after)
+                print("  waiting %.1fs before trying %s again" % (delay, model))
+                time.sleep(delay)
+            except AnswerRejected as e:
+                last_err = "%s rejected the answer: %s" % (model, e)
+                print("  " + last_err)
+                correction = CORRECTION_TEMPLATE.format(problem=str(e)[:400])
+                if attempt == TRIES_PER_MODEL:
+                    break
+                retries += 1
+                delay = backoff_delay(retries)
+                print("  waiting %.1fs before re-asking %s with the rejection fed back"
+                      % (delay, model))
+                time.sleep(delay)
+            except json.JSONDecodeError as e:
+                last_err = "%s returned invalid JSON: %s" % (model, e)
+                print("  " + last_err)
+                correction = ("\n\nCORRECTION - your previous reply was not valid JSON "
+                              "(%s). Reply with one JSON object only: no prose, no code "
+                              "fences, no commentary." % str(e)[:200])
+                if attempt == TRIES_PER_MODEL:
+                    break
+                retries += 1
+                delay = backoff_delay(retries)
+                print("  waiting %.1fs before trying %s again" % (delay, model))
+                time.sleep(delay)
+            except ValueError as e:
+                # a check raised instead of returning a message: treat as rejected
+                last_err = "%s rejected the answer: %s" % (model, e)
+                print("  " + last_err)
+                correction = CORRECTION_TEMPLATE.format(problem=str(e)[:400])
+                if attempt == TRIES_PER_MODEL:
+                    break
+                retries += 1
+                delay = backoff_delay(retries)
+                print("  waiting %.1fs before re-asking %s with the rejection fed back"
+                      % (delay, model))
+                time.sleep(delay)
+            except (RuntimeError, urllib.error.URLError, TimeoutError) as e:
                 last_err = "%s: %s" % (model, e)
-                print("  " + str(last_err))
+                print("  " + last_err)
+                if attempt == TRIES_PER_MODEL:
+                    break
+                retries += 1
+                delay = backoff_delay(retries)
+                print("  waiting %.1fs before trying %s again" % (delay, model))
+                time.sleep(delay)
     print("All Gemini attempts for %s failed. Last error: %s" % (label, last_err))
     return None
 
