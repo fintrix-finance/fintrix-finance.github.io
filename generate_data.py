@@ -79,7 +79,7 @@ NOW_UTC = datetime.now(timezone.utc)
 DATA_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data.json")
 UA = {"User-Agent": "Mozilla/5.0 (compatible; FINTRIX-daily/1.0)"}
 
-DEFAULT_MODELS = "gemini-3.6-flash,gemini-3.5-flash-lite"
+DEFAULT_MODELS = "gemini-3.6-flash,gemini-3.5-flash,gemini-3.5-flash-lite"
 MODELS = [m.strip() for m in os.environ.get("GEMINI_MODELS", DEFAULT_MODELS).split(",") if m.strip()]
 
 # Nifty 50 members (NSE symbols). NSE reshuffles the index twice a year
@@ -1269,6 +1269,28 @@ RETRY_BASE_SECONDS = 4.0
 RETRY_MAX_SECONDS = 60.0
 TRIES_PER_MODEL = 3
 
+# One generateContent call can sit in a free-tier queue for minutes before it
+# answers: a trivial prompt has taken 23-75s, so a real story prompt needs far
+# more than the old 180s. The whole writing stage is capped instead, so the
+# morning run still lands well before the 09:17 IST backstop even when every
+# attempt is slow. Worst case: the budget plus one last call in flight.
+CALL_TIMEOUT_SECONDS = 240
+GEMINI_BUDGET_SECONDS = 720
+MIN_ATTEMPT_SECONDS = 45   # no point starting a call with less than this left
+_BUDGET = {"start": None}
+
+
+def start_writing_budget():
+    """Start the wall-clock budget for everything the writing stage may spend."""
+    _BUDGET["start"] = time.monotonic()
+
+
+def writing_budget_left():
+    """Seconds left in the writing stage's budget (starts the clock on first use)."""
+    if _BUDGET["start"] is None:
+        start_writing_budget()
+    return GEMINI_BUDGET_SECONDS - (time.monotonic() - _BUDGET["start"])
+
 CORRECTION_TEMPLATE = (
     "\n\nCORRECTION - the answer you just gave was rejected by the data check "
     "that runs on every answer: {problem}\n"
@@ -1304,7 +1326,7 @@ class AnswerRejected(ValueError):
     """The answer arrived but our own check refused it (not an API failure)."""
 
 
-def call_gemini(api_key, model, prompt):
+def call_gemini(api_key, model, prompt, timeout=CALL_TIMEOUT_SECONDS):
     """One generateContent call (no Search grounding - not free on Gemini 3.x).
     Returns parsed JSON dict or raises."""
     url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % model
@@ -1321,7 +1343,7 @@ def call_gemini(api_key, model, prompt):
         headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=180) as resp:
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
         body = json.loads(resp.read().decode("utf-8"))
     candidates = body.get("candidates") or []
     if not candidates:
@@ -1339,22 +1361,50 @@ def call_gemini(api_key, model, prompt):
     return json.loads(text)
 
 
-def generate(api_key, prompt, label, check=None):
+def generate(api_key, prompt, label, check=None, share=1.0):
     """Run one prompt through the model fallbacks (TRIES_PER_MODEL tries per model).
 
-    API failures (503/429/timeouts) are retried after backoff_delay(). An answer
-    our check rejects is retried with the reason fed back to the model, so the
-    next attempt fixes the figure instead of repeating it. Returns parsed JSON
-    dict, or None if every try failed."""
+    API failures (503/429) are retried after backoff_delay(). An answer our check
+    rejects is retried with the reason fed back to the model, so the next attempt
+    fixes the figure instead of repeating it. A call that times out moves to the
+    next model instead of re-queuing on the same one: a queue that long means the
+    model is busy, and another model is often free. `share` is the fraction of the
+    remaining budget this prompt may spend, so one hung prompt cannot starve the
+    rest of the issue. Returns parsed JSON dict, or None if every try failed."""
+    call_start = time.monotonic()
+    call_cap = max(MIN_ATTEMPT_SECONDS, writing_budget_left() * share)
     last_err = None
     correction = ""
     retries = 0  # counts every retry in this call, across models: one outage
                  # that hits every model must still space its attempts out
+    out_of_time = False
+
+    def call_left():
+        """Seconds this prompt may still spend, inside the run's own budget."""
+        return min(writing_budget_left(), call_cap - (time.monotonic() - call_start))
+
+    def wait_or_stop(delay):
+        """Sleep before the next attempt unless that would overrun the budget."""
+        if delay > call_left() - MIN_ATTEMPT_SECONDS:
+            return False
+        print("  waiting %.1fs before the next attempt" % delay)
+        time.sleep(delay)
+        return True
+
     for model in MODELS:
+        if out_of_time:
+            break
         for attempt in range(1, TRIES_PER_MODEL + 1):
+            left = call_left()
+            if left < MIN_ATTEMPT_SECONDS:
+                print("  writing budget spent (%.0fs left) - %s stops here" % (left, label))
+                out_of_time = True
+                break
             try:
-                print("Trying %s with model %s (try %d)..." % (label, model, attempt))
-                result = call_gemini(api_key, model, prompt + correction)
+                print("Trying %s with model %s (try %d, %.0fs of budget left)..."
+                      % (label, model, attempt, left))
+                result = call_gemini(api_key, model, prompt + correction,
+                                     timeout=min(CALL_TIMEOUT_SECONDS, int(left)))
                 problem = check(result) if check else None
                 if problem:
                     raise AnswerRejected(problem)
@@ -1374,8 +1424,9 @@ def generate(api_key, prompt, label, check=None):
                 retry_after = e.headers.get("Retry-After") if e.headers else None
                 retries += 1
                 delay = backoff_delay(retries, retry_after)
-                print("  waiting %.1fs before trying %s again" % (delay, model))
-                time.sleep(delay)
+                if not wait_or_stop(delay):
+                    out_of_time = True
+                    break
             except AnswerRejected as e:
                 last_err = "%s rejected the answer: %s" % (model, e)
                 print("  " + last_err)
@@ -1384,9 +1435,9 @@ def generate(api_key, prompt, label, check=None):
                     break
                 retries += 1
                 delay = backoff_delay(retries)
-                print("  waiting %.1fs before re-asking %s with the rejection fed back"
-                      % (delay, model))
-                time.sleep(delay)
+                if not wait_or_stop(delay):
+                    out_of_time = True
+                    break
             except json.JSONDecodeError as e:
                 last_err = "%s returned invalid JSON: %s" % (model, e)
                 print("  " + last_err)
@@ -1397,8 +1448,9 @@ def generate(api_key, prompt, label, check=None):
                     break
                 retries += 1
                 delay = backoff_delay(retries)
-                print("  waiting %.1fs before trying %s again" % (delay, model))
-                time.sleep(delay)
+                if not wait_or_stop(delay):
+                    out_of_time = True
+                    break
             except ValueError as e:
                 # a check raised instead of returning a message: treat as rejected
                 last_err = "%s rejected the answer: %s" % (model, e)
@@ -1408,18 +1460,23 @@ def generate(api_key, prompt, label, check=None):
                     break
                 retries += 1
                 delay = backoff_delay(retries)
-                print("  waiting %.1fs before re-asking %s with the rejection fed back"
-                      % (delay, model))
-                time.sleep(delay)
-            except (RuntimeError, urllib.error.URLError, TimeoutError) as e:
+                if not wait_or_stop(delay):
+                    out_of_time = True
+                    break
+            except TimeoutError as e:
+                last_err = "%s timed out: %s" % (model, e)
+                print("  " + last_err)
+                break  # a queue that long is this model being busy - try the next one
+            except (RuntimeError, urllib.error.URLError) as e:
                 last_err = "%s: %s" % (model, e)
                 print("  " + last_err)
                 if attempt == TRIES_PER_MODEL:
                     break
                 retries += 1
                 delay = backoff_delay(retries)
-                print("  waiting %.1fs before trying %s again" % (delay, model))
-                time.sleep(delay)
+                if not wait_or_stop(delay):
+                    out_of_time = True
+                    break
     print("All Gemini attempts for %s failed. Last error: %s" % (label, last_err))
     return None
 
@@ -2237,6 +2294,7 @@ def publish_lite(mw, desk, items, reason):
 
 
 def main():
+    start_writing_budget()  # the whole run, feeds included, lives inside this budget
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         fail("GEMINI_API_KEY is not set. Add it as a repository secret (see README step 4).")
@@ -2272,7 +2330,8 @@ def main():
     features = generate(api_key, FEATURES_PROMPT.format(today=today_str, market_summary=market_summary,
                                                         headline_block=block, rotation=rotation),
                         "features (big story, explains, venture vault)",
-                        check=both(fact_check, check_features_pkg, check_big_story_direction(mw)))
+                        check=both(fact_check, check_features_pkg, check_big_story_direction(mw)),
+                        share=0.40)
     if features is None:
         return publish_lite(mw, desk, items, "the features package failed its checks")
 
@@ -2283,7 +2342,8 @@ def main():
                                                       avoid=avoid_bs or "none", rotation=rotation),
                        "markets (daily brief, ipo desk, cover lines)",
                        check=both(fact_check, check_markets_pkg, check_markets_direction(mw),
-                                  check_brief_fresh(recent_headlines())))
+                                  check_brief_fresh(recent_headlines())),
+                       share=0.55)
     if markets is None:
         return publish_lite(mw, desk, items, "the markets package failed its checks")
 
@@ -2300,7 +2360,8 @@ def main():
     geo = generate(api_key, GEOPOLITICS_PROMPT.format(today=today_str, headline_block=block, avoid=avoid,
                                                       rotation=rotation),
                    "geopolitics (geopolitics page, in brief 01)",
-                   check=both(fact_check, check_geopolitics_pkg))
+                   check=both(fact_check, check_geopolitics_pkg),
+                   share=0.75)
     if geo is None:
         return publish_lite(mw, desk, items, "the geopolitics package failed its checks")
 
