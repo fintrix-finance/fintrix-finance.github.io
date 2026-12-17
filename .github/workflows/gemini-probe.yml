@@ -1,9 +1,8 @@
 name: Gemini probe (temporary)
 
 # TEMPORARY diagnostic workflow, deleted once the model check is done.
-# Read-only: it asks Gemini for tiny JSON answers and prints what came back so
-# the free-tier models can be verified without publishing anything. It never
-# writes data.json, never archives and never commits.
+# Read-only: tiny JSON calls to see which free models answer this key, how fast,
+# and which error they give. Never writes data.json, never commits.
 on:
   workflow_dispatch:
 
@@ -21,76 +20,48 @@ jobs:
       - name: Probe the free Gemini models
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          PROBE_MODELS: gemini-4-hydrogen,gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite
+          PYTHONUNBUFFERED: '1'
         run: |
           python - <<'PY'
-          import json, os, sys, time, urllib.error, urllib.request
-          import generate_data as g
+          import json, os, time, urllib.error, urllib.request
 
           KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-          CANDIDATES = [m.strip() for m in os.environ.get("PROBE_MODELS", "").split(",") if m.strip()]
-          TINY = 'Reply with exactly this JSON object and nothing else: {"ok": true, "n": 7}'
+          MODELS = ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.7-flash",
+                    "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+          PROMPT = 'Reply with exactly this JSON object and nothing else: {"ok": true, "n": 7}'
+          summary = []
 
-          if not KEY:
-              print("PROBE: no GEMINI_API_KEY in the environment")
-              sys.exit(1)
-
-          print("PROBE models in code:", g.MODELS)
-          print("PROBE tries per model:", g.TRIES_PER_MODEL, "retry cap:", g.RETRY_MAX_SECONDS)
-
-          avail = []
-          try:
+          def call(model, timeout=25):
+              url = ("https://generativelanguage.googleapis.com/v1beta/models/"
+                     "%s:generateContent" % model)
+              payload = {"contents": [{"parts": [{"text": PROMPT}]}],
+                         "generationConfig": {"response_mime_type": "application/json"}}
               req = urllib.request.Request(
-                  "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
-                  headers={"x-goog-api-key": KEY})
-              with urllib.request.urlopen(req, timeout=60) as r:
-                  body = json.loads(r.read().decode("utf-8"))
-              avail = sorted(m["name"].split("/")[-1] for m in body.get("models") or []
-                             if "generateContent" in (m.get("supportedGenerationMethods") or []))
-              print("PROBE generateContent models for this key (%d):" % len(avail))
-              for n in avail:
-                  print("PROBE   ", n)
-          except Exception as e:
-              print("PROBE ListModels failed: %s: %s" % (type(e).__name__, e))
-
-          print("PROBE --- one JSON-mode call per candidate ---")
-          for model in CANDIDATES:
-              print("PROBE model %s (listed: %s)" % (model, model in avail))
+                  url, data=json.dumps(payload).encode(),
+                  headers={"Content-Type": "application/json", "x-goog-api-key": KEY},
+                  method="POST")
               t0 = time.time()
               try:
-                  got = g.call_gemini(KEY, model, TINY)
-                  print("PROBE   ok in %.1fs -> %r" % (time.time() - t0, got))
+                  with urllib.request.urlopen(req, timeout=timeout) as r:
+                      body = json.loads(r.read().decode())
+                  txt = "".join(p.get("text", "") for p in
+                                ((body.get("candidates") or [{}])[0].get("content") or {}).get("parts") or [])
+                  return "ok %.1fs %r" % (time.time() - t0, txt[:60])
               except urllib.error.HTTPError as e:
-                  print("PROBE   HTTP %s in %.1fs: %s"
-                        % (e.code, time.time() - t0, e.read().decode("utf-8", "replace")[:300]))
+                  return "HTTP %s %.1fs %s" % (e.code, time.time() - t0,
+                                               e.read().decode("utf-8", "replace")[:160].replace("\n", " "))
               except Exception as e:
-                  print("PROBE   %s in %.1fs: %s" % (type(e).__name__, time.time() - t0, e))
+                  return "%s %.1fs %s" % (type(e).__name__, time.time() - t0, str(e)[:120])
+
+          for m in MODELS:
+              for attempt in (1, 2):
+                  res = call(m)
+                  line = "RESULT %-22s try%d %s" % (m, attempt, res)
+                  print(line, flush=True)
+                  summary.append(line)
               time.sleep(2)
 
-          print("PROBE --- forced rejection: does the retry carry the reason back? ---")
-          seen = []
-          real_call = g.call_gemini
-
-          def spy(api_key, model, prompt):
-              seen.append(prompt)
-              return real_call(api_key, model, prompt)
-
-          def reject_42(pkg):
-              return ("figures not found in the headlines/market data: 42"
-                      if "42" in json.dumps(pkg) else None)
-
-          g.call_gemini = spy
-          g.MODELS = [CANDIDATES[0]] if CANDIDATES else g.MODELS[:1]
-          t0 = time.time()
-          try:
-              result = g.generate(KEY, TINY, "probe-feedback", check=reject_42)
-              print("PROBE generate() returned %r after %.1fs" % (result, time.time() - t0))
-              for i, prompt in enumerate(seen, 1):
-                  print("PROBE   attempt %d prompt_len %d correction_fed_back %s"
-                        % (i, len(prompt), "CORRECTION" in prompt))
-              if len(seen) > 1:
-                  print("PROBE   correction text: ...%s"
-                        % seen[1][seen[1].index("CORRECTION"):][:200].replace("\n", " "))
-          finally:
-              g.call_gemini = real_call
+          print("SUMMARY", flush=True)
+          for line in summary:
+              print(line, flush=True)
           PY
