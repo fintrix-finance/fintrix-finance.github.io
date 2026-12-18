@@ -27,7 +27,8 @@ if ist.weekday() >= 5:
 name = f"FINTRIX issue {today}"
 existing = call("GET", "/emailCampaigns?limit=50&sort=desc")
 if any(c.get("name") == name for c in existing.get("campaigns", [])):
-    sys.exit(f"Draft '{name}' already exists. Nothing to do.")
+    print(f"Draft '{name}' already exists. Nothing to do.")
+    sys.exit(0)
 
 html = """<div style="font-family:Arial,sans-serif;max-width:560px;margin:auto;color:#111">
 <p>Hi,</p>
