@@ -1404,7 +1404,7 @@ def generate(api_key, prompt, label, check=None, share=1.0):
                 print("Trying %s with model %s (try %d, %.0fs of budget left)..."
                       % (label, model, attempt, left))
                 result = call_gemini(api_key, model, prompt + correction,
-                                     timeout=min(CALL_TIMEOUT_SECONDS, int(left)))
+                                     timeout=min(CALL_TIMEOUT_SECONDS, int(left / 2)))
                 problem = check(result) if check else None
                 if problem:
                     raise AnswerRejected(problem)
@@ -2517,4 +2517,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
