@@ -1,61 +1,61 @@
 {
-  "updated_ist": "2026-12-20",
+  "updated_ist": "2026-12-21",
   "cover": {
-    "big_story_teaser": "Nvidia faces turbulence in 2026 as AI spending outpaces returns.",
-    "venture_teaser": "Sugar.fit raises $17 million in Series B funding.",
-    "market_watch_teaser": "As of 2026-12-18 close: Nifty 50 25,728.55 ▲ 0.27%",
-    "daily_brief_teaser": "Andhra Pradesh sugarcane acreage plunges; RBI rate hold view; fake polymer notes warned",
-    "inbrief_2": "Sugarcane acreage plunges",
-    "inbrief_3": "RBI rate hold outlook",
-    "inbrief_4": "Fake polymer currency",
-    "inbrief_1": "India-Slovenia AI & Defence Ties"
+    "big_story_teaser": "PSU disinvestment reaches an eight-year high of ₹60,262 crore led by IDBI Bank sale.",
+    "venture_teaser": "Toy brand Skillmatics raises ₹600 crore for aggressive expansion in India, US, and UK.",
+    "market_watch_teaser": "LIVE AS OF 10:19 AM IST: Nifty 50 25,567.40 ▼ 0.63%",
+    "daily_brief_teaser": "Unbound targets India with new fund while US Big Tech AI outlay reaches $1.2 Trillion",
+    "inbrief_2": "Unbound sets $200M fund for India",
+    "inbrief_3": "US Big Tech AI spend hits $1.2T",
+    "inbrief_4": "Vedanta posts ₹6,202 cr Q2 PAT",
+    "inbrief_1": "FTAs To Unlock $162B Exports: CII"
   },
   "big_story": {
-    "headline": "AI Stumble",
-    "subhead": "BIG TECH STOCKS STUMBLE IN 2026 AS AI SPENDING OUTPACES RETURNS.",
+    "headline": "PSU Disinvestment Hits 8-Year High",
+    "subhead": "INDIA RAISES ₹60,262 CRORE IN 2026 WITH IDBI BANK SALE LEADING THE CHARGE",
     "paragraphs": [
-      "The year 2026 brought a reality check for the artificial intelligence boom, with tech giants like Nvidia, Microsoft, and Alphabet experiencing stock market stumbles. Investors are beginning to question whether the massive capital being poured into data centers and advanced chips will generate commensurate financial returns. As spending rapidly outpaces profitability, Wall Street is re-evaluating the hyper-growth narrative that dominated previous markets.",
-      "Industry heavyweights have faced intense scrutiny amid reports of turbulent market conditions, regulatory pushback, and questions surrounding infrastructure monetization. Nvidia, standing as a critical pillar of the global tech economy, found itself navigating complex trade rules and shifting market sentiments. While the technological vision remains expansive, the sheer cost of building and running next-generation AI models has forced market participants to pause and reflect.",
-      "Looking ahead, analysts are watching closely to see how chipmakers and software giants adapt their strategies in the coming year. If profit growth fails to catch up with ballooning expenditure, tech valuations could face further pressure across global exchanges. For young investors tracking tech-heavy indices, this shift underscores the timeless rule that even the most revolutionary innovations must eventually justify their costs on the balance sheet."
+      "India's disinvestment drive achieved a major milestone in 2026, with the government raising ₹60,262 crore through state asset sales. This represents the highest collection from public sector unit divestments in eight years. The landmark privatization of IDBI Bank emerged as the biggest and most prominent deal of the year, driving the bulk of the proceeds.",
+      "The record windfall highlights a significant shift in government strategy toward offloading non-strategic holdings and unlocking capital. By executing marquee transactions like the IDBI Bank sale, policymakers have demonstrated renewed execution capacity in market-driven asset sales. Analysts note that reaching an eight-year high reflects strong institutional appetite and improved valuation metrics across state-owned enterprises.",
+      "As markets navigate daily moves—with the Nifty 50 falling 0.63% to 25,567.40 in today's session so far—the fiscal boost from disinvestment provides vital budget flexibility. Moving ahead, sustained market momentum will be key to executing future strategic sales and meeting broader fiscal deficit targets. Investors will closely watch upcoming privatisation pipelines to see if this momentum carries into the next fiscal year."
     ],
-    "pullbox": "When capital expenditure outpaces revenue growth, even foundational tech giants face a severe market reality check.",
+    "pullbox": "At ₹60,262 crore, India's 2026 disinvestment tally hit an eight-year high, anchored by the strategic sale of IDBI Bank.",
     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Nvidia_HQ.jpg/960px-Nvidia_HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "alt": "Nvidia HQ"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mumbai_Bandra-Worli_Sea_Link.jpg",
+      "alt": "Mumbai"
     }
   },
   "explains": {
-    "title": "What is Tech Valuation?",
+    "title": "What is Disinvestment?",
     "paragraphs": [
-      "Tech valuation is the process of determining the financial worth of a technology company based on its expected future earnings, growth rate, and market dominance. Unlike traditional businesses valued on steady cash flows, tech firms are often priced on their potential to capture entirely new markets.",
-      "When sentiment shifts and spending outpaces actual returns, investors quickly re-price these expectations, leading to sharp corrections in stock prices as seen across major global indices."
+      "Disinvestment refers to the government selling or liquidating its stake in public sector undertakings. It allows the state to reduce its financial burden and raise non-tax revenue for public infrastructure and welfare programs.",
+      "When the government sells a minority stake on stock exchanges, it retains management control while raising cash. However, in strategic disinvestment like the IDBI Bank deal, majority equity control and management are transferred to private buyers."
     ]
   },
   "venture_vault": {
     "paragraphs": [
-      "Healthcare startup Sugar.fit has raised $17 million in a Series B funding round led by Bertelsmann India Investments. The company focuses on health and wellness management, using its platform to help users tackle chronic metabolic conditions.",
-      "The fresh capital will fuel expansion and product development as the startup scales its offerings in a competitive digital health market. Backed by marquee investors, the founders are betting that tech-enabled health interventions will capture sustained consumer demand."
+      "Indian toy brand Skillmatics has raised ₹600 crore in its latest funding round. The company plans to deploy the fresh capital to expand its global footprint and push deeper into core retail markets, including India, the US, and the UK.",
+      "Skillmatics has built a strong market position by designing innovative educational games and learning products for children. With substantial funding secured, the startup aims to scale up product distribution and build a global consumer brand."
     ]
   },
   "market_watch": {
     "indian": [
       {
         "name": "Sensex",
-        "value": "83,654.40 ▲ 0.08%",
-        "dir": "up",
-        "session_date": "2026-12-18"
+        "value": "83,244.78 ▼ 0.49%",
+        "dir": "down",
+        "live": true
       },
       {
         "name": "Nifty 50",
-        "value": "25,728.55 ▲ 0.27%",
-        "dir": "up",
-        "session_date": "2026-12-18"
+        "value": "25,567.40 ▼ 0.63%",
+        "dir": "down",
+        "live": true
       },
       {
         "name": "Nifty Bank",
-        "value": "63,909.60 ▲ 0.52%",
-        "dir": "up",
-        "session_date": "2026-12-18"
+        "value": "63,237.45 ▼ 1.05%",
+        "dir": "down",
+        "live": true
       }
     ],
     "asian": [
@@ -121,14 +121,14 @@
     "global": [
       {
         "name": "Dollar Index",
-        "value": "106.44 ▲ 0.37%",
+        "value": "106.29 ▲ 0.23%",
         "dir": "up",
         "session_date": "2026-12-18"
       },
       {
         "name": "Brent Crude",
-        "value": "$87.80/bbl",
-        "dir": "down",
+        "value": "$90.02/bbl",
+        "dir": "up",
         "session_date": "2026-12-18"
       },
       {
@@ -154,14 +154,23 @@
       "Cipla",
       "Tech Mahindra"
     ],
-    "snapshot_strip": "PSU Banks and Pharma led; Realty and Media lagged as the Nifty rose 0.27%",
+    "snapshot_strip": "PSU Banks and Pharma led; Realty and Auto lagged as the Nifty fell 0.63%",
     "date_label": "DEC 2026",
-    "close_label": "AS OF FRIDAY'S CLOSE, DEC 18",
-    "session_date": "2026-12-18",
+    "close_label": "LIVE AS OF 10:19 AM IST",
+    "live": true,
+    "session_date": "2026-12-21",
     "ipo_desk": [
       {
-        "name": "Carlsberg India IPO",
-        "note": "₹3,672.8 cr issue fully subscribed"
+        "name": "Carlsberg India",
+        "note": "Bids at 2.32 times as IPO closes today"
+      },
+      {
+        "name": "Ecofuel Systems",
+        "note": "SME issue opens today to raise Rs 98 crore"
+      },
+      {
+        "name": "MSEDCL",
+        "note": "Plans ₹10,000 crore IPO in March"
       }
     ]
   },
@@ -181,34 +190,34 @@
       {
         "name": "Silver",
         "unit": "$/oz",
-        "price": "43.14",
-        "day": "▼ 0.42%",
-        "week": "▼ 0.35%",
+        "price": "42.75",
+        "day": "▼ 1.33%",
+        "week": "▼ 1.26%",
         "dir": "down",
         "dir_week": "down",
-        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,4.5 4.1,3.0 8.3,5.8 12.4,4.3 16.6,8.0 20.7,9.8 24.8,14.1 29.0,13.1 33.1,17.5 37.2,18.8 41.4,25.1 45.5,21.1 49.7,25.6 53.8,27.0 57.9,21.0 62.1,21.5 66.2,21.7 70.3,19.0 74.5,15.7 78.6,16.2 82.8,18.2 86.9,17.7 91.0,16.6 95.2,19.6 99.3,20.8 103.4,23.8 107.6,21.5 111.7,24.5 115.9,20.7 120.0,21.1\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"21.1\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,4.5 4.1,3.0 8.3,5.8 12.4,4.3 16.6,8.0 20.7,9.8 24.8,14.1 29.0,13.1 33.1,17.5 37.2,18.8 41.4,25.1 45.5,21.1 49.7,25.6 53.8,27.0 57.9,21.0 62.1,21.5 66.2,21.7 70.3,19.0 74.5,15.7 78.6,16.2 82.8,18.2 86.9,17.7 91.0,16.6 95.2,19.6 99.3,20.8 103.4,23.8 107.6,21.5 111.7,24.5 115.9,20.7 120.0,21.8\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"21.8\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
         "session_date": "2026-12-18"
       },
       {
         "name": "Brent Crude",
         "unit": "$/bbl",
-        "price": "87.80",
-        "day": "▼ 2.07%",
-        "week": "▲ 3.57%",
-        "dir": "down",
+        "price": "90.02",
+        "day": "▲ 0.40%",
+        "week": "▲ 6.19%",
+        "dir": "up",
         "dir_week": "up",
-        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,12.1 8.3,13.8 12.4,11.8 16.6,7.0 20.7,6.9 24.8,12.3 29.0,11.2 33.1,13.1 37.2,13.0 41.4,12.1 45.5,17.2 49.7,14.0 53.8,8.9 57.9,7.6 62.1,7.2 66.2,8.6 70.3,7.7 74.5,11.5 78.6,13.6 82.8,16.4 86.9,15.0 91.0,16.7 95.2,15.9 99.3,24.5 103.4,24.4 107.6,27.0 111.7,22.2 115.9,16.7 120.0,19.7\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"19.7\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,12.1 8.3,13.8 12.4,11.8 16.6,7.0 20.7,6.9 24.8,12.3 29.0,11.2 33.1,13.1 37.2,13.0 41.4,12.1 45.5,17.2 49.7,14.0 53.8,8.9 57.9,7.6 62.1,7.2 66.2,8.6 70.3,7.7 74.5,11.5 78.6,13.6 82.8,16.4 86.9,15.0 91.0,16.7 95.2,15.9 99.3,24.5 103.4,24.4 107.6,27.0 111.7,22.2 115.9,16.7 120.0,16.1\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"16.1\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
         "session_date": "2026-12-18"
       },
       {
         "name": "WTI Crude",
         "unit": "$/bbl",
-        "price": "80.69",
-        "day": "▼ 1.01%",
-        "week": "▲ 4.52%",
+        "price": "81.25",
+        "day": "▼ 0.32%",
+        "week": "▲ 5.25%",
         "dir": "down",
         "dir_week": "up",
-        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,9.5 8.3,10.8 12.4,10.0 16.6,6.4 20.7,6.7 24.8,11.3 29.0,10.8 33.1,15.3 37.2,15.4 41.4,14.1 45.5,20.3 49.7,17.3 53.8,14.6 57.9,15.6 62.1,16.7 66.2,10.2 70.3,9.2 74.5,13.5 78.6,15.5 82.8,18.0 86.9,16.9 91.0,17.4 95.2,17.5 99.3,25.2 103.4,24.7 107.6,27.0 111.7,23.3 115.9,18.2 120.0,19.5\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"19.5\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,9.5 8.3,10.8 12.4,10.0 16.6,6.4 20.7,6.7 24.8,11.3 29.0,10.8 33.1,15.3 37.2,15.4 41.4,14.1 45.5,20.3 49.7,17.3 53.8,14.6 57.9,15.6 62.1,16.7 66.2,10.2 70.3,9.2 74.5,13.5 78.6,15.5 82.8,18.0 86.9,16.9 91.0,17.4 95.2,17.5 99.3,25.2 103.4,24.7 107.6,27.0 111.7,23.3 115.9,18.2 120.0,18.6\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"18.6\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
         "session_date": "2026-12-18"
       }
     ],
@@ -350,166 +359,246 @@
       }
     ],
     "date_label": "DEC 2026",
-    "close_label": "AS OF FRIDAY'S CLOSE, DEC 18",
+    "close_label": "CLOSE OF DEC 18",
     "session_date": "2026-12-18",
     "nav_label": "NAVS AS OF DEC 18"
   },
   "daily_brief": {
     "story_1": {
-      "kicker": "Agriculture | Policy",
-      "headline": "Andhra Pradesh sugarcane acreage plunges in a decade",
+      "kicker": "Venture Capital | India Strategy",
+      "headline": "Unbound Allocates Half of $200M Fund to India",
       "paragraphs": [
-        "According to the RBI handbook on Indian States, Andhra Pradesh has witnessed a sharp decline in agricultural land dedicated to sugarcane cultivation over the past ten years. The acreage has plunged significantly, dropping down to seventeen thousand hectares across the state.",
-        "This notable shift reflects changing cropping patterns and regional agrarian adjustments documented in official Reserve Bank data. Analysts continue to monitor these regional trends as part of broader shifts in agricultural output."
+        "Shravin Mittal's Unbound is preparing to allocate half of its new $200 million fund directly into India. The venture firm aims to tap into the country's expanding startup ecosystem and technology sector. This capital deployment reflects sustained investor confidence in domestic growth opportunities.",
+        "The commitment comes as early-stage and growth tech ventures seek long-term capital backing. Unbound's targeted approach emphasizes local technology building and scaling operations."
       ],
       "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
-        "alt": "Reserve Bank of India"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/UB_City_towers%2C_Bangalore_%282025%29.jpg/3840px-UB_City_towers%2C_Bangalore_%282025%29.jpg",
+        "alt": "Bengaluru"
       }
     },
     "story_2": {
-      "kicker": "Global | Markets",
-      "headline": "RBI likely to hold rates steady until Union Budget",
+      "kicker": "Global Tech | AI Spending",
+      "headline": "US Big Tech AI Spend Hits $1.2 Trillion",
       "paragraphs": [
-        "Market expectations suggest the Reserve Bank of India may maintain its current benchmark interest rates unchanged through the upcoming periods. Analysts note that a steady policy stance could remain in place leading up to the Union Budget.",
-        "Such stability in monetary policy is expected to provide predictable borrowing conditions for both corporate entities and retail borrowers as fiscal planners prepare their upcoming economic frameworks."
+        "U.S. Big Tech companies are projected to spend $1.2 Trillion on AI infrastructure. This massive capital outlay is boosting global demand for chip equipment and power gear. Semiconductor suppliers and electrical hardware manufacturers stand to gain from the expansion.",
+        "Korean equipment makers and global infrastructure vendors are preparing to capture export opportunities created by the buildout. The scale of investment underscores the ongoing race for computing hardware supremacy."
       ]
     },
     "story_3": {
-      "kicker": "Banking | Security",
-      "headline": "RBI warns public against fake plastic currency",
+      "kicker": "Corporate Earnings | Q2 FY27",
+      "headline": "Vedanta Reports Record ₹6,202 Crore Q2 PAT",
       "paragraphs": [
-        "The Reserve Bank of India has issued a public warning regarding counterfeit ten rupee plastic currency notes circulating across various social media platforms. Authorities have urged citizens to remain vigilant against misleading videos and unverified monetary claims."
+        "Vedanta reported its Q2FY27 results with net profit jumping 151% to reach a record ₹6,202 crore. The company achieved an EBITDA margin of 60% during the quarter. Strong operational efficiency and performance across core business segments supported the profitability surge."
       ]
     },
     "also_today": {
       "items": [
-        "Bank of Maharashtra reports a cyber incident as the RBI Governor highlights banking security.",
-        "Kotak Mahindra Bank secures RBI approval to acquire up to 9.99 percent in IndusInd Bank.",
-        "Container Corporation of India receives a 192 crore LNTP order from GATX India.",
-        "Zetwerk raises its stake in Kadet Defence through a cash investment transaction."
+        "Bank of Maharashtra reports a 92.5 crore rupees corporate account fraud after a cyberattack.",
+        "India's Gen Z workforce increasingly pursues second paychecks within a growing economy.",
+        "Savitar secures $45 million funding from RMB Capitalworks to expand its India team to 1,000.",
+        "Plutas.ai raises ₹12.5 Cr in seed funding to develop climate insurance solutions."
       ]
     }
   },
   "geopolitics": {
-    "kicker": "India x Slovenia",
-    "headline": "India, Slovenia Boost Defence, AI and Trade Ties in Ljubljana",
+    "kicker": "India | Trade Deals",
+    "headline": "FTAs Could Unlock $162 Billion Exports and 100M Jobs: CII",
     "paragraphs": [
-      "India and Slovenia convened in Ljubljana for the 11th round of Foreign Office Consultations to review their bilateral partnership. The high-level talks focused on expanding strategic cooperation across core sectors including trade, defence, and artificial intelligence. Both sides conducted a comprehensive review of existing bilateral agreements to strengthen ongoing diplomatic and economic ties.",
-      "The consultations reflect India's broader push to build alternative commercial and strategic frameworks with key European partners. As New Delhi expands collaboration in tech and defence manufacturing, aligning trade policies with Central European nations remains central to boosting market access for Indian enterprises. Future rounds will determine how rapidly these diplomatic agreements translate into active trade and technology partnerships."
+      "According to the Confederation of Indian Industry, India's newly inked Free Trade Agreements could unlock $162 billion in exports to developed markets and support 100 million jobs. Prime Minister Narendra Modi hailed the nation's proactive trade diplomacy at a party meet, stating that a $15 trillion trade opportunity now awaits domestic businesses.",
+      "However, as deal traffic intensifies, the government is placing tighter scrutiny on the potential jumping of tariff lines to curb trade diversion. Experts also note that Indian diplomacy faces a volatile year ahead, even as trade becomes the core fulcrum of the country's strategic alignments."
     ],
     "world_60": [
-      "Crude oil tumbled 6% this week amid Middle East tanker attacks, with oil trading near $90.",
-      "Gold ended the week near $3,658 per ounce as Fed rate hike bets dampened holiday recovery hopes.",
-      "Asian stocks fell across the region despite a technology share rebound on Wall Street.",
-      "Jefferies strategist Chris Wood warned of a Wall Street trap that could hit global equities in 2027."
+      "US Senate passes AI chip export control bills amid Nvidia scandal, sending legislation to House.",
+      "Brent crude stays above $90 a barrel, adding pressure to Indian bond yields and market sentiment.",
+      "Gold logs second weekly fall as investors await US inflation data for Federal Reserve rate signals.",
+      "RBI trains 60 Central Bank of Sri Lanka officials under specialized leadership development program.",
+      "EU Foreign Policy Chief says India and Europe security interests are closely linked amid challenges."
     ],
     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/3840px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
-      "alt": "New Delhi"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+      "alt": "Reserve Bank of India"
     }
   },
-  "more": {},
-  "sources": {
+  "more": {
     "big_story": [
       {
-        "title": "Nvidia, Microsoft, Alphabet stocks stumble in 2026 as AI spending outpaces returns: What lies ahead in 2027?",
-        "source": "Livemint"
+        "headline": "RBI Warns Against Fake Rs 10 Plastic Notes",
+        "text": "The Reserve Bank of India has issued an official warning to the public regarding fake Rs 10 plastic currency notes circulating across social media platforms. The central bank clarified the authenticity status of such notes to curb misinformation and protect retail transactions. For Indian consumers and businesses, maintaining currency trust is critical for daily cash transactions.",
+        "source": "bfsi.economictimes.indiatimes.com",
+        "published": "20 Dec 14:43 IST"
       },
       {
-        "title": "AI’s Turbulent 2026: Rogue Agents, an Intensifying U.S.-China Tech Race and Nvidia’s Scandal",
-        "source": "Broadband Breakfast"
-      },
-      {
-        "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
-        "source": "The Business Times"
+        "headline": "Praj Industries Reports 11.8% Revenue Growth",
+        "text": "Praj Industries reported an 11.8% year-on-year increase in Q1FY27 revenue to ₹7,158 crore, while its total order intake touched ₹10,000 crore. The industrial engineering firm’s growth highlights sustained demand in clean energy and bio-process technology sectors. This robust order book reflects strong capital expenditure momentum across India's domestic manufacturing and green energy landscapes.",
+        "source": "scanx.trade",
+        "published": "20 Dec 16:20 IST"
       }
     ],
     "venture_vault": [
       {
-        "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
-        "source": "YourStory.com"
+        "headline": "Indian AI Startups Secure $1.6 Billion in 2026",
+        "text": "Artificial intelligence startups in India raised a total of $1.6 billion throughout 2026, setting a benchmark for technology funding as investors prepare for 2027. The funding surge underlines rising venture capital confidence in domestic machine learning enterprise solutions. For India's startup ecosystem, maintaining this capital inflow will be vital to retain domestic tech talent.",
+        "source": "NDTV",
+        "published": "21 Dec 08:00 IST"
       },
       {
-        "title": "Sugar.fit raises $17 mn series B funding led by Bertelsmann India Investments",
-        "source": "ET Entrepreneur"
-      }
-    ],
-    "daily_brief_1": [
-      {
-        "title": "Andhra Pradesh sugarcane acreage plunges 86% in a decade to 17,000 hectares: RBI handbook on Indian States",
-        "source": "ChiniMandi"
-      }
-    ],
-    "daily_brief_2": [
-      {
-        "title": "RBI likely to hold rates steady until Union Budget 2027-28 | The Business Guardian - newspaper",
-        "source": "Magzter"
-      }
-    ],
-    "daily_brief_3": [
-      {
-        "title": "RBI warns public against fake Rs 10 plastic currency note circulating on social media",
-        "source": "bfsi.economictimes.indiatimes.com"
-      }
-    ],
-    "also_today": [
-      {
-        "title": "Bank of Maharashtra reports cyber incident as RBI Governor flags need for stronger banking security",
-        "source": "Fortune India"
-      },
-      {
-        "title": "Kotak Mahindra Bank Gets RBI Approval to Acquire Up to 9.99% Stake in IndusInd Bank Within One Year",
-        "source": "Kotak Neo"
-      },
-      {
-        "title": "Container Corporation Of India receives Rs 192 crore LNTP from GATX India",
-        "source": "scanx.trade"
-      },
-      {
-        "title": "Zetwerk raises Kadet stake to 37.93% with Rs 5 crore cash",
-        "source": "Multibagg AI"
+        "headline": "Dynolt Secures $5M Funding Following EV Surge",
+        "text": "EV charging startup Dynolt raised $5 million in fresh funding after successfully deploying 1 lakh EV chargers within 18 months. The capital injection will help the firm expand its charging network infrastructure to meet rapidly growing electric vehicle adoption in India. This milestone underscores commercial viability and investor interest in building India's essential clean mobility infrastructure.",
+        "source": "shattered.io",
+        "published": "19 Dec 20:03 IST"
       }
     ],
     "geopolitics": [
       {
-        "title": "India, Slovenia review bilateral ties, discuss cooperation in trade, defence and AI",
-        "source": "Firstpost"
+        "headline": "Oman Trade Deal Boosts Kashi Biscuit Exports",
+        "text": "Prime Minister Narendra Modi highlighted how India's bilateral trade agreements enabled local biscuit manufacturers from Kashi to enter the market in Oman. The export connection demonstrates how international trade deals directly benefit grassroots domestic enterprises and small manufacturers. For India, these diplomatic trade frameworks serve as practical conduits for expanding regional product exports.",
+        "source": "India Today",
+        "published": "20 Dec 23:11 IST"
       },
       {
-        "title": "India, Slovenia hold 11th round of Foreign Office Consultations in Ljubljana; review bilateral partnership",
-        "source": "ANI News"
+        "headline": "Trade Takes Center Stage in India’s Diplomacy",
+        "text": "Trade policy has emerged as India’s primary strategic fulcrum for international alignments, reshaping its foreign engagement framework. Strategic bilateral commerce partnerships are increasingly guiding economic agreements and multi-nation diplomatic ties. For India's economic growth strategy, prioritizing strategic trade deals helps cement its geopolitical influence across global markets.",
+        "source": "Hindustan Times",
+        "published": "21 Dec 06:05 IST"
+      }
+    ]
+  },
+  "sources": {
+    "big_story": [
+      {
+        "title": "Government raises ₹60,262 cr through disinvestment in 2026, highest in 8 years; IDBI Bank sale emerges as biggest deal",
+        "source": "Livemint"
+      },
+      {
+        "title": "PSU Disinvestment Hits 8-Year High At Rs 60,262 Crore; IDBI Bank Sale Emerges Marquee Deal",
+        "source": "NDTV Profit"
+      }
+    ],
+    "venture_vault": [
+      {
+        "title": "Indian toy brand Skillmatics raises Rs 600 crore to push deeper into the US, India and the UK",
+        "source": "Indian Startup News"
+      }
+    ],
+    "daily_brief_1": [
+      {
+        "title": "Shravin Mittal's Unbound to invest half of new $200 million fund in India",
+        "source": "The Economic Times"
+      }
+    ],
+    "daily_brief_2": [
+      {
+        "title": "U.S. Big Tech to Spend $1.2 Trillion on AI Infrastructure, Boosting Demand for Chip Equipment and Power Gear",
+        "source": "BigGo Finance"
+      },
+      {
+        "title": "U.S. Big Tech AI Investment Hits $1.2 Trillion, Opening Export Doors for Korean Semiconductor and Power Equipment",
+        "source": "조선일보"
+      }
+    ],
+    "daily_brief_3": [
+      {
+        "title": "Vedanta Q2FY27 Results: PAT jumps 151% to record ₹6,202 crore, EBITDA margin at 60%",
+        "source": "scanx.trade"
+      }
+    ],
+    "also_today": [
+      {
+        "title": "India’s Gen Z Hustle for A Second Paycheck in Booming Economy",
+        "source": "Bloomberg.com"
+      },
+      {
+        "title": "Cyberattack on Bank of Maharashtra results in 92.5 crore rupees fraud from corporate accounts - India Today",
+        "source": "India Today"
+      },
+      {
+        "title": "Savitar raises $45 million from RMB Capitalworks, plans to grow India team to 1,000",
+        "source": "Indian Startup News"
+      },
+      {
+        "title": "Plutas.ai Raises ₹12.5 Cr Seed Funding for Climate Insurance",
+        "source": "Elets BFSI"
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "India’s new FTAs could unlock $162 bn in exports to developed markets, support 100 mn jobs, says CII",
+        "source": "ThePrint"
+      },
+      {
+        "title": "Amid FTA traffic, govt lens on jumping of tariff lines",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Indian diplomacy likely to face tough year amid global volatility: Experts",
+        "source": "Business Standard"
+      },
+      {
+        "title": "‘India Now Plays On The Front Foot’: Modi Hails Trade Deals At BJP Meet",
+        "source": "Outlook India"
+      },
+      {
+        "title": "Modi says $15 trillion trade opportunity awaits Indian businesses",
+        "source": "Telangana Today"
       }
     ],
     "world_60": [
       {
-        "title": "Global Markets Today, Dec 19: Nasdaq Surges 5.51% This Week, Oil Near $90; What It Means for Nifty",
-        "source": "NiftyTrader"
+        "title": "India trains 60 officials of Central Bank of Sri Lanka under specialised leadership development programme by RBI",
+        "source": "News On AIR"
       },
       {
-        "title": "Asian stocks fall despite a rebound in technology shares on Wall Street",
-        "source": "朝日新聞"
+        "title": "India’s Bond Yields Face Pressure From Oil And The RBI",
+        "source": "Finimize"
       },
       {
-        "title": "Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027",
+        "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+        "source": "CNBC"
+      },
+      {
+        "title": "Senate passes tougher AI chip export controls, raising risks for Nvidia",
+        "source": "TradingView"
+      },
+      {
+        "title": "India’s & Europe’s security interests are closely linked amid growing geopolitical challenges, says EU Foreign Policy Chief | Akashvani News",
+        "source": "News On AIR"
+      },
+      {
+        "title": "GIFT Nifty rises, signals mildly positive start for Sensex, Nifty; Asian markets gain, Brent above $90",
+        "source": "Moneycontrol.com"
+      },
+      {
+        "title": "Gold rises as markets await US inflation data for Fed rate clues",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Global rates, oil prices and inflation to keep Dalal Street on edge",
+        "source": "The Goan"
+      },
+      {
+        "title": "Gold price forecast: Yellow metal rates log 2nd weekly fall | What investors can expect in New Year 2027? Experts views",
         "source": "Livemint"
-      },
-      {
-        "title": "Crude oil tumbles 6% over the week amid tanker attacks in Middle East; gold, silver prices fall; key factors",
-        "source": "Upstox"
-      },
-      {
-        "title": "Gold Price Today: Gold Ends Week Near $3,658 as Fed Hike Bets Threaten Christmas Recovery",
-        "source": "FinanceFeeds"
       }
     ],
     "ipo_desk": [
       {
-        "title": "Carlsberg IPO Subscription Status Day 2: ₹3,672.8 Crore Issue Fully Subscribed as NII Bids Cross 2x",
-        "source": "Kotak Neo"
+        "title": "Carlsberg India IPO Closes Today: Day 3 Bids at 2.32 Times",
+        "source": "Dalal Street Investment Journal"
+      },
+      {
+        "title": "Carlsberg India Limited IPO allotment due December 22",
+        "source": "Multibagg AI"
+      },
+      {
+        "title": "Ecofuel Systems, Neptune Holidaysto open their SME IPOs today; aim to raise Rs 98 crore. Check price bands",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "India's largest power discom MSEDCL plans ₹10,000 crore IPO in March",
+        "source": "Business Standard"
       }
     ],
-    "market_data": "Yahoo Finance (computed, session 2026-12-18)",
+    "market_data": "Yahoo Finance (computed, session 2026-12-21)",
     "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in"
   }
 }
