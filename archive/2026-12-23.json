@@ -1,0 +1,607 @@
+{
+  "updated_ist": "2026-12-23",
+  "cover": {
+    "big_story_teaser": "India's banking liquidity deficit reaches a 17-year high of ₹3.4 lakh crore.",
+    "venture_teaser": "Traya raises ₹500 crore in Series C funding at a ₹3,200 crore valuation.",
+    "market_watch_teaser": "As of 2026-12-22 close: Nifty 50 25,465.20 ▼ 0.38%",
+    "daily_brief_teaser": "Aditya Birla completes Sprng Energy deal; oil prices rise on Middle East risks.",
+    "inbrief_2": "Sprng Energy deal completed",
+    "inbrief_3": "Oil prices climb past $93",
+    "inbrief_4": "Traya secures Series C funding",
+    "inbrief_1": "Canada-India FTA Covers 95% Trade"
+  },
+  "big_story": {
+    "headline": "Banking Liquidity Hits 17-Year Deficit",
+    "subhead": "BANKING SYSTEM LIQUIDITY DEFICIT HITS A 17-YEAR HIGH OF ₹3.4 LAKH CRORE AMID RBI FX TALKS",
+    "paragraphs": [
+      "India's banking liquidity deficit has spiked to a 17-year high of ₹3.4 lakh crore, signaling severe cash tightness across commercial lenders. The sharp contraction in systemic cash comes as financial institutions navigate seasonal credit demand and liquidity drains. Market participants are watching money market operations closely as interbank borrowing conditions tighten.",
+      "The central bank is navigating a delicate policy challenge to maintain monetary stability. Reports indicate that the Reserve Bank of India has consulted commercial banks on strategies to rebuild foreign exchange reserves without hurting the Indian rupee. Managing domestic cash shortages while protecting currency stability requires carefully calibrated market operations.",
+      "A prolonged liquidity deficit can exert upward pressure on short-term borrowing costs for corporations and individual borrowers. Financial analysts will be watching upcoming central bank interventions to see how liquidity conditions are managed. Lenders may eventually need to adjust deposit rates to attract funding and support credit growth."
+    ],
+    "pullbox": "With the banking liquidity deficit reaching ₹3.4 lakh crore, the Reserve Bank of India faces a balancing act between supporting domestic credit needs and keeping the rupee stable.",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+      "alt": "Reserve Bank of India"
+    }
+  },
+  "explains": {
+    "title": "What is Banking Liquidity Deficit?",
+    "paragraphs": [
+      "A banking liquidity deficit occurs when commercial banks collectively require more cash from the central bank than they hold in excess reserves. This situation typically arises when government tax collections absorb funds from the banking system or currency in circulation rises.",
+      "To bridge this gap, banks borrow funds overnight from the central bank through short-term liquidity operations. If systemic cash remains tight, borrowing costs rise across financial markets, influencing corporate loans and interest rates."
+    ]
+  },
+  "venture_vault": {
+    "paragraphs": [
+      "Hair health startup Traya has raised ₹500 crore in a Series C funding round led by Verlinvest at a valuation of ₹3,200 crore. The deal features a 70% secondary transaction, giving early backers an exit while setting the haircare brand on an aggressive expansion path. Traya recently reported revenues of ₹585 crore, reflecting strong demand in specialized consumer wellness.",
+      "The fresh investment will support Traya as it expands its product lines and distribution network across India. Backing from global growth investor Verlinvest highlights steady investor interest in tech-enabled consumer healthcare brands that demonstrate strong revenue growth."
+    ]
+  },
+  "market_watch": {
+    "indian": [
+      {
+        "name": "Sensex",
+        "value": "82,756.25 ▼ 0.63%",
+        "dir": "down",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "Nifty 50",
+        "value": "25,465.20 ▼ 0.38%",
+        "dir": "down",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "Nifty Bank",
+        "value": "62,739.00 ▼ 0.27%",
+        "dir": "down",
+        "session_date": "2026-12-22"
+      }
+    ],
+    "asian": [
+      {
+        "name": "Nikkei 225",
+        "value": "61,438.76 ▲ 1.58%",
+        "dir": "up",
+        "session_date": "2026-12-21"
+      },
+      {
+        "name": "Hang Seng",
+        "value": "22,214.80 ▲ 0.95%",
+        "dir": "up",
+        "session_date": "2026-12-21"
+      },
+      {
+        "name": "Shanghai Comp.",
+        "value": "3,624.26 ▲ 0.12%",
+        "dir": "up",
+        "session_date": "2026-12-21"
+      }
+    ],
+    "european": [
+      {
+        "name": "FTSE 100",
+        "value": "10,802.32 ▲ 0.45%",
+        "dir": "up",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "DAX",
+        "value": "25,939.93 ▲ 0.59%",
+        "dir": "up",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "CAC 40",
+        "value": "8,267.09 ▲ 0.55%",
+        "dir": "up",
+        "session_date": "2026-12-22"
+      }
+    ],
+    "us": [
+      {
+        "name": "S&P 500",
+        "value": "7,318.07 ▼ 0.42%",
+        "dir": "down",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,745.98 ▼ 1.08%",
+        "dir": "down",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,781.23 ▼ 0.04%",
+        "dir": "down",
+        "session_date": "2026-12-22"
+      }
+    ],
+    "global": [
+      {
+        "name": "Dollar Index",
+        "value": "106.16 ▼ 0.12%",
+        "dir": "down",
+        "session_date": "2026-12-21"
+      },
+      {
+        "name": "Brent Crude",
+        "value": "$93.90/bbl",
+        "dir": "up",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,607/oz",
+        "dir": "down",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "US 10Y Yield",
+        "value": "5.01% ▲ 0.1 bp",
+        "dir": "up",
+        "session_date": "2026-12-22"
+      }
+    ],
+    "losers": [
+      "Asian Paints",
+      "SBI Life",
+      "Shriram Finance"
+    ],
+    "winners": [
+      "Titan",
+      "JSW Steel",
+      "TCS"
+    ],
+    "snapshot_strip": "Pharma and IT led; Media and FMCG lagged as the Nifty fell 0.38%",
+    "date_label": "DEC 2026",
+    "close_label": "CLOSE OF DEC 22",
+    "session_date": "2026-12-22",
+    "ipo_desk": [
+      {
+        "name": "Carlsberg India",
+        "note": "Issue oversubscribed on final day"
+      },
+      {
+        "name": "Oswal Cables",
+        "note": "Issue to launch on Dec 28"
+      },
+      {
+        "name": "Svatantra Microfin",
+        "note": "Microfinance lender makes D-Street debut"
+      }
+    ]
+  },
+  "data_desk": {
+    "commodities": [
+      {
+        "name": "Gold",
+        "unit": "$/oz",
+        "price": "3,607",
+        "day": "▼ 0.79%",
+        "week": "▼ 3.50%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,4.4 8.3,9.8 12.4,9.7 16.6,11.3 20.7,10.7 24.8,16.4 29.0,19.1 33.1,27.0 37.2,20.7 41.4,24.8 45.5,26.0 49.7,21.2 53.8,20.0 57.9,21.8 62.1,19.3 66.2,15.1 70.3,14.5 74.5,14.4 78.6,13.9 82.8,13.6 86.9,16.3 91.0,16.4 95.2,18.9 99.3,16.6 103.4,21.2 107.6,16.8 111.7,19.4 115.9,21.4 120.0,22.7\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"22.7\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "Silver",
+        "unit": "$/oz",
+        "price": "40.98",
+        "day": "▼ 2.26%",
+        "week": "▼ 4.57%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,4.6 4.1,3.0 8.3,6.9 12.4,8.8 16.6,13.3 20.7,12.3 24.8,17.0 29.0,18.3 33.1,25.0 37.2,20.7 41.4,25.6 45.5,27.0 49.7,20.7 53.8,21.2 57.9,21.4 62.1,18.5 66.2,15.1 70.3,15.6 74.5,17.7 78.6,17.1 82.8,16.0 86.9,19.2 91.0,20.4 95.2,23.6 99.3,21.1 103.4,24.3 107.6,20.4 111.7,21.5 115.9,23.2 120.0,25.1\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"25.1\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "Brent Crude",
+        "unit": "$/bbl",
+        "price": "93.90",
+        "day": "▲ 3.63%",
+        "week": "▲ 12.90%",
+        "dir": "up",
+        "dir_week": "up",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,11.2 4.1,8.8 8.3,3.0 12.4,3.0 16.6,9.4 20.7,8.1 24.8,10.4 29.0,10.3 33.1,9.2 37.2,15.3 41.4,11.4 45.5,5.3 49.7,3.8 53.8,3.3 57.9,5.0 62.1,4.0 66.2,8.5 70.3,11.0 74.5,14.3 78.6,12.6 82.8,14.6 86.9,13.7 91.0,24.0 95.2,24.0 99.3,27.0 103.4,21.3 107.6,14.7 111.7,14.0 115.9,12.9 120.0,6.7\" fill=\"none\" stroke=\"#4c7a2e\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"6.7\" r=\"2.4\" fill=\"#4c7a2e\"/></svg>",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "WTI Crude",
+        "unit": "$/bbl",
+        "price": "84.34",
+        "day": "▲ 2.93%",
+        "week": "▲ 10.86%",
+        "dir": "up",
+        "dir_week": "up",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,8.1 4.1,7.2 8.3,3.0 12.4,3.3 16.6,8.7 20.7,8.2 24.8,13.4 29.0,13.5 33.1,12.0 37.2,19.2 41.4,15.7 45.5,12.6 49.7,13.7 53.8,15.0 57.9,7.4 62.1,6.3 66.2,11.3 70.3,13.6 74.5,16.6 78.6,15.2 82.8,15.8 86.9,15.9 91.0,24.9 95.2,24.3 99.3,27.0 103.4,22.7 107.6,16.7 111.7,17.2 115.9,15.9 120.0,11.3\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"11.3\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-22"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Embassy REIT",
+        "price": "₹422.56",
+        "day": "▲ 0.18%",
+        "week": "▼ 1.70%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-21"
+      },
+      {
+        "name": "Nexus Select REIT",
+        "price": "₹161.94",
+        "day": "▼ 0.15%",
+        "week": "▼ 0.22%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-21"
+      },
+      {
+        "name": "Mindspace REIT",
+        "price": "₹508.25",
+        "day": "▲ 0.31%",
+        "week": "▲ 1.84%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-21"
+      },
+      {
+        "name": "Brookfield REIT",
+        "price": "₹318.39",
+        "day": "▲ 0.17%",
+        "week": "▲ 0.87%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-21"
+      },
+      {
+        "name": "PowerGrid InvIT",
+        "price": "₹92.35",
+        "day": "▼ 0.33%",
+        "week": "▼ 2.11%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-22"
+      }
+    ],
+    "caps": [
+      {
+        "name": "Nifty 50",
+        "tag": "Large cap",
+        "level": "25,465.20",
+        "day": -0.38,
+        "week": -1.68,
+        "month": -1.3,
+        "day_txt": "▼ 0.38%",
+        "week_txt": "▼ 1.68%",
+        "month_txt": "▼ 1.30%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "down",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "Nifty Midcap 150",
+        "tag": "Mid cap",
+        "level": "22,422.35",
+        "day": -0.62,
+        "week": -1.77,
+        "month": -1.44,
+        "day_txt": "▼ 0.62%",
+        "week_txt": "▼ 1.77%",
+        "month_txt": "▼ 1.44%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "down",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "Nifty Smallcap 250",
+        "tag": "Small cap",
+        "level": "17,815.45",
+        "day": -1.04,
+        "week": -1.23,
+        "month": 0.17,
+        "day_txt": "▼ 1.04%",
+        "week_txt": "▼ 1.23%",
+        "month_txt": "▲ 0.17%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "up",
+        "session_date": "2026-12-22"
+      }
+    ],
+    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"100.0\" width=\"22\" height=\"13.3\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"125.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.4</text><rect x=\"62.3\" y=\"100.0\" width=\"22\" height=\"58.8\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"170.8\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.7</text><rect x=\"90.3\" y=\"100.0\" width=\"22\" height=\"45.5\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"157.5\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.3</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"100.0\" width=\"22\" height=\"21.7\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"133.7\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.6</text><rect x=\"169.0\" y=\"100.0\" width=\"22\" height=\"62.0\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"174.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.8</text><rect x=\"197.0\" y=\"100.0\" width=\"22\" height=\"50.4\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"162.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.4</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"100.0\" width=\"22\" height=\"36.4\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"148.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.0</text><rect x=\"275.7\" y=\"100.0\" width=\"22\" height=\"43.1\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"155.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.2</text><rect x=\"303.7\" y=\"94.0\" width=\"22\" height=\"6.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"89.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+0.2</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
+    "funds": [
+      {
+        "name": "ICICI Pru Large Cap",
+        "cat": "Large cap",
+        "nav": "₹124.81",
+        "day": "▼ 0.49%",
+        "week": "▼ 1.72%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "MO Midcap 150 Index",
+        "cat": "Mid cap",
+        "nav": "₹40.74",
+        "day": "▼ 0.63%",
+        "week": "▼ 1.77%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "Nippon Small Cap",
+        "cat": "Small cap",
+        "nav": "₹204.35",
+        "day": "▼ 0.75%",
+        "week": "▼ 0.90%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-22"
+      },
+      {
+        "name": "Parag Parikh Flexi Cap",
+        "cat": "Flexi cap",
+        "nav": "₹96.42",
+        "day": "▼ 0.12%",
+        "week": "▼ 0.61%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-21"
+      }
+    ],
+    "date_label": "DEC 2026",
+    "close_label": "CLOSE OF DEC 22",
+    "session_date": "2026-12-22",
+    "nav_label": "NAVS AS OF DEC 21"
+  },
+  "daily_brief": {
+    "story_1": {
+      "kicker": "Corporate | Clean Energy",
+      "headline": "Aditya Birla Group Buys Sprng Energy",
+      "paragraphs": [
+        "Aditya Birla Group has completed its acquisition of Sprng Energy from Shell for ₹17,200 crore. The transaction significantly expands the conglomerate's footprint in the green energy domain. Through this transaction, the group builds a renewable platform with 9.3 GW of capacity.",
+        "The asset transfer marks one of the largest clean energy acquisitions in recent months. It enhances the platform's execution capability across operational and pipeline solar and wind projects."
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Andasol_Guadix_4.jpg/3840px-Andasol_Guadix_4.jpg",
+        "alt": "Renewable energy"
+      }
+    },
+    "story_2": {
+      "kicker": "Global | Commodities",
+      "headline": "Oil Prices Rise Above $93 Amid Risks",
+      "paragraphs": [
+        "Crude oil prices surged as escalating shipping risks in the Middle East rattled commodity markets. Brent Crude rose 3.63% to reach $93.90/bbl during the session. The uptick in oil benchmark prices came alongside heightened concerns over energy supply routes.",
+        "The sudden surge in energy costs weighed on global equities, contributing to pullbacks across major indices. Investors remain cautious as geopolitical tensions add pressure to global economic growth."
+      ]
+    },
+    "story_3": {
+      "kicker": "Startups | Series C",
+      "headline": "Traya Secures ₹500 Crore Funding",
+      "paragraphs": [
+        "Haircare startup Traya has raised ₹500 crore in Series C funding led by Verlinvest at a valuation of ₹3,200 crore. The transaction includes a 70% secondary deal component as the brand prepares for further expansion. Traya reported ₹585 crore in revenue alongside the capital raise."
+      ]
+    },
+    "also_today": {
+      "items": [
+        "GQG Partners sells Adani Enterprises stake worth over ₹10,000 crore.",
+        "India nears ₹33,000 crore deal for 3 Scorpene submarines with 60% local content.",
+        "Havells India reports net profit up 11.1% YoY to ₹353 crore in Q2.",
+        "Canada and India conclude landmark trade deal covering over 95 percent of bilateral trade."
+      ]
+    }
+  },
+  "geopolitics": {
+    "kicker": "India | Canada Trade",
+    "headline": "India, Canada Seal Landmark Trade Deal Covering 95% Trade",
+    "paragraphs": [
+      "India and Canada have concluded a landmark free trade agreement covering over 95 percent of bilateral trade. Union Commerce Minister Piyush Goyal emphasized that domestic interests remain intact within the deal. The agreement forms part of a broader strategy by New Delhi to build stronger trade alliances in the West to counter China's economic dominance.",
+      "The pact is expected to open up new market opportunities for Indian exporters while protecting key domestic sectors. However, businesses must now navigate sector-specific regulatory norms and operational guidelines as implementation details unfold. The move underscores India's accelerating efforts to deepen trade integration with key global economies."
+    ],
+    "world_60": [
+      "Pak PM admits at a Muscat event that India's economy got ahead while Pakistan just watched.",
+      "India nears a ₹33,000 crore deal for three Scorpene submarines featuring 60% local content.",
+      "Nvidia and OpenAI hire energy traders to secure power supplies for expanding AI data centres.",
+      "Bangladesh PM Tarique Rahman bars ministers from making unapproved foreign policy statements.",
+      "US stocks drop as Nvidia sinks 4.6% amid fears of new chip curbs and rising oil prices."
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/3840px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+      "alt": "New Delhi"
+    }
+  },
+  "more": {
+    "big_story": [
+      {
+        "headline": "India to Become $30-Trillion Economy by 2047, Says Piyush Goyal",
+        "text": "Commerce Minister Piyush Goyal announced that India is on track to become a 30-trillion-dollar economy by 2047. Speaking on the nation's long-term economic growth trajectory, Goyal emphasized structural reforms and domestic expansion as key drivers. For Indian markets and youth, this target underscores massive future investment opportunities and long-term economic stability.",
+        "source": "bfsi.economictimes.indiatimes.com",
+        "published": "23 Dec 01:12 IST"
+      },
+      {
+        "headline": "Blackstone to Proceed With ₹5,000 Crore Investment in IIFL Finance",
+        "text": "Global private equity firm Blackstone is moving forward with its ₹5,000 crore investment in IIFL Finance despite a tax notice of up to ₹9,292 crore against the firm. The deal signals sustained foreign institutional confidence in Indian non-banking financial companies even amid regulatory scrutiny. It reinforces resilience across the domestic financial services sector.",
+        "source": "Business Today",
+        "published": "22 Dec 11:49 IST"
+      }
+    ],
+    "venture_vault": [
+      {
+        "headline": "Metafin Secures Rs 150 Crore in Series B Round Led by Lightrock",
+        "text": "Cleantech financing startup Metafin has raised Rs 150 crore in a Series B funding round led by investment firm Lightrock. The capital infusion will help expand solar financing solutions for micro, small, and medium enterprises across rural and semi-urban India. The deal highlights growing investor appetites for green energy financing solutions in India's startup ecosystem.",
+        "source": "https://ascendants.in/",
+        "published": "22 Dec 16:24 IST"
+      },
+      {
+        "headline": "Carlsberg India IPO Subscribed 65x on Final Bidding Day",
+        "text": "The initial public offering of Carlsberg India saw robust investor demand, getting subscribed 65 times on the final day of bidding. The retail portion of the issue was booked nearly 8 times, signaling strong enthusiasm among retail participants. The overwhelming response underscores market appetite for consumer-facing corporate listings in India.",
+        "source": "Moneycontrol.com",
+        "published": "21 Dec 10:59 IST"
+      }
+    ],
+    "geopolitics": [
+      {
+        "headline": "India and European Union Seal Historic Free Trade Agreement",
+        "text": "India and the European Union have sealed a historic free trade agreement accompanied by a labor mobility pact aimed at empowering young professionals. With nearly half of India's population under 30, New Delhi is leveraging labor mobility across 20 countries to boost global influence and create international career avenues for Indian youth.",
+        "source": "Facebook",
+        "published": "22 Dec 21:02 IST"
+      },
+      {
+        "headline": "Aemetis India Obtains ISCC EU Certification for European Biodiesel Sales",
+        "text": "Renewable fuels company Aemetis India has secured International Sustainability and Carbon Certification (ISCC EU) for exporting biodiesel to Europe. The certification enables the firm to expand its green energy footprint in European markets while bolstering India's position as a sustainable fuel exporter. It highlights rising global demand for Indian clean energy products.",
+        "source": "Biodiesel Magazine",
+        "published": "23 Dec 01:41 IST"
+      }
+    ]
+  },
+  "sources": {
+    "big_story": [
+      {
+        "title": "India's RBI consults banks on rebuilding FX reserves without hurting rupee, sources say",
+        "source": "Reuters"
+      },
+      {
+        "title": "India’s banking liquidity deficit hits 17-year high of ₹3.4 lakh crore",
+        "source": "ThePrint"
+      }
+    ],
+    "venture_vault": [
+      {
+        "title": "Traya raises ₹500 crore from Verlinvest in Series C; 70% secondary deal puts haircare brand on expansion path",
+        "source": "Storyboard18"
+      },
+      {
+        "title": "Traya Raises ₹500 Crore in Series C Funding from Verlinvest at ₹3,200 Crore Valuation",
+        "source": "Indian Startup Times"
+      },
+      {
+        "title": "{Funding Alert} Hair Health Startup Traya Raises Rs 500 Cr, Reports Rs 585 Cr Revenue",
+        "source": "Indian Retailer"
+      }
+    ],
+    "daily_brief_1": [
+      {
+        "title": "Aditya Birla Group completes ₹17,200 crore Sprng Energy acquisition from Shell",
+        "source": "The Hindu"
+      },
+      {
+        "title": "Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy",
+        "source": "Business Standard"
+      },
+      {
+        "title": "Aditya Birla completes Rs 17,200 crore Sprng Energy acquisition, builds 9.3 GW renewable platform",
+        "source": "The Economic Times"
+      }
+    ],
+    "daily_brief_2": [
+      {
+        "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
+        "source": "Reuters"
+      },
+      {
+        "title": "Oil Prices Rise as Middle East Shipping Risks Escalate",
+        "source": "WSJ"
+      },
+      {
+        "title": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices",
+        "source": "Yahoo Finance"
+      }
+    ],
+    "daily_brief_3": [
+      {
+        "title": "Traya raises ₹500 crore from Verlinvest in Series C; 70% secondary deal puts haircare brand on expansion path",
+        "source": "Storyboard18"
+      },
+      {
+        "title": "Traya Raises ₹500 Crore in Series C Funding from Verlinvest at ₹3,200 Crore Valuation",
+        "source": "Indian Startup Times"
+      },
+      {
+        "title": "{Funding Alert} Hair Health Startup Traya Raises Rs 500 Cr, Reports Rs 585 Cr Revenue",
+        "source": "Indian Retailer"
+      }
+    ],
+    "also_today": [
+      {
+        "title": "GQG Partners Sells Adani Enterprises Stake Worth Over ₹10,000 Crore, India Portfolio Allocation Falls Below 13%",
+        "source": "Kotak Neo"
+      },
+      {
+        "title": "Havells India Q2FY27 Results: Net profit up 11.1% YoY to ₹353 crore",
+        "source": "scanx.trade"
+      },
+      {
+        "title": "India Nears ₹33,000 Crore Deal For 3 More Scorpene Submarines With 60% Local Content",
+        "source": "Marine Insight"
+      },
+      {
+        "title": "Canada, India conclude landmark free trade deal covering over 95 percent of bilateral trade",
+        "source": "TRT World"
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "Canada, India conclude landmark free trade deal covering over 95 percent of bilateral trade",
+        "source": "TRT World"
+      },
+      {
+        "title": "Domestic interests intact in trade pacts: Piyush Goyal",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "India Finds Trade Allies in West to Counter China’s Dominance",
+        "source": "Bloomberg.com"
+      }
+    ],
+    "world_60": [
+      {
+        "title": "‘India’s economy got ahead, we kept watching,’ Pak PM admits before expatriates at Muscat event | Watch",
+        "source": "WION"
+      },
+      {
+        "title": "India Nears ₹33,000 Crore Deal For 3 More Scorpene Submarines With 60% Local Content",
+        "source": "Marine Insight"
+      },
+      {
+        "title": "Nvidia, OpenAI and other tech giants hire energy traders to power expanding AI data centres",
+        "source": "ETHRWorld"
+      },
+      {
+        "title": "Bangladesh bars ministers from making unapproved foreign policy remarks",
+        "source": "Deccan Herald"
+      },
+      {
+        "title": "US stocks end lower as Nvidia sinks 4.6%; chip curbs and oil price rattle markets",
+        "source": "The Financial Express"
+      }
+    ],
+    "ipo_desk": [
+      {
+        "title": "Carlsberg India IPO subscribed nearly 65 times on final day",
+        "source": "ET Manufacturing"
+      },
+      {
+        "title": "Carlsberg India IPO subscribed 64 times so far on final day; retail portion booked 7 times",
+        "source": "CNBC TV18"
+      },
+      {
+        "title": "Oswal Cables to launch ₹435-crore IPO on Dec 28, price band at ₹100-106",
+        "source": "Business Standard"
+      },
+      {
+        "title": "Svatantra Microfin IPO listing today: Shares of Ananya Birla's microfinance lender to make D-Street debut",
+        "source": "The Economic Times"
+      }
+    ],
+    "market_data": "Yahoo Finance (computed, session 2026-12-22)",
+    "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in"
+  }
+}
