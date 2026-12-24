@@ -6,7 +6,8 @@ session's close, labelled with that session's date. Holidays come from the NSE
 website's live holiday API; if NSE is unreachable, the embedded official NSE
 circulars are used instead: NSE/CMTR/71775 (trading holidays for the calendar
 year 2026) as amended by NSE/CMTR/72260 (15-Jan-2026, Municipal Corporation
-Election in Maharashtra).
+Election in Maharashtra), and NSE/CMTR/78111 (trading holidays for calendar
+year 2027, Circular Ref. No. 173/2026, dated 22-Dec-2026).
 """
 
 import json
@@ -23,6 +24,19 @@ NSE_HOLIDAYS_EMBEDDED = {
         "10-02": "Mahatma Gandhi Jayanti", "10-20": "Dussehra",
         "11-10": "Diwali-Balipratipada",
         "11-24": "Prakash Gurpurb Sri Guru Nanak Dev", "12-25": "Christmas",
+    },
+    2027: {
+        "01-26": "Republic Day", "03-10": "Id-Ul-Fitr (Ramadan Eid)",
+        "03-22": "Holi", "03-26": "Good Friday",
+        "04-14": "Dr. Baba Saheb Ambedkar Jayanti",
+        "04-15": "Shri Ram Navami", "04-19": "Shri Mahavir Jayanti",
+        "05-17": "Bakri Id", "06-16": "Muharram",
+        "10-29": "Diwali Laxmi Pujan",
+        "03-06": "Mahashivratri", "05-01": "Maharashtra Day",
+        "08-15": "Independence Day", "09-04": "Ganesh Chaturthi",
+        "10-02": "Mahatma Gandhi Jayanti", "10-09": "Dussehra",
+        "10-30": "Diwali-Balipratipada",
+        "11-14": "Prakash Gurpurb Sri Guru Nanak Dev", "12-25": "Christmas",
     },
 }
 
