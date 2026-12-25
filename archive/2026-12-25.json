@@ -1,0 +1,571 @@
+{
+  "updated_ist": "2026-12-25",
+  "cover": {
+    "big_story_teaser": "Google bets big on custom chips as search revenue faces pressure",
+    "venture_teaser": "Mainrōse secures ₹15 crore seed funding led by Unilever Ventures",
+    "market_watch_teaser": "As of 2026-12-24 close: Nifty 50 25,280.40 ▼ 0.96%",
+    "daily_brief_teaser": "India's ₹3.25L cr Rafale deal nears final stage; RBI tightens QR payment norms",
+    "inbrief_2": "Rafale deal enters final stage",
+    "inbrief_3": "RBI updates QR payment rules",
+    "inbrief_4": "Tencent overhauls Hunyuan team",
+    "inbrief_1": "India US Tariff May Fall to 11.5%"
+  },
+  "big_story": {
+    "headline": "Google's Silicon Gamble",
+    "subhead": "TECH GIANT BETS ON CUSTOM CHIPS AS CORE SEARCH REVENUE FACES INTENSE PRESSURE",
+    "paragraphs": [
+      "Alphabet's Google is accelerating its investments in custom semiconductor development as its core search revenue encounters increasing market pressure. As artificial intelligence applications transform how users search for information online, traditional advertising models face new structural challenges. To adapt, the technology giant is pouring resources into designing proprietary chips designed to optimize AI performance and reduce operational overhead.",
+      "Designing proprietary silicon allows major technology enterprises to tailor hardware specifically for their neural network architectures and cloud data centers. By reducing reliance on third-party microchip suppliers, Google aims to improve computing efficiency and defend its profit margins. The strategic shift comes as market investors closely scrutinize whether massive capital expenditures on AI infrastructure will generate sufficient long-term financial returns.",
+      "Because artificial intelligence queries demand significantly higher processing power than standard web searches, hardware cost efficiency has become vital for enterprise profitability. Industry analysts are tracking how Google's custom chip strategy impacts its cloud division performance and operating expenses. The initiative reflects a broader movement across Silicon Valley toward vertical integration in computing hardware."
+    ],
+    "pullbox": "By designing custom silicon in-house, tech leaders aim to lower operational costs and safeguard profit margins against rising computing demands.",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg/960px-Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Google Headquarters in Ireland Building Front Entrance"
+    }
+  },
+  "explains": {
+    "title": "What are Custom Semiconductors?",
+    "paragraphs": [
+      "Custom semiconductors are specialized microchips designed by a enterprise specifically for its own software workloads, rather than purchased off the shelf. Unlike general-purpose processors, custom silicon is engineered to optimize speed and energy efficiency for targeted computational tasks such as artificial intelligence.",
+      "In practice, major technology companies deploy custom chips within their data centers to run complex algorithms more cost-effectively. While developing proprietary microchips requires substantial upfront capital investment, it grants firms direct control over their hardware architecture and long-term cost structure."
+    ]
+  },
+  "venture_vault": {
+    "paragraphs": [
+      "Consumer brand Mainrōse has raised ₹15 crore in a seed funding round led by venture capital firm Unilever Ventures. The early-stage capital injection will support the company's growth initiatives and market expansion plans across India.",
+      "Securing backing from Unilever Ventures provides Mainrōse with strategic network access alongside growth capital. The transaction highlights continued investor appetite for early-stage consumer startups targeting emerging market opportunities."
+    ]
+  },
+  "market_watch": {
+    "indian": [
+      {
+        "name": "Sensex",
+        "value": "82,141.19 ▼ 0.99%",
+        "dir": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nifty 50",
+        "value": "25,280.40 ▼ 0.96%",
+        "dir": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nifty Bank",
+        "value": "62,977.10 ▼ 0.02%",
+        "dir": "down",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "asian": [
+      {
+        "name": "Nikkei 225",
+        "value": "60,615.39 ▲ 0.70%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Hang Seng",
+        "value": "22,697.41 ▲ 0.46%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Shanghai Comp.",
+        "value": "3,583.72 ▲ 0.14%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "european": [
+      {
+        "name": "FTSE 100",
+        "value": "10,938.00 ▲ 0.28%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "DAX",
+        "value": "26,305.62 ▲ 1.41%",
+        "dir": "up",
+        "session_date": "2026-12-23"
+      },
+      {
+        "name": "CAC 40",
+        "value": "8,382.20 ▲ 0.32%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "us": [
+      {
+        "name": "S&P 500",
+        "value": "7,430.93 ▲ 0.71%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187.15 ▲ 0.63%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,539.15 ▲ 0.86%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "global": [
+      {
+        "name": "Dollar Index",
+        "value": "106.06 ▼ 0.29%",
+        "dir": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Brent Crude",
+        "value": "$88.22/bbl",
+        "dir": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,647/oz",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "US 10Y Yield",
+        "value": "5.03% ▲ 0.0 bp",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "losers": [
+      "Tech Mahindra",
+      "Hindustan Unilever",
+      "Bharat Electronics"
+    ],
+    "winners": [
+      "Adani Enterprises",
+      "Grasim",
+      "Bajaj Auto"
+    ],
+    "snapshot_strip": "IT and FMCG lagged as the Nifty fell 0.96%",
+    "date_label": "DEC 2026",
+    "close_label": "AS OF THURSDAY'S CLOSE, DEC 24",
+    "session_date": "2026-12-24",
+    "ipo_desk": [
+      {
+        "name": "Supreet Chemicals",
+        "note": "Subscribed 40x on Day 3 of bidding"
+      },
+      {
+        "name": "Sagar Defence Engineering",
+        "note": "Fully booked on final day of bidding"
+      },
+      {
+        "name": "Krishna Buildspace",
+        "note": "Day 3 subscription underway"
+      }
+    ]
+  },
+  "data_desk": {
+    "commodities": [
+      {
+        "name": "Gold",
+        "unit": "$/oz",
+        "price": "3,647",
+        "day": "▲ 0.78%",
+        "week": "▼ 2.35%",
+        "dir": "up",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.1 4.1,3.0 8.3,5.2 12.4,4.4 16.6,12.3 20.7,16.0 24.8,27.0 29.0,18.2 33.1,24.0 37.2,25.7 41.4,19.0 45.5,17.3 49.7,19.7 53.8,16.4 57.9,10.5 62.1,9.7 66.2,9.6 70.3,8.8 74.5,8.5 78.6,12.1 82.8,12.2 86.9,15.7 91.0,12.6 95.2,19.0 99.3,12.8 103.4,16.5 107.6,19.2 111.7,21.1 115.9,20.3 120.0,18.5\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"18.5\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Silver",
+        "unit": "$/oz",
+        "price": "42.75",
+        "day": "▲ 3.12%",
+        "week": "▼ 1.31%",
+        "dir": "up",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,5.3 8.3,10.7 12.4,9.5 16.6,15.0 20.7,16.7 24.8,24.6 29.0,19.5 33.1,25.3 37.2,27.0 41.4,19.5 45.5,20.1 49.7,20.4 53.8,16.9 57.9,12.8 62.1,13.4 66.2,15.9 70.3,15.2 74.5,13.9 78.6,17.7 82.8,19.2 86.9,22.9 91.0,20.0 95.2,23.8 99.3,19.1 103.4,20.5 107.6,22.5 111.7,24.8 115.9,23.6 120.0,20.5\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"20.5\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Brent Crude",
+        "unit": "$/bbl",
+        "price": "88.22",
+        "day": "▼ 2.68%",
+        "week": "▼ 1.61%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,3.0 8.3,9.4 12.4,8.1 16.6,10.4 20.7,10.3 24.8,9.2 29.0,15.3 33.1,11.4 37.2,5.3 41.4,3.8 45.5,3.3 49.7,5.0 53.8,4.0 57.9,8.5 62.1,11.0 66.2,14.3 70.3,12.6 74.5,14.6 78.6,13.7 82.8,24.0 86.9,24.0 91.0,27.0 95.2,21.3 99.3,14.7 103.4,14.0 107.6,12.9 111.7,6.7 115.9,12.8 120.0,17.4\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"17.4\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "WTI Crude",
+        "unit": "$/bbl",
+        "price": "80.93",
+        "day": "▼ 0.44%",
+        "week": "▼ 0.71%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,3.3 8.3,8.7 12.4,8.2 16.6,13.4 20.7,13.5 24.8,12.0 29.0,19.2 33.1,15.7 37.2,12.6 41.4,13.7 45.5,15.0 49.7,7.4 53.8,6.3 57.9,11.3 62.1,13.6 66.2,16.6 70.3,15.2 74.5,15.8 78.6,15.9 82.8,24.9 86.9,24.3 91.0,27.0 95.2,22.7 99.3,16.7 103.4,17.2 107.6,15.9 111.7,11.3 115.9,17.1 120.0,17.8\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"17.8\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Embassy REIT",
+        "price": "₹427.95",
+        "day": "▲ 1.84%",
+        "week": "▼ 0.25%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-23"
+      },
+      {
+        "name": "Nexus Select REIT",
+        "price": "₹160.77",
+        "day": "▲ 0.21%",
+        "week": "▼ 1.05%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-23"
+      },
+      {
+        "name": "Mindspace REIT",
+        "price": "₹509.99",
+        "day": "▼ 0.37%",
+        "week": "▲ 2.00%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-23"
+      },
+      {
+        "name": "Brookfield REIT",
+        "price": "₹316.72",
+        "day": "▲ 0.10%",
+        "week": "▼ 0.05%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-23"
+      },
+      {
+        "name": "PowerGrid InvIT",
+        "price": "₹91.96",
+        "day": "▼ 0.74%",
+        "week": "▼ 0.58%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "caps": [
+      {
+        "name": "Nifty 50",
+        "tag": "Large cap",
+        "level": "25,280.40",
+        "day": -0.96,
+        "week": -1.48,
+        "month": -2.09,
+        "day_txt": "▼ 0.96%",
+        "week_txt": "▼ 1.48%",
+        "month_txt": "▼ 2.09%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nifty Midcap 150",
+        "tag": "Mid cap",
+        "level": "22,295.55",
+        "day": -0.92,
+        "week": -1.89,
+        "month": -1.31,
+        "day_txt": "▼ 0.92%",
+        "week_txt": "▼ 1.89%",
+        "month_txt": "▼ 1.31%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nifty Smallcap 250",
+        "tag": "Small cap",
+        "level": "17,874.45",
+        "day": -0.54,
+        "week": -0.95,
+        "month": 1.38,
+        "day_txt": "▼ 0.54%",
+        "week_txt": "▼ 0.95%",
+        "month_txt": "▲ 1.38%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "up",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"100.0\" width=\"22\" height=\"28.5\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"140.5\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.0</text><rect x=\"62.3\" y=\"100.0\" width=\"22\" height=\"43.9\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"155.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.5</text><rect x=\"90.3\" y=\"100.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"174.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-2.1</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"100.0\" width=\"22\" height=\"27.3\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"139.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.9</text><rect x=\"169.0\" y=\"100.0\" width=\"22\" height=\"56.1\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"168.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.9</text><rect x=\"197.0\" y=\"100.0\" width=\"22\" height=\"38.9\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"150.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.3</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"100.0\" width=\"22\" height=\"16.0\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"128.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.5</text><rect x=\"275.7\" y=\"100.0\" width=\"22\" height=\"28.2\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"140.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.9</text><rect x=\"303.7\" y=\"59.1\" width=\"22\" height=\"40.9\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"54.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.4</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
+    "funds": [
+      {
+        "name": "ICICI Pru Large Cap",
+        "cat": "Large cap",
+        "nav": "₹125.01",
+        "day": "▲ 0.16%",
+        "week": "▼ 0.95%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-23"
+      },
+      {
+        "name": "MO Midcap 150 Index",
+        "cat": "Mid cap",
+        "nav": "₹40.51",
+        "day": "▼ 0.92%",
+        "week": "▼ 1.89%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nippon Small Cap",
+        "cat": "Small cap",
+        "nav": "₹204.82",
+        "day": "▼ 0.52%",
+        "week": "▼ 0.79%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Parag Parikh Flexi Cap",
+        "cat": "Flexi cap",
+        "nav": "₹96.32",
+        "day": "▲ 0.09%",
+        "week": "▲ 0.45%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-23"
+      }
+    ],
+    "date_label": "DEC 2026",
+    "close_label": "AS OF THURSDAY'S CLOSE, DEC 24",
+    "session_date": "2026-12-24",
+    "nav_label": "NAVS AS OF DEC 23"
+  },
+  "daily_brief": {
+    "story_1": {
+      "kicker": "India | Defence Procurement",
+      "headline": "₹3.25 Lakh Cr Rafale Deal Enters Final Stage",
+      "paragraphs": [
+        "India's massive ₹3.25 lakh crore deal for 114 Rafale fighter jets has entered its final stage of negotiations. The procurement framework emphasizes significant local contribution to build domestic defense manufacturing capacity.",
+        "The deal marks a crucial push toward national self-reliance in military hardware. In addition to jet induction, domestic industrial partners expect substantial work packages as final contract terms are formalized."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mumbai_Bandra-Worli_Sea_Link.jpg",
+        "alt": "Mumbai"
+      }
+    },
+    "story_2": {
+      "kicker": "India | Banking Regulation",
+      "headline": "RBI Overhauls Payment Rules and QR Code Norms",
+      "paragraphs": [
+        "The Reserve Bank of India has consolidated existing regulations governing payment systems while instituting fresh restrictions on QR code operations. The central bank's updated framework seeks to enhance digital payment oversight across all merchant channels.",
+        "Under the revised guidelines, payment system operators face stricter compliance standards and digital monitoring mandates. The regulatory update comes as digital transaction adoption continues to expand rapidly across domestic retail networks."
+      ]
+    },
+    "story_3": {
+      "kicker": "Global | Artificial Intelligence",
+      "headline": "Tencent Restructures AI Team in Tech Race",
+      "paragraphs": [
+        "Chinese technology giant Tencent has restructured its Hunyuan artificial intelligence development team amid an intensifying industry race. The reorganization aims to streamline technical workflows and speed up model deployment across its platform ecosystem."
+      ]
+    },
+    "also_today": {
+      "items": [
+        "Cholamandalam Investment and Finance Company successfully closed its ₹2,999 crore QIP placement.",
+        "India's annual exports reached a record $863.1 billion in FY26 supported by new trade agreements.",
+        "Somany Ceramics plans to lift its sanitaryware business stake to 76% for ₹18.43 crore.",
+        "Vahdam India denied ITC acquisition reports while targeting ₹500 crore revenue in FY27."
+      ]
+    }
+  },
+  "geopolitics": {
+    "kicker": "India x US | Trade & Tariffs",
+    "headline": "Effective US Tariff on India Could Fall to 11.5%",
+    "paragraphs": [
+      "India's effective US tariff rate could drop to 11.5% following a new trade deal, according to an RBI bulletin. The prospective tariff cut comes as India's total exports touched a record $863.1 billion in FY26, boosted by trade agreements with the UAE, UK, and Australia. Speaking at the Bloomberg New Economy Forum, External Affairs Minister S. Jaishankar described India not as a middle power, but as a power in the middle navigating global trade dynamics.",
+      "The expected tariff relief comes at a crucial moment for Indian exporters looking to secure market access in North America. However, policy experts note that bilateral trade concessions must be carefully managed against domestic industrial interests. As global markets face interest rate and crude oil volatility, reduced trade barriers with the US could provide momentum for India's trade expansion in 2027."
+    ],
+    "world_60": [
+      "China warns US chip bill violates Trump-Xi understanding, threatening fresh trade retaliation.",
+      "Sensex falls nearly 700 points as rising crude prices and FPI outflows weigh on Indian markets.",
+      "US Fed projected to raise interest rates twice in early 2027 as inflation stays elevated.",
+      "Rapido eyes an IPO in FY28 while broader Indian startup funding remains flat.",
+      "US crude oil falls 3.3% following a sharp jump in inventories."
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+      "alt": "Reserve Bank of India"
+    }
+  },
+  "more": {
+    "big_story": [
+      {
+        "headline": "Aditya Birla Group Closes ₹17,200 Cr Sprng Energy Acquisition",
+        "text": "Aditya Birla Group has completed the ₹17,200 crore acquisition of Sprng Energy, significantly expanding its green energy portfolio. The massive transaction underscores the growing momentum of corporate investments in India's clean energy transition. This move positions the Indian conglomerate as a key player in supporting the nation's ambitious renewable power capacity targets.",
+        "source": "ET Chemicals",
+        "published": "24 Dec 09:03 IST"
+      },
+      {
+        "headline": "Accel Partners India Pours ₹100 Crore Into BookMyShow Parent",
+        "text": "Accel Partners India has invested ₹100 crore in Bigtree Entertainment, the parent company operating ticket booking platform BookMyShow.com. This transaction represents the largest investment in India made by the Silicon Valley venture firm. The deal signals sustained confidence in India's digital entertainment economy and consumer-facing tech platforms.",
+        "source": "The Economic Times",
+        "published": "24 Dec 19:16 IST"
+      }
+    ],
+    "venture_vault": [
+      {
+        "headline": "Atomgrid Secures ₹20 Crore Funding From Aavishkaar Capital",
+        "text": "Specialty chemicals startup Atomgrid has secured ₹20 crore in funding from venture capital firm Aavishkaar Capital. The fresh capital injection will help the startup scale its operations and enhance supply chain efficiency. The investment highlights growing investor interest in domestic specialty chemical manufacturing and innovation across India.",
+        "source": "Indian Startup News",
+        "published": "24 Dec 17:23 IST"
+      },
+      {
+        "headline": "Carlsberg India Shares End 18.54% Above IPO Price on Market Debut",
+        "text": "Carlsberg India made a strong debut on the stock exchanges, closing 18.54% above its IPO issue price. Strong investor demand during the bidding period fueled the gains on D-Street. The successful listing underscores resilient public market sentiment for established consumer sector offerings in India.",
+        "source": "Multibagg AI",
+        "published": "25 Dec 03:27 IST"
+      }
+    ],
+    "geopolitics": [
+      {
+        "headline": "Shashi Tharoor Praises India's Foreign Trade Deals Signed in 2026",
+        "text": "Senior parliamentarian Shashi Tharoor highlighted India's free trade agreements signed in 2026 as remarkable achievements for the nation's diplomacy. The statement reflects bipartisan recognition of India's active foreign trade push throughout the year. Securing favorable trade terms remains vital for boosting domestic exports and economic growth.",
+        "source": "ETLegalWorld",
+        "published": "24 Dec 14:14 IST"
+      },
+      {
+        "headline": "India’s Exports Touch $862.8 Billion in FY26 Trade Review",
+        "text": "According to the Commerce Ministry's year-end review, India’s total exports reached $862.8 billion in FY26 as the government expanded its global trade partnerships. The achievement reflects the impact of newly negotiated trade deals and foreign market access initiatives. Expanding export channels strengthens India's trade balance and economic leverage.",
+        "source": "Revoi.in",
+        "published": "24 Dec 13:32 IST"
+      }
+    ]
+  },
+  "sources": {
+    "big_story": [
+      {
+        "title": "Google Bets Big on Chips With Search Revenue Under Pressure",
+        "source": "Bloomberg.com"
+      }
+    ],
+    "venture_vault": [
+      {
+        "title": "Mainrōse Raises Rs 15 Crore in Seed Funding Led by Unilever Ventures",
+        "source": "Indian Startup Times"
+      },
+      {
+        "title": "Mainrōse Raises Rs 15 Cr In Seed Funding Led By Unilever Ventures",
+        "source": "https://ascendants.in/"
+      }
+    ],
+    "daily_brief_1": [
+      {
+        "title": "India’s Rafale Deal Worth Rs 3.25 Lakh Crore Enters Final Stage: From 114 Jets to Local Contribution, Check Key Facts",
+        "source": "Jagran Josh"
+      }
+    ],
+    "daily_brief_2": [
+      {
+        "title": "RBI Consolidates Payment System Rules, Introduces New QR Restrictions and Strengthens Digital Payment Oversight",
+        "source": "The Policy Edge"
+      }
+    ],
+    "daily_brief_3": [
+      {
+        "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
+        "source": "South China Morning Post"
+      }
+    ],
+    "also_today": [
+      {
+        "title": "Vahdam India denies ITC acquisition reports; targets Rs 500 crore revenue in FY27",
+        "source": "Exchange4Media"
+      },
+      {
+        "title": "Somany Ceramics to lift sanitaryware stake to 76% for Rs 18.43 crore",
+        "source": "Multibagg AI"
+      },
+      {
+        "title": "Cholamandalam Investment and Finance Company Closes ₹2,999 Crore QIP",
+        "source": "Multibagg AI"
+      },
+      {
+        "title": "India’s exports hit record $863.1 billion in FY26 as FTAs boost trade with UAE, UK and Australia",
+        "source": "DD News"
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "India not a ‘middle power’ but a power in the middle: EAM Jaishankar at Bloomberg New Economy Forum",
+        "source": "DD News"
+      },
+      {
+        "title": "India's effective US tariff could fall to 11.5% after trade deal: RBI bulletin",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "India’s exports hit record $863.1 billion in FY26 as FTAs boost trade with UAE, UK and Australia",
+        "source": "DD News"
+      }
+    ],
+    "world_60": [
+      {
+        "title": "China says US chip bill violates Trump-Xi understanding, warns of fresh trade retaliation",
+        "source": "ANI News"
+      },
+      {
+        "title": "Sensex falls nearly 700 points as rising crude prices, FPI outflows weigh on markets",
+        "source": "DD News"
+      },
+      {
+        "title": "US Fed seen raising interest rates twice more in early 2027 as inflation stays elevated",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Rapido eyes IPO in FY28; Startup funding stays flat",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "US stocks rise while crude oil falls 3.3% on inventory jump",
+        "source": "scanx.trade"
+      }
+    ],
+    "ipo_desk": [
+      {
+        "title": "Supreet Chemicals IPO subscribed 40x; retail category subscribed 15x",
+        "source": "The Financial Express"
+      },
+      {
+        "title": "India's Sagar Defence Engineering IPO fully booked on final day of bidding",
+        "source": "Reuters"
+      },
+      {
+        "title": "Supreet Chemicals and Krishna Buildspace IPOs Day 3: Check subscription status and other key details",
+        "source": "The Economic Times"
+      }
+    ],
+    "market_data": "Yahoo Finance (computed, session 2026-12-24)",
+    "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in"
+  }
+}
