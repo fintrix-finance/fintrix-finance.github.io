@@ -1,40 +1,40 @@
 {
-  "updated_ist": "2026-12-25",
+  "updated_ist": "2026-12-26",
   "cover": {
-    "big_story_teaser": "Google bets big on custom chips as search revenue faces pressure",
-    "venture_teaser": "Mainrōse secures ₹15 crore seed funding led by Unilever Ventures",
+    "big_story_teaser": "SMBC eyes a controlling stake in Yes Bank with a proposed ₹40,000 crore capital boost.",
+    "venture_teaser": "Zouk secures ₹135 crore in Series C funding led by Tata Capital.",
     "market_watch_teaser": "As of 2026-12-24 close: Nifty 50 25,280.40 ▼ 0.96%",
-    "daily_brief_teaser": "India's ₹3.25L cr Rafale deal nears final stage; RBI tightens QR payment norms",
-    "inbrief_2": "Rafale deal enters final stage",
-    "inbrief_3": "RBI updates QR payment rules",
-    "inbrief_4": "Tencent overhauls Hunyuan team",
-    "inbrief_1": "India US Tariff May Fall to 11.5%"
+    "daily_brief_teaser": "Bank credit growth hits 17.2% as Quest Global files draft IPO papers",
+    "inbrief_2": "Bank Credit Growth Hits 17.2%",
+    "inbrief_3": "Quest Global Files for Listing",
+    "inbrief_4": "WeWork India Signs Office Deal",
+    "inbrief_1": "India, US Near Final Trade Deal"
   },
   "big_story": {
-    "headline": "Google's Silicon Gamble",
-    "subhead": "TECH GIANT BETS ON CUSTOM CHIPS AS CORE SEARCH REVENUE FACES INTENSE PRESSURE",
+    "headline": "SMBC Eyes Stake in Yes Bank",
+    "subhead": "JAPAN'S SMBC PLANS A ₹40,000 CRORE CAPITAL INFUSION FOR OVER 51% STAKE IN YES BANK",
     "paragraphs": [
-      "Alphabet's Google is accelerating its investments in custom semiconductor development as its core search revenue encounters increasing market pressure. As artificial intelligence applications transform how users search for information online, traditional advertising models face new structural challenges. To adapt, the technology giant is pouring resources into designing proprietary chips designed to optimize AI performance and reduce operational overhead.",
-      "Designing proprietary silicon allows major technology enterprises to tailor hardware specifically for their neural network architectures and cloud data centers. By reducing reliance on third-party microchip suppliers, Google aims to improve computing efficiency and defend its profit margins. The strategic shift comes as market investors closely scrutinize whether massive capital expenditures on AI infrastructure will generate sufficient long-term financial returns.",
-      "Because artificial intelligence queries demand significantly higher processing power than standard web searches, hardware cost efficiency has become vital for enterprise profitability. Industry analysts are tracking how Google's custom chip strategy impacts its cloud division performance and operating expenses. The initiative reflects a broader movement across Silicon Valley toward vertical integration in computing hardware."
+      "Japan's Sumitomo Mitsui Banking Corporation (SMBC) is aiming to acquire a stake of over 51% in Yes Bank. As part of the prospective transaction, the Japanese financial institution plans a massive ₹40,000 crore capital infusion into the lender. This potential deal marks one of the most prominent strategic foreign investment proposals in the Indian private banking sector.",
+      "The proposed transaction underscores international investor appetite for Indian financial assets and credit growth opportunities. A majority stake acquisition by a major global banking group would provide Yes Bank with substantial financial backing and growth capital. It also demonstrates how international groups are seeking direct controlling stakes in domestic lenders.",
+      "If finalized, the capital injection of ₹40,000 crore will significantly bolster Yes Bank's balance sheet strength and capital adequacy. Industry participants are closely monitoring upcoming corporate disclosures and regulatory evaluation processes. The deal could reshape ownership patterns and strategic alignments across the Indian banking ecosystem."
     ],
-    "pullbox": "By designing custom silicon in-house, tech leaders aim to lower operational costs and safeguard profit margins against rising computing demands.",
+    "pullbox": "SMBC's plan to acquire over 51% of Yes Bank via a ₹40,000 crore infusion signals strong foreign institutional interest in Indian commercial banking.",
     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg/960px-Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "alt": "Google Headquarters in Ireland Building Front Entrance"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mumbai_Bandra-Worli_Sea_Link.jpg",
+      "alt": "Mumbai"
     }
   },
   "explains": {
-    "title": "What are Custom Semiconductors?",
+    "title": "What is a Majority Foreign Acquisition?",
     "paragraphs": [
-      "Custom semiconductors are specialized microchips designed by a enterprise specifically for its own software workloads, rather than purchased off the shelf. Unlike general-purpose processors, custom silicon is engineered to optimize speed and energy efficiency for targeted computational tasks such as artificial intelligence.",
-      "In practice, major technology companies deploy custom chips within their data centers to run complex algorithms more cost-effectively. While developing proprietary microchips requires substantial upfront capital investment, it grants firms direct control over their hardware architecture and long-term cost structure."
+      "A majority foreign acquisition occurs when an international entity buys more than 50% of the equity in a domestic company. This ownership structure grants the acquiring foreign investor voting control and strategic direction over the business.",
+      "In the banking sector, such transactions are subject to rigorous regulatory approvals by central bank regulators. If approved, the incoming capital equity strengthens the bank's liquidity and long-term expansion capacity."
     ]
   },
   "venture_vault": {
     "paragraphs": [
-      "Consumer brand Mainrōse has raised ₹15 crore in a seed funding round led by venture capital firm Unilever Ventures. The early-stage capital injection will support the company's growth initiatives and market expansion plans across India.",
-      "Securing backing from Unilever Ventures provides Mainrōse with strategic network access alongside growth capital. The transaction highlights continued investor appetite for early-stage consumer startups targeting emerging market opportunities."
+      "Consumer lifestyle brand Zouk has successfully raised ₹135 crore in its Series C funding round. The investment round was led by Tata Capital as the startup expands its product offerings and market footprint.",
+      "The newly raised capital will support Zouk's growth objectives and business expansion plans across India. The funding reflects continued venture investor interest in scaling established consumer product startups."
     ]
   },
   "market_watch": {
@@ -61,9 +61,9 @@
     "asian": [
       {
         "name": "Nikkei 225",
-        "value": "60,615.39 ▲ 0.70%",
-        "dir": "up",
-        "session_date": "2026-12-24"
+        "value": "60,245.04 ▼ 0.61%",
+        "dir": "down",
+        "session_date": "2026-12-25"
       },
       {
         "name": "Hang Seng",
@@ -73,9 +73,9 @@
       },
       {
         "name": "Shanghai Comp.",
-        "value": "3,583.72 ▲ 0.14%",
-        "dir": "up",
-        "session_date": "2026-12-24"
+        "value": "3,557.74 ▼ 0.73%",
+        "dir": "down",
+        "session_date": "2026-12-25"
       }
     ],
     "european": [
@@ -160,16 +160,12 @@
     "session_date": "2026-12-24",
     "ipo_desk": [
       {
-        "name": "Supreet Chemicals",
-        "note": "Subscribed 40x on Day 3 of bidding"
+        "name": "Transline Technologies",
+        "note": "Raises Rs 129 crore from anchor investors"
       },
       {
-        "name": "Sagar Defence Engineering",
-        "note": "Fully booked on final day of bidding"
-      },
-      {
-        "name": "Krishna Buildspace",
-        "note": "Day 3 subscription underway"
+        "name": "Quest Global",
+        "note": "Files draft papers for ₹10.7K crore IPO"
       }
     ]
   },
@@ -223,39 +219,39 @@
     "alternatives": [
       {
         "name": "Embassy REIT",
-        "price": "₹427.95",
-        "day": "▲ 1.84%",
-        "week": "▼ 0.25%",
-        "dir": "up",
-        "dir_week": "down",
-        "session_date": "2026-12-23"
+        "price": "₹426.69",
+        "day": "▼ 0.29%",
+        "week": "▲ 0.47%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-24"
       },
       {
         "name": "Nexus Select REIT",
-        "price": "₹160.77",
-        "day": "▲ 0.21%",
-        "week": "▼ 1.05%",
+        "price": "₹163.93",
+        "day": "▲ 1.97%",
+        "week": "▲ 1.20%",
         "dir": "up",
-        "dir_week": "down",
-        "session_date": "2026-12-23"
+        "dir_week": "up",
+        "session_date": "2026-12-24"
       },
       {
         "name": "Mindspace REIT",
-        "price": "₹509.99",
-        "day": "▼ 0.37%",
-        "week": "▲ 2.00%",
+        "price": "₹509.48",
+        "day": "▼ 0.10%",
+        "week": "▲ 1.66%",
         "dir": "down",
         "dir_week": "up",
-        "session_date": "2026-12-23"
+        "session_date": "2026-12-24"
       },
       {
         "name": "Brookfield REIT",
-        "price": "₹316.72",
-        "day": "▲ 0.10%",
-        "week": "▼ 0.05%",
+        "price": "₹317.48",
+        "day": "▲ 0.24%",
+        "week": "▼ 0.35%",
         "dir": "up",
         "dir_week": "down",
-        "session_date": "2026-12-23"
+        "session_date": "2026-12-24"
       },
       {
         "name": "PowerGrid InvIT",
@@ -319,12 +315,12 @@
       {
         "name": "ICICI Pru Large Cap",
         "cat": "Large cap",
-        "nav": "₹125.01",
-        "day": "▲ 0.16%",
-        "week": "▼ 0.95%",
-        "dir": "up",
+        "nav": "₹123.83",
+        "day": "▼ 0.94%",
+        "week": "▼ 1.90%",
+        "dir": "down",
         "dir_week": "down",
-        "session_date": "2026-12-23"
+        "session_date": "2026-12-24"
       },
       {
         "name": "MO Midcap 150 Index",
@@ -349,220 +345,212 @@
       {
         "name": "Parag Parikh Flexi Cap",
         "cat": "Flexi cap",
-        "nav": "₹96.32",
-        "day": "▲ 0.09%",
-        "week": "▲ 0.45%",
-        "dir": "up",
-        "dir_week": "up",
-        "session_date": "2026-12-23"
+        "nav": "₹95.64",
+        "day": "▼ 0.71%",
+        "week": "▼ 0.83%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
       }
     ],
     "date_label": "DEC 2026",
     "close_label": "AS OF THURSDAY'S CLOSE, DEC 24",
     "session_date": "2026-12-24",
-    "nav_label": "NAVS AS OF DEC 23"
+    "nav_label": "NAVS AS OF DEC 24"
   },
   "daily_brief": {
     "story_1": {
-      "kicker": "India | Defence Procurement",
-      "headline": "₹3.25 Lakh Cr Rafale Deal Enters Final Stage",
+      "kicker": "India | Banking",
+      "headline": "Bank Credit Growth Rises to 17.2%",
       "paragraphs": [
-        "India's massive ₹3.25 lakh crore deal for 114 Rafale fighter jets has entered its final stage of negotiations. The procurement framework emphasizes significant local contribution to build domestic defense manufacturing capacity.",
-        "The deal marks a crucial push toward national self-reliance in military hardware. In addition to jet induction, domestic industrial partners expect substantial work packages as final contract terms are formalized."
+        "Bank credit growth in India accelerated to 17.2% during the July-September quarter, according to data released by the Reserve Bank of India. The credit expansion reflects steady demand for loans across retail and corporate sectors during the second quarter of the fiscal year.",
+        "The updated figures highlight sustained momentum in commercial lending across the banking system. The Reserve Bank of India reported the performance metrics as part of its quarterly financial review."
       ],
       "image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mumbai_Bandra-Worli_Sea_Link.jpg",
-        "alt": "Mumbai"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+        "alt": "Reserve Bank of India"
       }
     },
     "story_2": {
-      "kicker": "India | Banking Regulation",
-      "headline": "RBI Overhauls Payment Rules and QR Code Norms",
+      "kicker": "India | Markets",
+      "headline": "Quest Global Files Draft Papers for Listing",
       "paragraphs": [
-        "The Reserve Bank of India has consolidated existing regulations governing payment systems while instituting fresh restrictions on QR code operations. The central bank's updated framework seeks to enhance digital payment oversight across all merchant channels.",
-        "Under the revised guidelines, payment system operators face stricter compliance standards and digital monitoring mandates. The regulatory update comes as digital transaction adoption continues to expand rapidly across domestic retail networks."
+        "Quest Global, backed by private equity firm Carlyle, has filed draft prospectus documents for a ₹10.7K crore initial public offering. The proposed listing marks one of the major public issue filings in the engineering research and development services domain.",
+        "The company plans to tap public markets to provide an exit route for existing investors while strengthening its balance sheet. Further details on issue dates and price bands will follow approval from regulatory authorities."
       ]
     },
     "story_3": {
-      "kicker": "Global | Artificial Intelligence",
-      "headline": "Tencent Restructures AI Team in Tech Race",
+      "kicker": "Corporate | Real Estate",
+      "headline": "WeWork India Wins Amgen Contract",
       "paragraphs": [
-        "Chinese technology giant Tencent has restructured its Hunyuan artificial intelligence development team amid an intensifying industry race. The reorganization aims to streamline technical workflows and speed up model deployment across its platform ecosystem."
+        "WeWork India has signed a managed office deal valued at Rs 464-crore with Amgen Technology in Hyderabad. The contract represents a major commercial real estate agreement for flexible workspace solutions in the technology hub."
       ]
     },
     "also_today": {
       "items": [
-        "Cholamandalam Investment and Finance Company successfully closed its ₹2,999 crore QIP placement.",
-        "India's annual exports reached a record $863.1 billion in FY26 supported by new trade agreements.",
-        "Somany Ceramics plans to lift its sanitaryware business stake to 76% for ₹18.43 crore.",
-        "Vahdam India denied ITC acquisition reports while targeting ₹500 crore revenue in FY27."
+        "India's forex reserves dropped by $1.17 billion to $700.87 billion, according to latest RBI data.",
+        "Indian Bank raised ₹5,000 Crore through the issuance of long term infrastructure bonds.",
+        "Direct-to-consumer brand Zouk secured Rs 135 Cr in Series C funding led by Tata Capital.",
+        "Semiconductor startup C2i Semiconductors raised $15 million in funding led by Peak XV."
       ]
     }
   },
   "geopolitics": {
-    "kicker": "India x US | Trade & Tariffs",
-    "headline": "Effective US Tariff on India Could Fall to 11.5%",
+    "kicker": "India x US | Trade Deal",
+    "headline": "India and US Near Finalization of Bilateral Trade Deal",
     "paragraphs": [
-      "India's effective US tariff rate could drop to 11.5% following a new trade deal, according to an RBI bulletin. The prospective tariff cut comes as India's total exports touched a record $863.1 billion in FY26, boosted by trade agreements with the UAE, UK, and Australia. Speaking at the Bloomberg New Economy Forum, External Affairs Minister S. Jaishankar described India not as a middle power, but as a power in the middle navigating global trade dynamics.",
-      "The expected tariff relief comes at a crucial moment for Indian exporters looking to secure market access in North America. However, policy experts note that bilateral trade concessions must be carefully managed against domestic industrial interests. As global markets face interest rate and crude oil volatility, reduced trade barriers with the US could provide momentum for India's trade expansion in 2027."
+      "Foreign Secretary Misri announced that India and the United States are close to finalizing a bilateral trade agreement. As negotiations enter the final stretch, trade experts are advocating for targeted duty relief to boost Indian competitiveness. Indian Institute of Foreign Trade chief has sought 10% tariff parity for key labor-intensive exports, including garments, leather, footwear, and jewellery.",
+      "Achieving competitive tariff structures is vital for Indian manufacturers seeking to scale up exports to the US market. Exporters hope the finalized pact will reduce trade barriers and strengthen supply-chain integration heading into 2027. However, final signatures remain dependent on resolving remaining market access terms across sensitive export categories."
     ],
     "world_60": [
-      "China warns US chip bill violates Trump-Xi understanding, threatening fresh trade retaliation.",
-      "Sensex falls nearly 700 points as rising crude prices and FPI outflows weigh on Indian markets.",
-      "US Fed projected to raise interest rates twice in early 2027 as inflation stays elevated.",
-      "Rapido eyes an IPO in FY28 while broader Indian startup funding remains flat.",
-      "US crude oil falls 3.3% following a sharp jump in inventories."
+      "US Dollar Index surges nearly 8% for its best year in four, while the Euro plunges 8.8%.",
+      "Beijing warns of countermeasures following new US restrictions on artificial intelligence chips.",
+      "Global oil markets prepare for an expected crude supply surplus entering 2027 after a volatile year.",
+      "Gold prices fall near a three-week low as US Fed rate hike bets strengthen the greenback.",
+      "Wall Street banks project gold prices to rally over 20% in 2027 following a sharp year-end sell-off."
     ],
     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
-      "alt": "Reserve Bank of India"
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/3840px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+      "alt": "New Delhi"
     }
   },
   "more": {
     "big_story": [
       {
-        "headline": "Aditya Birla Group Closes ₹17,200 Cr Sprng Energy Acquisition",
-        "text": "Aditya Birla Group has completed the ₹17,200 crore acquisition of Sprng Energy, significantly expanding its green energy portfolio. The massive transaction underscores the growing momentum of corporate investments in India's clean energy transition. This move positions the Indian conglomerate as a key player in supporting the nation's ambitious renewable power capacity targets.",
-        "source": "ET Chemicals",
-        "published": "24 Dec 09:03 IST"
+        "headline": "Aditya Birla Completes ₹17,200 Cr Sprng Energy Acquisition",
+        "text": "Aditya Birla Group has completed the acquisition of Sprng Energy from Shell in a landmark ₹17,200 crore deal. The acquisition expands Aditya Birla Renewables' portfolio to 9.3 GWp, significantly bolstering its clean energy capacity. This mega-deal highlights the aggressive consolidation and rapid expansion occurring across India's renewable energy sector.",
+        "source": "Livemint",
+        "published": "25 Dec 16:36 IST"
       },
       {
-        "headline": "Accel Partners India Pours ₹100 Crore Into BookMyShow Parent",
-        "text": "Accel Partners India has invested ₹100 crore in Bigtree Entertainment, the parent company operating ticket booking platform BookMyShow.com. This transaction represents the largest investment in India made by the Silicon Valley venture firm. The deal signals sustained confidence in India's digital entertainment economy and consumer-facing tech platforms.",
-        "source": "The Economic Times",
-        "published": "24 Dec 19:16 IST"
+        "headline": "Consortium Wins L1 Bid for India's AMCA Fighter Jet Program",
+        "text": "Shares of Bharat Forge, BEML, and Data Patterns came into focus after their consortium emerged as the lowest bidder (L1) for India's Advanced Medium Combat Aircraft (AMCA) programme. This development marks a key milestone for domestic defense manufacturing. It promises substantial order inflows and boosts the country's push for indigenous military hardware production.",
+        "source": "ETV Bharat",
+        "published": "25 Dec 17:30 IST"
       }
     ],
     "venture_vault": [
       {
-        "headline": "Atomgrid Secures ₹20 Crore Funding From Aavishkaar Capital",
-        "text": "Specialty chemicals startup Atomgrid has secured ₹20 crore in funding from venture capital firm Aavishkaar Capital. The fresh capital injection will help the startup scale its operations and enhance supply chain efficiency. The investment highlights growing investor interest in domestic specialty chemical manufacturing and innovation across India.",
-        "source": "Indian Startup News",
-        "published": "24 Dec 17:23 IST"
+        "headline": "Indian Tech Funding Hits $11.9 Billion in 2026 Despite Deal Slump",
+        "text": "Indian tech startups secured $11.9 billion in total funding during 2026, even as the total number of funding rounds plunged by 38%. The data reflects a shift toward larger funding rounds concentrated in mature companies rather than early-stage bets. This trend signals growing investor caution and maturity in India's evolving venture capital landscape.",
+        "source": "Telegraph India",
+        "published": "26 Dec 07:42 IST"
       },
       {
-        "headline": "Carlsberg India Shares End 18.54% Above IPO Price on Market Debut",
-        "text": "Carlsberg India made a strong debut on the stock exchanges, closing 18.54% above its IPO issue price. Strong investor demand during the bidding period fueled the gains on D-Street. The successful listing underscores resilient public market sentiment for established consumer sector offerings in India.",
-        "source": "Multibagg AI",
-        "published": "25 Dec 03:27 IST"
+        "headline": "Carlsberg India Debuts at 20% Premium on BSE at ₹510 Per Share",
+        "text": "Brewery major Carlsberg India made a stellar debut on the Indian stock exchanges, listing at a 20% premium over its issue price at ₹510 per share on the BSE. Strong investor demand during the bidding period fueled the gains. The successful debut underlines robust retail and institutional confidence in India's consumer and beverage sector growth.",
+        "source": "The Financial Express",
+        "published": "24 Dec 10:00 IST"
       }
     ],
     "geopolitics": [
       {
-        "headline": "Shashi Tharoor Praises India's Foreign Trade Deals Signed in 2026",
-        "text": "Senior parliamentarian Shashi Tharoor highlighted India's free trade agreements signed in 2026 as remarkable achievements for the nation's diplomacy. The statement reflects bipartisan recognition of India's active foreign trade push throughout the year. Securing favorable trade terms remains vital for boosting domestic exports and economic growth.",
-        "source": "ETLegalWorld",
-        "published": "24 Dec 14:14 IST"
+        "headline": "India-Peru WTO Conference Champions Gender Inclusion in Trade",
+        "text": "The Centre for Trade and Investment Law and Chanakya National Law University hosted the first India-Peru Joint WTO Chairs Programme conference focused on gender equality in international trade. The event highlights growing bilateral collaboration between India and Peru. Promoting gender-inclusive trade policies aims to foster equitable global development.",
+        "source": "Sarkaritel.com",
+        "published": "26 Dec 06:28 IST"
       },
       {
-        "headline": "India’s Exports Touch $862.8 Billion in FY26 Trade Review",
-        "text": "According to the Commerce Ministry's year-end review, India’s total exports reached $862.8 billion in FY26 as the government expanded its global trade partnerships. The achievement reflects the impact of newly negotiated trade deals and foreign market access initiatives. Expanding export channels strengthens India's trade balance and economic leverage.",
-        "source": "Revoi.in",
-        "published": "24 Dec 13:32 IST"
+        "headline": "India Targets Export Gains and Supply Chain Competitiveness for 2027",
+        "text": "Trade experts highlight that India is strategically positioning itself to convert recent trade agreements into tangible export gains and enhanced supply-chain competitiveness in 2027. Following key trade pacts, the focus is shifting toward execution and global integration. Strengthening trade execution will be vital for sustaining India's manufacturing and export momentum.",
+        "source": "The Economic Times",
+        "published": "25 Dec 10:59 IST"
       }
     ]
   },
   "sources": {
     "big_story": [
       {
-        "title": "Google Bets Big on Chips With Search Revenue Under Pressure",
-        "source": "Bloomberg.com"
+        "title": "SMBC eyes over 51% stake in Yes Bank, plans Rs 40,000 crore capital infusion",
+        "source": "bfsi.economictimes.indiatimes.com"
       }
     ],
     "venture_vault": [
       {
-        "title": "Mainrōse Raises Rs 15 Crore in Seed Funding Led by Unilever Ventures",
-        "source": "Indian Startup Times"
-      },
-      {
-        "title": "Mainrōse Raises Rs 15 Cr In Seed Funding Led By Unilever Ventures",
-        "source": "https://ascendants.in/"
+        "title": "Zouk Raises Rs 135 Cr In Series C Round Led By Tata Capital",
+        "source": "BW Disrupt"
       }
     ],
     "daily_brief_1": [
       {
-        "title": "India’s Rafale Deal Worth Rs 3.25 Lakh Crore Enters Final Stage: From 114 Jets to Local Contribution, Check Key Facts",
-        "source": "Jagran Josh"
+        "title": "Bank Credit Growth Rose To 17.2% In July-September: RBI",
+        "source": "NDTV Profit"
       }
     ],
     "daily_brief_2": [
       {
-        "title": "RBI Consolidates Payment System Rules, Introduces New QR Restrictions and Strengthens Digital Payment Oversight",
-        "source": "The Policy Edge"
+        "title": "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
+        "source": "Business Standard"
       }
     ],
     "daily_brief_3": [
       {
-        "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
-        "source": "South China Morning Post"
+        "title": "WeWork India signs Rs 464-crore managed office deal with Amgen Technology in Hyderabad",
+        "source": "Moneycontrol.com"
+      },
+      {
+        "title": "Wework India Wins ₹464.20 Crore Amgen Office Contract",
+        "source": "Multibagg AI"
       }
     ],
     "also_today": [
       {
-        "title": "Vahdam India denies ITC acquisition reports; targets Rs 500 crore revenue in FY27",
-        "source": "Exchange4Media"
+        "title": "India's forex reserves fall $1.17 billion to $700.87 billion: RBI data",
+        "source": "Business Standard"
       },
       {
-        "title": "Somany Ceramics to lift sanitaryware stake to 76% for Rs 18.43 crore",
-        "source": "Multibagg AI"
+        "title": "Indian Bank Raises ₹5,000 Crore Through Long Term Infrastructure Bonds | EquityBulls",
+        "source": "Howl.link"
       },
       {
-        "title": "Cholamandalam Investment and Finance Company Closes ₹2,999 Crore QIP",
-        "source": "Multibagg AI"
+        "title": "Zouk Raises Rs 135 Cr In Series C Round Led By Tata Capital",
+        "source": "BW Disrupt"
       },
       {
-        "title": "India’s exports hit record $863.1 billion in FY26 as FTAs boost trade with UAE, UK and Australia",
+        "title": "DLI-backed C2i Semiconductors raises $15 million from Peak XV, marking largest funding round for Indian chip startup",
         "source": "DD News"
       }
     ],
     "geopolitics": [
       {
-        "title": "India not a ‘middle power’ but a power in the middle: EAM Jaishankar at Bloomberg New Economy Forum",
-        "source": "DD News"
+        "title": "India, U.S. Near Finalizing Bilateral Trade Agreement, Foreign Secretary Misri Says",
+        "source": "INDIA New England News"
       },
       {
-        "title": "India's effective US tariff could fall to 11.5% after trade deal: RBI bulletin",
-        "source": "The Economic Times"
-      },
-      {
-        "title": "India’s exports hit record $863.1 billion in FY26 as FTAs boost trade with UAE, UK and Australia",
-        "source": "DD News"
+        "title": "India-US trade deal: IIFT chief seeks 10% tariff parity for garments, leather, footwear and jewellery exports",
+        "source": "BusinessLine"
       }
     ],
     "world_60": [
       {
-        "title": "China says US chip bill violates Trump-Xi understanding, warns of fresh trade retaliation",
-        "source": "ANI News"
+        "title": "US Dollar Index Surges Nearly 8% for Year, Best in Four Years; Euro Plunges 8.8% for Worst Showing in 11 Years",
+        "source": "BigGo Finance"
       },
       {
-        "title": "Sensex falls nearly 700 points as rising crude prices, FPI outflows weigh on markets",
-        "source": "DD News"
+        "title": "US-China tech war? Beijing warns of countermeasures over new AI chip restrictions",
+        "source": "The Financial Express"
       },
       {
-        "title": "US Fed seen raising interest rates twice more in early 2027 as inflation stays elevated",
-        "source": "The Economic Times"
+        "title": "YEAR-ENDER - Global oil markets brace for 2027 surplus after turbulent year",
+        "source": "Anadolu Ajansı"
       },
       {
-        "title": "Rapido eyes IPO in FY28; Startup funding stays flat",
-        "source": "The Economic Times"
+        "title": "Gold Falls To Near Three-Week Low As US Rate Hike Bets Support Dollar",
+        "source": "BW Businessworld"
       },
       {
-        "title": "US stocks rise while crude oil falls 3.3% on inventory jump",
-        "source": "scanx.trade"
+        "title": "Wall Street Banks See Gold Rising More Than 20% Next Year",
+        "source": "파이낸셜뉴스"
       }
     ],
     "ipo_desk": [
       {
-        "title": "Supreet Chemicals IPO subscribed 40x; retail category subscribed 15x",
-        "source": "The Financial Express"
-      },
-      {
-        "title": "India's Sagar Defence Engineering IPO fully booked on final day of bidding",
-        "source": "Reuters"
-      },
-      {
-        "title": "Supreet Chemicals and Krishna Buildspace IPOs Day 3: Check subscription status and other key details",
+        "title": "Transline Technologies IPO: Samsung entities among 12 anchor investors as firm raises Rs 129 crore",
         "source": "The Economic Times"
+      },
+      {
+        "title": "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
+        "source": "Business Standard"
       }
     ],
     "market_data": "Yahoo Finance (computed, session 2026-12-24)",
