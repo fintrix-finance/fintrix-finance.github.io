@@ -1,0 +1,610 @@
+{
+  "updated_ist": "2026-12-27",
+  "lite": true,
+  "lite_note": "Lite issue. FINTRIX's AI writing pipeline was unavailable today, so instead of risking unverified text this issue carries only numbers retrieved from live market feeds and the day's real headlines with direct links. No story text was generated.",
+  "market_watch": {
+    "indian": [
+      {
+        "name": "Sensex",
+        "value": "82,179.20 ▼ 0.95%",
+        "dir": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nifty 50",
+        "value": "25,280.40 ▼ 0.96%",
+        "dir": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nifty Bank",
+        "value": "62,977.10 ▼ 0.02%",
+        "dir": "down",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "asian": [
+      {
+        "name": "Nikkei 225",
+        "value": "60,245.04 ▼ 0.61%",
+        "dir": "down",
+        "session_date": "2026-12-25"
+      },
+      {
+        "name": "Hang Seng",
+        "value": "22,697.41 ▲ 0.46%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Shanghai Comp.",
+        "value": "3,557.74 ▼ 0.73%",
+        "dir": "down",
+        "session_date": "2026-12-25"
+      }
+    ],
+    "european": [
+      {
+        "name": "FTSE 100",
+        "value": "10,938.00 ▲ 0.28%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "DAX",
+        "value": "26,305.62 ▲ 1.41%",
+        "dir": "up",
+        "session_date": "2026-12-23"
+      },
+      {
+        "name": "CAC 40",
+        "value": "8,382.20 ▲ 0.32%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "us": [
+      {
+        "name": "S&P 500",
+        "value": "7,430.93 ▲ 0.71%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187.15 ▲ 0.63%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,539.15 ▲ 0.86%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "global": [
+      {
+        "name": "Dollar Index",
+        "value": "106.12 ▼ 0.23%",
+        "dir": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Brent Crude",
+        "value": "$87.94/bbl",
+        "dir": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,647/oz",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "US 10Y Yield",
+        "value": "5.03% ▲ 0.0 bp",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "losers": [
+      "Tech Mahindra",
+      "Hindustan Unilever",
+      "Bharat Electronics"
+    ],
+    "winners": [
+      "Adani Enterprises",
+      "Grasim",
+      "Bajaj Auto"
+    ],
+    "snapshot_strip": "IT and FMCG lagged as the Nifty fell 0.96%",
+    "date_label": "DEC 2026",
+    "close_label": "AS OF THURSDAY'S CLOSE, DEC 24",
+    "session_date": "2026-12-24"
+  },
+  "data_desk": {
+    "commodities": [
+      {
+        "name": "Gold",
+        "unit": "$/oz",
+        "price": "3,647",
+        "day": "▲ 0.78%",
+        "week": "▼ 2.35%",
+        "dir": "up",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.1 4.1,3.0 8.3,5.2 12.4,4.4 16.6,12.3 20.7,16.0 24.8,27.0 29.0,18.2 33.1,24.0 37.2,25.7 41.4,19.0 45.5,17.3 49.7,19.7 53.8,16.4 57.9,10.5 62.1,9.7 66.2,9.6 70.3,8.8 74.5,8.5 78.6,12.1 82.8,12.2 86.9,15.7 91.0,12.6 95.2,19.0 99.3,12.8 103.4,16.5 107.6,19.2 111.7,21.1 115.9,20.3 120.0,18.5\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"18.5\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Silver",
+        "unit": "$/oz",
+        "price": "42.75",
+        "day": "▲ 3.12%",
+        "week": "▼ 1.31%",
+        "dir": "up",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,5.3 8.3,10.7 12.4,9.5 16.6,15.0 20.7,16.7 24.8,24.6 29.0,19.5 33.1,25.3 37.2,27.0 41.4,19.5 45.5,20.1 49.7,20.4 53.8,16.9 57.9,12.8 62.1,13.4 66.2,15.9 70.3,15.2 74.5,13.9 78.6,17.7 82.8,19.2 86.9,22.9 91.0,20.0 95.2,23.8 99.3,19.1 103.4,20.5 107.6,22.5 111.7,24.8 115.9,23.6 120.0,20.5\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"20.5\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Brent Crude",
+        "unit": "$/bbl",
+        "price": "87.94",
+        "day": "▼ 2.99%",
+        "week": "▼ 1.92%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,3.0 8.3,9.4 12.4,8.1 16.6,10.4 20.7,10.3 24.8,9.2 29.0,15.3 33.1,11.4 37.2,5.3 41.4,3.8 45.5,3.3 49.7,5.0 53.8,4.0 57.9,8.5 62.1,11.0 66.2,14.3 70.3,12.6 74.5,14.6 78.6,13.7 82.8,24.0 86.9,24.0 91.0,27.0 95.2,21.3 99.3,14.7 103.4,14.0 107.6,12.9 111.7,6.7 115.9,12.8 120.0,18.0\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"18.0\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "WTI Crude",
+        "unit": "$/bbl",
+        "price": "80.63",
+        "day": "▼ 0.81%",
+        "week": "▼ 1.08%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,3.3 8.3,8.7 12.4,8.2 16.6,13.4 20.7,13.5 24.8,12.0 29.0,19.2 33.1,15.7 37.2,12.6 41.4,13.7 45.5,15.0 49.7,7.4 53.8,6.3 57.9,11.3 62.1,13.6 66.2,16.6 70.3,15.2 74.5,15.8 78.6,15.9 82.8,24.9 86.9,24.3 91.0,27.0 95.2,22.7 99.3,16.7 103.4,17.2 107.6,15.9 111.7,11.3 115.9,17.1 120.0,18.4\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"18.4\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Embassy REIT",
+        "price": "₹426.69",
+        "day": "▼ 0.29%",
+        "week": "▲ 0.47%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nexus Select REIT",
+        "price": "₹163.93",
+        "day": "▲ 1.97%",
+        "week": "▲ 1.20%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Mindspace REIT",
+        "price": "₹509.48",
+        "day": "▼ 0.10%",
+        "week": "▲ 1.66%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Brookfield REIT",
+        "price": "₹317.48",
+        "day": "▲ 0.24%",
+        "week": "▼ 0.35%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "PowerGrid InvIT",
+        "price": "₹91.96",
+        "day": "▼ 0.74%",
+        "week": "▼ 0.58%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "caps": [
+      {
+        "name": "Nifty 50",
+        "tag": "Large cap",
+        "level": "25,280.40",
+        "day": -0.96,
+        "week": -1.48,
+        "month": -2.09,
+        "day_txt": "▼ 0.96%",
+        "week_txt": "▼ 1.48%",
+        "month_txt": "▼ 2.09%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nifty Midcap 150",
+        "tag": "Mid cap",
+        "level": "22,295.55",
+        "day": -0.92,
+        "week": -1.89,
+        "month": -1.31,
+        "day_txt": "▼ 0.92%",
+        "week_txt": "▼ 1.89%",
+        "month_txt": "▼ 1.31%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nifty Smallcap 250",
+        "tag": "Small cap",
+        "level": "17,874.45",
+        "day": -0.54,
+        "week": -0.95,
+        "month": 1.38,
+        "day_txt": "▼ 0.54%",
+        "week_txt": "▼ 0.95%",
+        "month_txt": "▲ 1.38%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "up",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"100.0\" width=\"22\" height=\"28.5\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"140.5\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.0</text><rect x=\"62.3\" y=\"100.0\" width=\"22\" height=\"43.9\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"155.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.5</text><rect x=\"90.3\" y=\"100.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"174.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-2.1</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"100.0\" width=\"22\" height=\"27.3\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"139.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.9</text><rect x=\"169.0\" y=\"100.0\" width=\"22\" height=\"56.1\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"168.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.9</text><rect x=\"197.0\" y=\"100.0\" width=\"22\" height=\"38.9\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"150.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.3</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"100.0\" width=\"22\" height=\"16.0\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"128.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.5</text><rect x=\"275.7\" y=\"100.0\" width=\"22\" height=\"28.2\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"140.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.9</text><rect x=\"303.7\" y=\"59.1\" width=\"22\" height=\"40.9\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"54.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.4</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
+    "funds": [
+      {
+        "name": "ICICI Pru Large Cap",
+        "cat": "Large cap",
+        "nav": "₹123.83",
+        "day": "▼ 0.94%",
+        "week": "▼ 1.90%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "MO Midcap 150 Index",
+        "cat": "Mid cap",
+        "nav": "₹40.51",
+        "day": "▼ 0.92%",
+        "week": "▼ 1.89%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nippon Small Cap",
+        "cat": "Small cap",
+        "nav": "₹204.82",
+        "day": "▼ 0.52%",
+        "week": "▼ 0.79%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Parag Parikh Flexi Cap",
+        "cat": "Flexi cap",
+        "nav": "₹95.64",
+        "day": "▼ 0.71%",
+        "week": "▼ 0.83%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "date_label": "DEC 2026",
+    "close_label": "AS OF THURSDAY'S CLOSE, DEC 24",
+    "session_date": "2026-12-24",
+    "nav_label": "NAVS AS OF DEC 24"
+  },
+  "lite_headlines": [
+    {
+      "label": "India Business",
+      "items": [
+        {
+          "title": "UPI: Transforming India's Payment Landscape",
+          "source": "Press Information Bureau",
+          "published": "27 Dec 07:03 IST",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RMlJtNWtpZ2k4WDBlRnoxS0prazl1clRLLWtvRFdjUjRxY1FMMmI4QU5lai16QnZFMzQ2Q1BrdTRQT2c3ZHhKUmpIR2tjeFE2QkVESC1tX2t3bzQyMUNGcFkzWks?oc=5"
+        },
+        {
+          "title": "India’s economy grows 7.7% in FY 2025-26; Q4 growth accelerates to 7.8%",
+          "source": "DD News",
+          "published": "27 Dec 01:16 IST",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObEdLSVhSTVU2UHlKUFBYc3RLOUZncnpoTHhYVDVwOGNKNmtObmFQMk1kQmNYYVFyUXA5WUdub01DbWN1bXJEWk9ETU5Sbk1hcVhDT0VDLWcwWlVxa0FZMnN2Y2V1WFBiM0JGQ203SHBIeUh3by1qY21EUDFDUmtZbVd0cVpZQVh0bXlpTDhvTmtQUUN4LW1EcQ?oc=5"
+        },
+        {
+          "title": "Indian banks hit by fresh cyberattacks; here's how to protect your accounts",
+          "source": "bfsi.economictimes.indiatimes.com",
+          "published": "27 Dec 06:36 IST",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdDNlMnliMHZ0NWtvTnpGczEtcTd3dU1EMVd2NFc3dU9VMUhjSmdoZmZDRjVLbTBLSmxsellNT2FJQm9RNWcyZnZXSXJqM09Qa2lIdlltSk1EMC1NcHZLamo0WU1FQzZuUThLR1UtX3QzYUlYUGVMa0RRb254aFlXZkRWTWRxeEV3c1NGLUQ3V1J1ZG1zQi1IQXpjMTNkZDBTSFF4akU4WmsweHBnZF9QN0xZZkN0MnlmVnBmcjVURmV5dUE5bmk1WEplTTdBS0HSAdQBQVVfeXFMT19XM1pvanI2eFBjaGZFbWhGd3Z1a2E1VzRyNlFKZ2U1cktzR0FfVWlMS2d4SVJHYXZGRzZ0MHZhRHd3SklsTHQzLVBsakJLN2xUNXdubGNOb1IzelozNDRXUlJRNWV5WUpqcWhvUmdEZDNOUGNKX2RhVDdBNkViWmRKOENCd1NRNjJuYWxfUXpoRWk1anNIX1RpNGd1ZnlPYV9SNk1qZXdLbmxSOF9yOEZ4Z0htMkFjeXVNSlRWOEprSG5Na3QtN3BKLVhsajRHWk5xNVc?oc=5"
+        },
+        {
+          "title": "Empowering Governance through Digital Infrastructure",
+          "source": "Press Information Bureau",
+          "published": "27 Dec 03:03 IST",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzdCR2N0a1ZINnh6NmxPVmotMXpfT05hYjNWa2pjeGk0bXdocktFbmlSaHV6RHpLaGxTRVNvRURoNFlLckJSWjY0Wl9YQUM4ZU1rb3ZvR2h0WHQ4WUhnYzlQRkNQX0lXTktrTURtWWIzcjZncVdKWnJCVkpuMVZNdVY3dzhfZnM?oc=5"
+        },
+        {
+          "title": "Market math driving the banking reforms bill",
+          "source": "The New Indian Express",
+          "published": "27 Dec 08:26 IST",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSmE3OFpITHFoVkhqT213X1dEbXlGaDNUcmNoLXB2eWhVVk1ucFlSaFFyRllqRmd1S0d5c3pHMHpWX3UxajdQRjVFRHN5TXZXQVI3M21PWEFhV2hmZlJtMjAtRWwzcGxvNGFfR3pBaVhmeGNvd1JuZUVsY0NJZkRBZlFZcjVIOTkxby0zV1VXNW1uOUVKeE5UdjItaDZUbUXSAawBQVVfeXFMUHBMWUFaVVp5Mkh3WHdHMGF5X2UtWmIybjhhLUtRVEZYa2FfODNiaWNyR0tmSC1sWFJmZVNweUlVNHY5S3NvdTZlWXlaOFZOOTdjVEg1SmY4UHo0UzFCUEc2blpGc2QzbVFTcW5Da3phRDQ2cTdyeF9FbHRpeG1iTmdqWkdVTHJYTk5SWFRUbjRhY09TNXJVOGtmUlFIUENvMEUzazJmTTNvNzJEUw?oc=5"
+        },
+        {
+          "title": "Nifty, Sensex 2026: 10-yr winning streak set to end after wild ride",
+          "source": "The Siasat Daily",
+          "published": "27 Dec 08:00 IST",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc1I0S2tfNWYwZUdzVUJkVVQtLWE0NG1WMVRMd1dIRVdzUUE0Y1pUWmNVRG9ITHFUbFNWNV9COElVYlZQeWVQb3QxX2pmZ1FjRmdmVDhQTUhHYjJGQ19CZ25Venc1LWRKM1lRR2F5T0g5WDNUYnFRM1dwbkZCXzV5Nm0xcUMyZjVnVXM5RlQ3NFo2R3RTVHM5bmNNcDVRUdIBowFBVV95cUxOYUM0dGFzNWxzcjJKVF9JQkhUcEJub1BDcExNUEpiN3dFUy1GbTlJenBCbER5bG1DQXVvc2JSTzVMMUM2dVgxSGNDSEhSR0xzRWNFa29Rc2wzbnZSVWdiMEdLY0NNbElzWURzSjZjWExud3FtcDdRUElXc2NkLTIxMG1fMDJlbHYwbmhpUGtUN1RuRVczYnhid1IxTDh4RG1mN3Jn?oc=5"
+        }
+      ]
+    },
+    {
+      "label": "Corporate & Deals",
+      "items": [
+        {
+          "title": "India's Defence Strength Powering National Security through Self-Reliance",
+          "source": "Press Information Bureau",
+          "published": "27 Dec 03:25 IST",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5"
+        },
+        {
+          "title": "Athimanoharam Box Office Collection Day 3: Mohanlal's Crime Drama Earns Rs 8.5 Crore, Check Total Earnings",
+          "source": "NDTV Profit",
+          "published": "27 Dec 07:41 IST",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNenJlY0RiczFkT29TQk16TTBZT1FNOFBpQjhVQjVXcmVaOGlId1NxWEIwUnZQYTJBVGE1QWNSY2NMenEyV19uUG9iSTZYVWMxZml6dVJXUl9veElZOW9BcDRmMEs0OFNsT2N6Q1JpYUhpdkFZeENKOU1KSlZJbTVmT1NabmotSWNhdmZqSGlkWVYtWEJFdFowbUxxOHpFcFJjQTQtZG5PVXZOanM3TndmdHpyVlF4ajNoQ2ZOY25fWHBDQ01SZVN0VHpld0tZYU5JYzktNkpZOXRuaDdsbXNtcmtfaG5MaGgy?oc=5"
+        },
+        {
+          "title": "FIR against Baner firm for cheating two Mexican companies of Rs 108.7 crore in ethanol plant machinery de",
+          "source": "The Times of India",
+          "published": "27 Dec 05:57 IST",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRmhfU2lmWkRoZ3RFQlpSQXc0aWhBb1NTTWpIeDQ4TWdmeWNyLWo2ZFEyZWFhNEpuU0xjVk9NYlRHcXFlM01QX2FOTWp6ZjFjbWl6UG94UDE2WEg5aDJfanNiVFVIWXBvVUxHU3M0WHplcVpTTktoU1JMa2pyc2RibC1LTjBIeElHT0stVUZOWU9ZWVo0WWMzMGVrR05mNGQ1ODVQaVl6eE9sWk94ZUo4X1Bqc21qSHRRZ3NWMU9ySk8zemxVZ1N3cF9YWl94MWFqS2ZZc3QtanpjMURpRHE1dVlHaUtuRmF4M1lxaERGRHNYV1BBSmZWcDh1czJQQTNxNFhvR1puMTN2MUnSAZACQVVfeXFMUGd0X1FnLVZ3RERVSEdyZmljNW1EOE5RZmg2bUpYcFJZeFNIcERWXzNLWXMyOWpDaS1FRld5T1NRa21JRkphY0lRRzFaXzQyMlhybEVYZXd4Wnk4RmhNNTY1dFR3VTE2ZmJhMHAtTERCeWJCTE9iNEtCVzR4QWNGNlhVbGNpTE9feXpxa0xfTkFTV05oVnQzMEJQSXJfbjhvNHFuVnBKeVR1Q09td2ZvMDN3VnRXbHF2bkwxUTlGLTNmakduaTJFX0FLeDR5c0o5VGk5SklwZXozTmRuaFBucncxWlpvTzI3aWV4eWJhVjNPb0xpNW1Ub2FWbzhiZDJ3RVh4UEFrbHYtVzlEX29IYzU?oc=5"
+        },
+        {
+          "title": "Shardul Amarchand Mangaldas & Co advises ICICI Prudential Office Yield Optimiser Fund — AIF II in connection with its ₹1,370 crore acquisition of Intellion Square IT Park, Mumbai",
+          "source": "SCC Online",
+          "published": "26 Dec 12:00 IST",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0Z1MHJ3eXVmX0oxdzZ1OVdTLWM2ckRCeXIyR2p3ejQyVHRSa3hCZUR2S01UVVJKQlR1Y2dLV1BFdmRwNDE5RDhNUEdUU1EtUUloNTBXQmsyTTJNWHFNdXNHZWtGWVJ5VEFmVVM3TEVDazdIUVM2NDVPZS13UHd4ZWFYUUNoTkFuY2I4d3VHb1dqdDVBb0xlOVBlcE8xX2VCZ2lZdDNobXh0VFBFcjNOaFJGUEU5c1ZJTjN2ZUJR?oc=5"
+        },
+        {
+          "title": "Dada Box Office Collection Day 3: 43% Drop In Earnings; Nandamuri Balakrishna's Film Slows Down",
+          "source": "NDTV Profit",
+          "published": "27 Dec 07:06 IST",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSHZ2QTJzUnJONWtJV2UxdzhDT2xLQThCejhLWVRhZWZOSkpFaHRHdGI4STRtZ2pLQ202NU50cGxfV0tnRmJJbjNlc0JreFo5UnVFY2FqUmE5TWxWd0pfeWxKWnJZMWFZaG1fR3FBeUdDRlFPT2paX2VVMF90cDVrOUE3d2tGY3VwSnd1Tkd5Z3BzTU40NExSZEdKVXBTZlUtRHBXdUFRVDRFYUc0bUZDZl9yTlpGVUVZeHVNN3ZoazFLbFdpLWtYMldCdkdRczhkT3dNVUVGNkk?oc=5"
+        },
+        {
+          "title": "Amgen takes 3.13 lakh sq ft from WeWork India in Hyderabad in ₹464-crore deal",
+          "source": "The Realty Today",
+          "published": "26 Dec 13:24 IST",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFJFcmhtdzR6RHlDTWtJdnU2Y2FPM041TFdfWWpUUVRnQlROVDJOdTRpekR5SG54UnVHcDl4dno1akwxYTYxbDN5NkVRT1VTazh3VEQ5V2pXNk1sMkJBVkJJVFVHQWVZOWNHV01vZS12cUtLZDJITlJWWXBmNjBYNU56ZGs1WWNOc3E3NzUydHMyLW5kb2ZZYmdRaTRkX2p6R0h5cWlVck5NSVBpV3U3OXlYeTU3RndDeVE?oc=5"
+        }
+      ]
+    },
+    {
+      "label": "Startups",
+      "items": [
+        {
+          "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
+          "source": "Inc42",
+          "published": "26 Dec 09:00 IST",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTVEajUwaHJiMVpLVS1jaFhQNUJDRTZqWWVGay1mZzVIYWdvaVRTZkNTd2wxRXNVNVBkVVo1UlI1WVNscTdxWm1GU045VmxBY2Qya2xpdjZmUUVGbVJfbE81T2JDaHFwb00xSFpFZEd5MFZ3MUNaZ24wV3lEMUZ5dU1Hd2dlYTJLc1FXTmhUMDdiR2xFQ01Ya25n?oc=5"
+        },
+        {
+          "title": "10 Indian startups that shut down in 2026 and what went wrong",
+          "source": "Indian Startup News",
+          "published": "26 Dec 16:01 IST",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmhmNUVJNThITmdJX0NpLWQ5QVc2T1VwX3dreGtvYzhCSS1HQVBKOWQtRnJETEMwMkNqLU0wblBPUDdReVBPUzJadFBxR0QwSHNIc3phOE9iQTFBbEhMNTFHckNsX0tENHRoaFVfNGY2X0dmd3ZzNVVPejlfZUFfWlBMblp1LTFveV9WRDN2Mm14MGgwcnpSREppWjB3bm9rZ0hROEtfNHVXcFlTNzZ2StIBsAFBVV95cUxQNmhmNUVJNThITmdJX0NpLWQ5QVc2T1VwX3dreGtvYzhCSS1HQVBKOWQtRnJETEMwMkNqLU0wblBPUDdReVBPUzJadFBxR0QwSHNIc3phOE9iQTFBbEhMNTFHckNsX0tENHRoaFVfNGY2X0dmd3ZzNVVPejlfZUFfWlBMblp1LTFveV9WRDN2Mm14MGgwcnpSREppWjB3bm9rZ0hROEtfNHVXcFlTNzZ2Sg?oc=5"
+        },
+        {
+          "title": "Weekly funding recap: Consumer and retail brands raise over Rs 996 crore",
+          "source": "ET Retail",
+          "published": "26 Dec 19:49 IST",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN1JhU2gyY0V4U2VTVER1T0psZDlMM3p6aWxKYU5wMGZaMmo4VEo3cFhmQmlrNjRSTUMwVUxJdnRkWDFnem1qOERoNGRrN1p5OG9pWkdKc2FpVnRXVmdxWHJka25BZDZUQVZsUUd3cXBHeHdPYTlWRFpzZWlzNE5JZW4tbW9FX1hvYnl3ZGd3TjZsczBUcmRpQVZHMjVZcC0xMnZVYWJtdXoxUTgtMWJUbXJ5Z2ZXeXk3cFZCRENlZTNSTWtwVEh1U0kwOFB3UXhKV2xjUW9B0gHbAUFVX3lxTFBjSFBfUDNqd2VFZGt2a0hGU3FnTDlmaS00Rk94REJ2VnRseE9VTFYwUV9ETHYwbUNUN09valM2dXhUVlNKTVBrSlVGNXRmRnpRTDc1TC15Q29ZRXRKSzNKSEdWUEgxLWkxYUxNYjlsUkdGcEtlZzMyMHVkSkdwMTlwNFQ0Qm1Dbl8zSG1iR0xvN1Z2MUdqSWpsOVVwOWMxY0ZNVkFneGhWcE93dkVLa2RaaWNmbTNfbUM5WUNOZzBva1F1X3haR3NZZ0tKbWp3OHhjaVlXdUJ4RGlmbw?oc=5"
+        },
+        {
+          "title": "India's Startup Funding: Fewer Deals, Bigger Cheques And A Big Surprise",
+          "source": "NDTV",
+          "published": "26 Dec 09:25 IST",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPazdkcmhKdmFpcnZvX0RWbnZ6a28tTjRaVDFrWGJuVzhjb3ItUE14U3FoWUtibTJNQVNCeHlGNGh2NkJDUWhIekEydzVZM0VIS1JzQ1VyTW16dFNyeW1vUUZrSjFEMTdqQ0hWclBIdWUzUjZnblN0T3hwOTlJbmUyTzVpVjdEdzk0MnVDZ3ZVX2J6c0I4OWFEc20yT1VaOEhVZlVQNFRpY3A3Tk1zdFNDR0NB0gG6AUFVX3lxTE5ORVNJMG5iczRWTmpCYzlmSDFDMFV6UmtPb09WYWVCY1FSYy1jQjBxelJCTXFSdGQydmZ5OHQ0Y0FfR0pIQVF5ZE51dHU0T3VyeW1EVWp0NVoyLWd6Z2Q2M0c5ZHpiU0lmUGJmYUNqUmRQNnRJRGV2MEFFa0o1OVFCVEF3N05YQ1dkSFBOYVhpNmpuMXdCLXlIQ0dfd2FUOElfMldadTRrVGJSZDFEMnpBWkctck53TGw1dw?oc=5"
+        },
+        {
+          "title": "Funding and acquisitions in Indian startups this week [Dec 21- Dec 26]",
+          "source": "Entrackr",
+          "published": "26 Dec 10:32 IST",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZE1samNEUk9yM1hIeFdldVh1SF91TVo1cEUwM3MyRDlmSUk4YVhxT2gzcFBfZDFMTHdhdW5mM3oxT0NneUY2MTg3TG9yYU92ak9JMlk5T3dsb1hsNGpDYTYzRU5XbFhJUlRVY010SktydUxYanB1U3RCdk9tSHdFeXQwRDI3dGpZSDM0dDRBeTY3dGc2eUNmc3NmemxPR3BTaE1vaTBrNXNCWjcxTzczU2xsWXZSQWJza29lRVp1WnJadzBhYnB0Zl9jYllUdXh2Q0NBWXZCOW5zSWE1NVlFNmR30gHiAUFVX3lxTE1kTWxqY0RST3IzWEh4V2V1WHVIX3VNWjVwRTAzczJEOWZJSThhWHFPaDNwUF9kMUxMd2F1bmYzejFPQ2d5RjYxODdMb3JhT3ZqT0kyWTlPd2xvWGw0akNhNjNFTldsWElSVFVjTXRKS3J1TFhqcHVTdEJ2T21Id0V5dDBEMjd0allIMzR0NEF5Njd0ZzZ5Q2Zzc2Z6bE9HcFNoTW9pMGs1c0JaNzFPNzNTbGxZdlJBYnNrb2VFWnVaclp3MGFicHRmX2NiWVR1eHZDQ0FZdkI5bnNJYTU1WUU2ZHc?oc=5"
+        },
+        {
+          "title": "Budget 2027: India has mastered the art of the startup. Now comes the scale-up",
+          "source": "The Economic Times",
+          "published": "25 Dec 14:46 IST",
+          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOSmUyZlFhTm5xRlVNajJkWVgxVkt6S3l0WFQtaHY4THBLdVJOTkRINkUyS3dRbVVmdi0yQVBWREMzNDJhcW9uTTFmSlZiQ2hUTFFIZkYxMkN3dEZKYUU3UmZ4aHVJVnJfNHJCV3V0cUo0R0lRMXFpcEpTalpWRkNBeERSLXBFa3RsTzJuNkhUY3VQbkNmcnNUNHg4WEQ1VGtNenNlSnFDUjlrbi1hYkdhczJ1Q1M2ZWNENFVMYnVNQ2lCRVowaFNDN21jcUIyR2YwSEtubUJaQmFKTUQwMU5jWm5kMnJ2eHFWMjdnYkZKYjl1LXBTVDE0TnJKQ2g2ZGlPZS1qLWVPT2tMLVBJYjdxZnRFa1R1R0ZZbWlsVXhhZnFZTUtBWGYxeWRJNzhnc1pubE9KUjRxakpXZ9IBvwJBVV95cUxNRVQza0ItZnpEREJjbGJRQ0o2bTVBcjBxeGJmM3ZuMThsRU04RlZmVlR4ZExDRVRhX3ZQaDlCbkljQ0VPZk95akE3eVI3UEtOYUd3T01TWVhfdUpzaEt5N3FabEhUSWJ2Unp4SElnckE1eks5cFl2UUxyOEFidEZKUWIwWDVhd0xKUGRnUzNsVU5IN3VTX2tNLUYybE1EYlRScWpwZEtYZFZzNFZsZzNWTEgyelpESl9GX1lwSU9nQkI0TDBlRGdURVRHMzVTWTJBM2U1UW9NWnExRXhYdEJxbFVBYXBXUVQ4WUhsaXFfdmpOX09Oc0Z1TUpra1pLV0xYUXJYN2hZVkdoWFlMMS1wMkxWUlhWZ0dTbE5aS2szY1R6cUtBTVVibm9FVDIyTVVnRjV3LUo3cHI3cnF6MldZ?oc=5"
+        }
+      ]
+    },
+    {
+      "label": "IPO Desk",
+      "items": [
+        {
+          "title": "Upcoming IPOs Next Week: ₹1,015 Crore in Mainboard Issues; Sagar Defence, Anjali LabTech Listings in Focus",
+          "source": "NiftyTrader",
+          "published": "26 Dec 16:38 IST",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PTFhFQU9aeEhrNXpxMUwzblFLR1ZGanBIOC1LVHVwOUllc2ZfZHdIOWM0VGVkYS01bF81eEp1Z08zZW5yVVY2blZkYm5wSDNTbEJUc2NOY2E2NDlibzM5ZFY2elRaRU9fRmhveFM4ZUhiTnAtRXFMVnBxSQ?oc=5"
+        },
+        {
+          "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
+          "source": "Livemint",
+          "published": "26 Dec 11:21 IST",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPN1ZHUXlZZUNLV29Nd093NlNJRjgzZWF5N19fWWFvTElyZ1A2cTdxbUpjTFJjdkNkNEN3LXpuRVpYVWV2c2NPTUNFVGtPV01WelRaQ2EzdVFJdXVVVnRDYUljVHlnZjNjbHZEZWJ2d2E2SmNxTjFwWkp2cTFNMTRDbjN5RnFNV3N5QU5lNjM1RmVTY3NXdDZPdlA4b0pfTi1PRDdOTk5tQzlXVUdSUDNKS0NzOGFfVU0yUmtodk54WnNUaTd5REFuY3BnSVBlMlpGQTJ2eURzcnRHbUZfRW1WS3VoNU9pWU5PWVhmRXprRHE1b0pVX2Nfd0c3V0YwRjdJ0gGGAkFVX3lxTFA2WFhXTzNIeEJsUi0tSDIzdzJoWUY3dGp6bVFOanhLMnpCc2h2LWl5aE9CRzJrOVZjeHFUaE8tNGlIOGNQZmQ5dVZXTW9LeVZHZ2xjc2FOQmc5Yi1DVWFDS3Jmc09fQWgwVEN0SHY4YUlSOHBJRHFzU3I2TjdRWTZMX0hNYzg2MXJpMkM5cTQwUGRadm54c2NIRl82ZVd0QUsybmItM0J2ak5YOURXTE5JZHh1Z2NnRUQydGV2MGdYREZSY3dwazlIZ3hFMXRhbVQyUnVoME1MOXk2Q204VHJ2M0Fxc1ZUeTBpOTdwWHlvR1d2Wm1wV0hFaFAxdkRKT2pURWROcWc?oc=5"
+        },
+        {
+          "title": "IPO calendar: 3 public issues worth Rs 1,015 crore to open for subscription next week",
+          "source": "The Economic Times",
+          "published": "26 Dec 10:23 IST",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZEgyRTFEZ1paclplUEREOTI4RTlkcDNaMHpYWTRDcC01WmpOSzJlcUR0UV9OTHBUODVVbE9oQTZxUjBVVi0zbEtlNkVNd0RseUF1Q1Y1YldXel80d09VY0pab0gtZnpqWUFYdnptOEpidllQWHUyWFRIbzFoU1hoX2FtX2c0VUZ2aW5xenZ1Wm8tYmVDSS1ZRXVPQkdBcXUyRWljV0s0eTFMUFlWcEwwQ3ZydFFEM1NzalY2eXFSNVFmLW5WeTlIc2ttOXFsTFIzLUVyQjE3ZnYyZDFIQzlaN0YtRGFwN1NUMlRN0gHwAUFVX3lxTE4yZF8wS3VtVms5MENRYmdmeXVyTWpNU3RoMHd4QWF3dUhuM1pCaVZRMl9tYVkwWmdrMl9qNDFaYzYxRE1HcTE3T05PR25McXdjYzFLM2hQTzFBbkZtZFhMRGRYWEh3STRDQ0N2T3pnMzZLSWpWMk5yODNwa2hWVWc5YzAwYWtMaHNRTnZoRWhpaTFyQ3JGSWpkX1hqbWZWYldtVDZSWmxmbEpGUEdiWEg4SnpFaWpHTUtrR0tCYWV3ZlBJaFVIOUt0RmxPMThOOTNKV0pHNnBfeFhaZnl1NWQwT0s2alpKMy13QmpBQWhTMQ?oc=5"
+        },
+        {
+          "title": "Conceptia Technologies IPO Date, Review, Price, Allotment Details",
+          "source": "IPO Watch",
+          "published": "27 Dec 07:45 IST",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XMWtxREt2bXF6dk82ZHFjQS1vOGxuTExTRUFEcE5LZDJ2RjBqVTBvb2dSU0NjY2RSLWxiWWFROXZ5U1hEOVQyMVZRbmplZVdwN2c0TG1CSTBTbEc4OFNQd3Z3ajFWQQ?oc=5"
+        },
+        {
+          "title": "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
+          "source": "Business Standard",
+          "published": "25 Dec 22:18 IST",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQWZJWXZqRlNpQnVwSGNxZFBDTVNJOE5LMndUT0Z3dkgzempkUlpLOGhEaUZ4MDdzUTFhUklkWF9ZYzVnNG9Ob3hNNUFNWXNWLW0wSUdhT0N0YmRhbUxvYzRHTkhaVWMzZTJ0dVZfYmxvdHhvcjRpUmVfRnh5Mm5iSDZ6SkV1V3dYcmpHNWJBU0tjaEEwRTZoVHZESFhKanFRVGREMnp6TUhneC1LVmk4RzczMDk0MFlGR0xfNklLZlZ3UlN4NzlQOWREdG1DWDNSVHfSAdcBQVVfeXFMTVNObUFWNlVwU2JocWF6bDNNTEV0dVBQMmo4VGlCV1BKR2dMN2ZTM1NvR1pPT1kxdksxMHFPeDlmRWlMRHM1U05KNHExbnJsX3FOTmk3UzhjaTJEcGRKWmlLNWtCMmRBRGVTMFpKRXE4NjJuTmE0Sm9TYVNQUnA3VEJ6SmlsWWp6VHhoZ2tIdUVTSWkzN1BadGxXVk1hTUpmTE00Ykd6ckh6aVlzNUlBSmRJb3lNQ0d2M2k3ODg2dDNiRl9QTUpaWnpJTEktbWt2ZWVuOWhvTkk?oc=5"
+        },
+        {
+          "title": "Why Tuborg Strong Is Carlsberg India’s ₹6,622-Cr IPO Star",
+          "source": "Aabkari Times",
+          "published": "26 Dec 17:12 IST",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLXJuX0oycTlWS2RET0hqVk1Ob1JTUHFjdmJKUDVzazduX1g4RDR4YkNPTHFpTE5DYUV2ellUS2hWUW4xZHZockt1NGtlektIWURzMzhpcTZwOUJwUnpiTk5XNDhIMjNvR1UzRzBBRGN2R3N4WFkxcUhJeHN6RGZGRkFOcVg5ZExON1loOExEZV9pVmpUNkE?oc=5"
+        }
+      ]
+    },
+    {
+      "label": "Tech & AI",
+      "items": [
+        {
+          "title": "The year the big tech backlash got real",
+          "source": "The Guardian",
+          "published": "26 Dec 21:30 IST",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa3M5QUdGV3lLdEg5dUpka09nVE1Wak8taU1kV05nMVdtbXU0cFhFeE1EdlE4Y2ZhTmp1WEs4YmFtUjBRY18tVVRpUERGUkhacjViMnEtSjgwS0dHODQwN2RzNUxBUExaSHhzSm1lSkNTOWlSVm5peVVaSWRtb09mVDR5bHl1SVkxN0taMUxpbDhiaVBh?oc=5"
+        },
+        {
+          "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
+          "source": "Nasdaq",
+          "published": "27 Dec 05:35 IST",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa3huQVVReEZQR3g0dkZOTDNjdzRlMXNNeFdLN3ZUcGxyLTBlMnpIQk9zMHBCNnRYLURVZHlrbkVNRlpDUzRxTVo5SWxXYW5jbWYxUUJMZ1ZLaXMtNXpQMkxEcXZxTndYS1FZT2JyVTI4dVkwb0dmekx4TlpMXzU5eFpzUXZlQk55STlWN3NJdFhmTTBRVGNfZ1UyZHh3M3RWM0RFV0dGZlhnVm9Ua19N?oc=5"
+        },
+        {
+          "title": "Artificial Intelligence, Real Consequences",
+          "source": "MillenniumPost",
+          "published": "26 Dec 20:09 IST",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaXNOVDU0LW9DLUZzRlppemhVYXRaS0tNWHVlOWhIS0NIampZX1FGVFR3dDU4TmtzYkhEN2JVSHp6eE01N3JPRzZWMlVqVE1PM3hjN25hSjdCbmE4a0tCOFoyNUYwc1BOaEc3NllEMGhZZVZvb0NLWnVLWTZlV2Itb0w0NkZhUFc5OFh0bWRtSWdid3FhaHpCcnQ2RDVlQdIBowFBVV95cUxQUGZzV0N5RDI4WUdUSlQybkwyZWdUcWlSeEh2LWdaREJKSnZzQ3lmMmJCVHZMaWg2WnV4REFNaTNnQ1BSWlN6YXJoYjkyaXlUZUFyZm5QVXQxRG94Zm0wNS1EeHRtbUZrWXNmWWFlc0s5Qk5reGs0V3JVb05qRnpualdiY0pNWG1TN2JuQTFSRXdWSVAzMVdqaHZFNzR1RUlROW1z?oc=5"
+        },
+        {
+          "title": "Global Tech Leaders Urge Democratic, Inclusive AI to Serve Global South at India AI Summit 2026",
+          "source": "DD News",
+          "published": "27 Dec 00:31 IST",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUW00TVUwdU1Ua1NSaGNaRU4yZGhlYW5UOUxnUzhsOF84VHJzLUlLSW9rYTl1emNNZlVfQ0xDLW9iZHdTeHlsaEkxcGdNVGhXcWRRUWxETHM0dzd4TTI0OFRpVUVaY1F0UHhXTzhfSGw5WlR4dWNIalNmNkdEODh1VWFwcEptbUtrSXh5YUtwRjRZVmlOTk1rTFBLRjc2WDVRcTB6M2J3b3RZZEhqaTdxUnB1TmstV0hubTN3Zw?oc=5"
+        },
+        {
+          "title": "Nvidia's quarterly report arrived late, and it came with big warnings for investors",
+          "source": "Mashable",
+          "published": "26 Dec 16:33 IST",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM0pRODJMWXZ4cGtMS0ROMjFSR0xDbGlmZjE5MzVfc2Fac3poUFVydzVTZ1AtcGZHNmh0NUFadkFTYzc3bXFlVEJ6ZGtwcTRiRzlqQ1lsc3lqRENMdjh6cWVPRU1BS282dGNqVmszeXB0TnZ0UEF5NVFXRkYtaVNjZFk3Z3A5UQ?oc=5"
+        },
+        {
+          "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+          "source": "Yahoo Finance",
+          "published": "27 Dec 02:05 IST",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTVMRlhvMDVlLU9fSUZKQjZ0Vm15NFd3OUcwZUkxdk85Qnd2ajhkY0JIdjVKX0NmOEFwTVB4UTJabDlYYXRfMUpwa1dMeHFPeWY2dWFBMS11Wkk1TTJwalBlLVMxbGJLRlBOUWljRTE1VW1RZk1mdS0yLWdxNWg5enlCRl8wblc2cnVIVGtMMDNxN2pPemdhM0J3bGpnc3M?oc=5"
+        }
+      ]
+    },
+    {
+      "label": "Geopolitics",
+      "items": [
+        {
+          "title": "BlogDescription",
+          "source": "Press Information Bureau",
+          "published": "27 Dec 02:02 IST",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kaHdoWEM0SnJ2LUJWaEFpekc0T3VTQVA4VEFwSC1raXIzTHhwc0s2eWZoektiRVozeHQ3cmhnZndpdkxGUEFzYXEtMlFEODdBWG45QWlzVXA4b09tcVo5V0VFSlhNdw?oc=5"
+        },
+        {
+          "title": "India-UK free trade deal implementation propels ties in 2026",
+          "source": "BusinessLine",
+          "published": "26 Dec 13:56 IST",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbkpDdlZMalRiZjl5dGVNZk1NUlQyM0hVeG9aQ1ZVQzVhMkpfd2d1MjlJSmtLYTZaOThSNmoyU001bVhKeDFRT3dDZE5MMFJ0VzdwcTdNcGRKM0JvT1lyMFBjeGgxWlE1Wjk0VXRmYUJBOUNSU1c4WWRORlQzeURBaEZZRXJRWGUtamtlUXItRnlvVmV0cUQwOGhVdjZhZXZMa3pHTVJOamdpYkR1NjQwcXJUaGU4YXpfN1BubHNRTDd4aGPSAcoBQVVfeXFMTkhIbkNiWmNJekVrSnVKYm9PREVpc0Z6M0FEaWsxVHV6cUtIU04ybU8xaVpaZnJDd3NYcWNUZ1o4T2l6QUFoZWY0d09PUC1iVWFvdncycjF6aW9iUUhleFBYV0lzaXlldkUwLXQ3MUstdWVDa3p1VFNSZEtURXZuaFpBUEtKalZIdVdueklQQXhpTmU3YWN4bXJPTlJWZnQ4OHl3ejAxLUdpQWxwOHdoeXMtQlpNYzhmY1hDLXBRdURodTZsbXY3cm4xdw?oc=5"
+        },
+        {
+          "title": "India-EU FTA: Beyond tariff cuts, what the deal unlocks for Indian businesses",
+          "source": "The Economic Times",
+          "published": "26 Dec 16:05 IST",
+          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQTXFFOHNUVzdualRqU3pGNzd4MkFjUHhMeXNNMFVscjJ0Z2VLV3FpdVlBbFIxRGNVM3Zhc0lKQmtQVkNsYm1GdlJiMW52Q1cwTlpiNzFMeFI2NnNWVFZ4Nnh0eG9xMVVLYkVDU1ZDN2NlTTlPOXhiQUdjblBGTGpMYTVTTmhoQzFYWGVhTWZnUFpDeHVXWlBFOE1JVEJ1ZW5rSjBWVGZiM0VwX3FWY2ZiU2U3TXJJZ0h4blpLTEs2Zl9TOVFNOW1zV2lIZm41Zm1Kd1lEYTA3Zmk5MEtMbHloOWZlMDI0WmNDU0hnX2Vlb1NJOTZHX2V1SjlzVlJwSlJvUFYyWG1aU1dBTXVjbDh5c196WlN4ZklNS1YybmZaZ1pSSGVwdkR3T1puc9IBsAJBVV95cUxOMW5fYmZWdGozUEJEcGdXYi12WUNRWWVXdThwYVkyNnJhdUZSYkd3aW5KTE5RSGpMQVRuMUQyTHlVUDFHRGd1TWxFT3NPSTBuWnQ0bXM1ajVsYUJIaWZoRXNaQTlXYzE4TEtZZVd1aUlJYV9QZV9kUS1zWHZNbUxkdmkxR25MbjIyRmdFbUZGdFYwQnFmenBGV0VWb2FsclYzR0J2eWRLbVRuWlVrZkxYT1lBdFZyUmJHMmwtaHVneWowZjFLMWJndjNUdGlaNHZ6cmVBT3dXcjhsNTRMT3U4SHJ1UzhvUngtTmtsVm40cWFSQXIwZEx2dlZDRXlPeERTM19qYnViMHA5S29vajZySERFQ2djbllRbnRxTklpLXk0T2hKQnlQcTZjQjhmaGRq?oc=5"
+        },
+        {
+          "title": "IITF 2026: India gears up for major trade show with global participation",
+          "source": "DD News",
+          "published": "27 Dec 00:08 IST",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdnR4ODE1cWFpTjMxdWFXMkk0WmxJUGpReXNKQmZVVVlpWUYwVWlMdW1mME9wbWJ0dWZjeVZIemNhOElWbG9Xbl90eTZXQzM0NXJCSEhtRXF0aUNVRTg2NEg5R1FVbFZrd1FOeWhOc3RlQ25aNFhocm1hRlVoSFIyVFpkcENJVFAxdWtYWDVibmVHRUljYWVTNzFNdkVKdw?oc=5"
+        },
+        {
+          "title": "Why India’s trade deal euphoria must give way to a hard look at services",
+          "source": "The Federal",
+          "published": "26 Dec 19:00 IST",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT2lqeWZDSTBZZC1iU1ptZnNrM19KdGtobkNyemlseFAxZmdPUFdyWWhXRHJOZGFFSFRsamE0Q2ppLTJrN1FObjBLN1dyOVE5MDVMV3NzXzdyWEFNMjgwRlNiLV8yVlJ6bTZiRmtPY3BTc2NpTzZISlRTeUhoR0JPUnhUM01jWWcxZTgtenhIamhXZHEyaGdpUzFPTDdBLThreFdSbmQ1NmVMZFlXMlpWV3lrOUp6LUpx?oc=5"
+        },
+        {
+          "title": "The deals are done; now the Indian industry must compete",
+          "source": "Firstpost",
+          "published": "26 Dec 16:40 IST",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN2FRV0p6bGIwRG5YXzRGMGU5RGVmN0twVnJXN3ppNWFNZTRYNklSM19sSWR6WjdpLUZvUnhadndjZDV6ZVpjQ0NtajNSbEFVOWVsNDNZbzJPSTVzNnYyalV0RFRZaWFVOWZfS1ByXzB2ZkdOaUdpRGhnczNxWmt2UEUtSGtqemFURUUzOG0xVng2SFFLQWpFWjVpTDNHVFlEaDVpeGNn0gGrAUFVX3lxTE1WUWhwbDY2MUJWcG9wN0lqckRYUk9yVDdNTDRKYUR0RWJ6X2VIUjNPVkhwZGVGa2FXZnNjSHpVVVFqSnhnczFGc2pIS28yQVNQcGY4RHJOWVdtOEZGaVB2Q2FFSWlSOXVERVFjWVhzVXk2X3ZxTDlvVTNjeWYyWDAteXFGNW9ueHVjZFRsVkJ3NF9UYlhJOTJneFFuV1N4eHpTX19GMFNGSEE5dw?oc=5"
+        }
+      ]
+    },
+    {
+      "label": "Global Markets",
+      "items": [
+        {
+          "title": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
+          "source": "Livemint",
+          "published": "26 Dec 09:18 IST",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOUlBcUhjZU9FRWJiMXlvWWVDaDh0MkN5S1R1SkVQNUcwQUJaa0tvZnVMODVfNVVfc1hkS1pjX3E2Z2E0ZFRIemF4TkxFOE5UVDU5cDAwMHNmVUpNTDk0bV9VNWkybWt5N0Vuck5BQkVOajRvS3JPZEEzdWVkY0pBOGdPeml4dVlXcDRIcWZROFJVb1pOdjRDdktfVU9fVUtzUjljaUhFMi1vcjNsdG1nUEVrbzVaWHozclozNmx1RC1oZUt3LXBMMWNtMDZkcHJ0YVkzY0RrZlBPVGlTSkt2Sm5uRWRDTThkMWU3Z2xGWVZXYVRw0gH6AUFVX3lxTE8zOFlmSEloV2Q2NTBsRWpiN01vT2ZzRFBkM0lKbGhxRU9TMjJ4WVRtZVJmY2k3MVZfVTU1ZVNPSjhvbllrRTRvdGJzMnZLMnE5c3B2NG85UE1yNnN0XzhYQUtZN2hLN2dESXpmeklvXzNNNjlTd1NuNkRGeXZuWlJER2t5TTQxQjFQRXY1VmhuSUk1WVkycTNwdHBDUDNvSEg3QkN0MGhYQnVDMW5jcldaaWV3Y3FFNzBTWTVfVWlGUzlRaTVzaHd0UFlWUWtrbWpwNUZvb2tMZlZ3M2hFN3NYaGwzOUpCRTRpM2RjTUNjNllPYWVnT1drb2c?oc=5"
+        },
+        {
+          "title": "RBI MPC meeting begins today; repo rate likely to remain unchanged",
+          "source": "DD News",
+          "published": "27 Dec 00:35 IST",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdHNiTXl0a0lucnhybXFqVVI0QklGbUxfLV9NdktNUkxPQUZoNWE5ZlNjZ1M0T09xSnp1M1BKYmRidS11U3pHNUQtdnRTVHdKZWZ1Tm5lVEZyY2p4RzQtbC1TSGhQMTNhVUFZcDJJSjhwLXVuX0NRSENRZjY3TlBhX2kwODJ6OVFEX0p3NlRSdGpfTnNSYnc?oc=5"
+        },
+        {
+          "title": "Gold Poised to Outshine Silver in 2027 as High Rates, Slowing Growth Cloud Outlook",
+          "source": "BigGo Finance",
+          "published": "26 Dec 19:55 IST",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRb1VMdkdIc0U1S3B4ZEFRVU9HS3dUbEh5bmJHR0ZJaUllaEJBMzVPQVBqOHJhNmxVeWdiS3NmRTktNU9pRUh1OVEzb01vUDc4R29YWkJmajdGREE3VkI5SEhCMWxWRVVCMUVQVWRzQzlHZ3o0WUE?oc=5"
+        },
+        {
+          "title": "US markets face quiet final week as investors await Fed minutes",
+          "source": "Qatar Tribune",
+          "published": "27 Dec 05:54 IST",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOU1NdDFkNW5fa0tJSk5CRXl4UUJ1dFNvaW9hMVRpcEhGcWZJZWItMnQ0bm4yZk90aWpBYW5DSVh3RXU1ay1WUlR1bmtSYVFlYXhzY0ZEV1FIdnVjVGJsalJlVHE1UUxFYnVNNkNRZ3MzREh1X2VIUjdYaWxlWlRUTHVFWGdYRDB6ZDJRNzJWNnJfMWlVRjZrdUF0NGJSSG9SeVpWZjdTSTZGQVpOTWxBRWwxVGM3aS1u?oc=5"
+        },
+        {
+          "title": "[2026 Stock Market Record] October International Edition | The AI Growth Bill Comes Due… Cash-Flow Fears Shake Wall Street",
+          "source": "www.theconnectmoney.com",
+          "published": "26 Dec 10:47 IST",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrenRUcHh2T0NTYWs1YjBQRkx1aHFSWGc5b1Q1UTFhdy1pcDhMcWZTOWlaMHJwbmRQV1JLam9KazRkaU1PaHN6aUtqMVl0R1VMY0ctbnFaYVNOeXlFZkxKLQ?oc=5"
+        },
+        {
+          "title": "Gold & Silver Rates: Latest Market Update",
+          "source": "jeevanutsahnews.in",
+          "published": "26 Dec 10:20 IST",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaEZ6OThCM3BDVFdhNFhyZ3FvVWh4Y2xqSEltbHFlVGVPZ0JCdlZCOTFOa1gyTk5qazRSaHpiNmtIanRMV25jVmVKU0I5ajBnQ1R2RVI4aVQtYU9HUWpYeXNqdFVZOWNsbFoxalFpZ2tEMEI3TkNjQVpEM2FNS2o5dw?oc=5"
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "market_data": "Yahoo Finance (computed, session 2026-12-24)",
+    "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in",
+    "headlines": "Google News RSS, linking to the named publishers"
+  }
+}
