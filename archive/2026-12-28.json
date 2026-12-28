@@ -1,0 +1,583 @@
+{
+  "updated_ist": "2026-12-28",
+  "cover": {
+    "big_story_teaser": "India weighs new tech rules as Vaishnaw says AI firms are not simple intermediaries.",
+    "venture_teaser": "Hair-loss startup Traya hits $360 million valuation after a $60 million-plus deal.",
+    "market_watch_teaser": "As of 2026-12-24 close: Nifty 50 25,280.40 ▼ 0.96%",
+    "daily_brief_teaser": "RBI holds repo rate at 6.9% GDP forecast; Traya raises $60M; Nvidia eyes software pivot.",
+    "inbrief_2": "RBI keeps repo rate unchanged",
+    "inbrief_3": "Traya hits $360M valuation",
+    "inbrief_4": "Nvidia shifts to recurring model",
+    "inbrief_1": "India Prepares Jan 5 FTA Outreach"
+  },
+  "big_story": {
+    "headline": "India Weighs New AI Tech Rules",
+    "subhead": "MINISTER ASHWINI VAISHNAW REVEALS AI FIRMS ARE NOT DIGITAL INTERMEDIARIES UNDER NEW RULES",
+    "paragraphs": [
+      "As India prepares updated technology regulations, Union Minister Ashwini Vaishnaw stated that artificial intelligence companies cannot be treated as traditional digital intermediaries. Unlike platforms that simply host user-generated content, generative AI systems actively create and synthesize output. This distinction comes as Indian policymakers draft new regulatory frameworks to address emerging tech capabilities.",
+      "Under existing digital laws, traditional online platforms receive safe harbor protection that limits their liability for third-party content. However, minister Vaishnaw emphasized that AI firms actively construct the responses delivered to users. Treating AI companies as direct creators rather than neutral intermediaries signals a regulatory pivot toward developer accountability.",
+      "As India weighs these proposed tech rules, global and domestic technology firms face a shifting regulatory environment. Industry analysts are closely watching how these guidelines will shape AI deployment and legal liabilities across the country. Clear definitions will play a key role in balancing digital innovation with consumer protection."
+    ],
+    "pullbox": "Treating AI firms as direct creators rather than neutral intermediaries could redefine tech liability and accountability across India's digital ecosystem.",
+    "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Ashwini_Vaishnaw_cropped.jpg",
+      "alt": "Ashwini Vaishnaw"
+    }
+  },
+  "explains": {
+    "title": "What is an Intermediary in Tech Law?",
+    "paragraphs": [
+      "In technology law, an intermediary is an online platform or service provider that hosts, transmits, or routes user-generated content without modifying it. Common examples include social media networks, cloud hosts, and messaging services.",
+      "Traditionally, intermediaries enjoy safe harbor protections shielding them from legal liability for content uploaded by third parties. However, when platforms use artificial intelligence to generate original output, regulators question whether standard intermediary protections should still apply."
+    ]
+  },
+  "venture_vault": {
+    "paragraphs": [
+      "Indian hair-loss startup Traya has secured over $60 million in funding from investment firm Verlinvest. This strategic backing propels the consumer health startup to a valuation of $360 million. The transaction came during a weekly startup funding window where Indian startups raised over $184 million across multiple sectors.",
+      "Traya topped the weekly funding roundup as investors focused on high-growth personal care and healthcare brands. The company plans to use the fresh capital to expand its customized hair loss treatments and broaden its domestic reach. The deal highlights strong investor demand for specialized consumer health models despite a general decline in total deal volume."
+    ]
+  },
+  "market_watch": {
+    "indian": [
+      {
+        "name": "Sensex",
+        "value": "82,179.20 ▼ 0.95%",
+        "dir": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nifty 50",
+        "value": "25,280.40 ▼ 0.96%",
+        "dir": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nifty Bank",
+        "value": "62,977.10 ▼ 0.02%",
+        "dir": "down",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "asian": [
+      {
+        "name": "Nikkei 225",
+        "value": "60,245.04 ▼ 0.61%",
+        "dir": "down",
+        "session_date": "2026-12-25"
+      },
+      {
+        "name": "Hang Seng",
+        "value": "22,697.41 ▲ 0.46%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Shanghai Comp.",
+        "value": "3,557.74 ▼ 0.73%",
+        "dir": "down",
+        "session_date": "2026-12-25"
+      }
+    ],
+    "european": [
+      {
+        "name": "FTSE 100",
+        "value": "10,938.00 ▲ 0.28%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "DAX",
+        "value": "26,305.62 ▲ 1.41%",
+        "dir": "up",
+        "session_date": "2026-12-23"
+      },
+      {
+        "name": "CAC 40",
+        "value": "8,382.20 ▲ 0.32%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "us": [
+      {
+        "name": "S&P 500",
+        "value": "7,430.93 ▲ 0.71%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187.15 ▲ 0.63%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,539.15 ▲ 0.86%",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "global": [
+      {
+        "name": "Dollar Index",
+        "value": "106.06 ▼ 0.29%",
+        "dir": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Brent Crude",
+        "value": "$90.80/bbl",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,647/oz",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "US 10Y Yield",
+        "value": "5.03% ▲ 0.0 bp",
+        "dir": "up",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "losers": [
+      "Tech Mahindra",
+      "Hindustan Unilever",
+      "Bharat Electronics"
+    ],
+    "winners": [
+      "Adani Enterprises",
+      "Grasim",
+      "Bajaj Auto"
+    ],
+    "snapshot_strip": "IT and FMCG lagged as the Nifty fell 0.96%",
+    "date_label": "DEC 2026",
+    "close_label": "CLOSE OF DEC 24",
+    "session_date": "2026-12-24",
+    "ipo_desk": [
+      {
+        "name": "Shriram Food Industry",
+        "note": "Mainboard issue opens with price band set"
+      },
+      {
+        "name": "Transline Technologies",
+        "note": "IPO opens today as cash flow turns positive"
+      }
+    ]
+  },
+  "data_desk": {
+    "commodities": [
+      {
+        "name": "Gold",
+        "unit": "$/oz",
+        "price": "3,647",
+        "day": "▲ 0.78%",
+        "week": "▼ 2.35%",
+        "dir": "up",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.1 4.1,3.0 8.3,5.2 12.4,4.4 16.6,12.3 20.7,16.0 24.8,27.0 29.0,18.2 33.1,24.0 37.2,25.7 41.4,19.0 45.5,17.3 49.7,19.7 53.8,16.4 57.9,10.5 62.1,9.7 66.2,9.6 70.3,8.8 74.5,8.5 78.6,12.1 82.8,12.2 86.9,15.7 91.0,12.6 95.2,19.0 99.3,12.8 103.4,16.5 107.6,19.2 111.7,21.1 115.9,20.3 120.0,18.5\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"18.5\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Silver",
+        "unit": "$/oz",
+        "price": "42.42",
+        "day": "▲ 2.32%",
+        "week": "▼ 2.07%",
+        "dir": "up",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,5.3 8.3,10.7 12.4,9.5 16.6,15.0 20.7,16.7 24.8,24.6 29.0,19.5 33.1,25.3 37.2,27.0 41.4,19.5 45.5,20.1 49.7,20.4 53.8,16.9 57.9,12.8 62.1,13.4 66.2,15.9 70.3,15.2 74.5,13.9 78.6,17.7 82.8,19.2 86.9,22.9 91.0,20.0 95.2,23.8 99.3,19.1 103.4,20.5 107.6,22.5 111.7,24.8 115.9,23.6 120.0,21.3\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"21.3\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Brent Crude",
+        "unit": "$/bbl",
+        "price": "90.80",
+        "day": "▲ 0.17%",
+        "week": "▲ 1.27%",
+        "dir": "up",
+        "dir_week": "up",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,3.0 8.3,9.4 12.4,8.1 16.6,10.4 20.7,10.3 24.8,9.2 29.0,15.3 33.1,11.4 37.2,5.3 41.4,3.8 45.5,3.3 49.7,5.0 53.8,4.0 57.9,8.5 62.1,11.0 66.2,14.3 70.3,12.6 74.5,14.6 78.6,13.7 82.8,24.0 86.9,24.0 91.0,27.0 95.2,21.3 99.3,14.7 103.4,14.0 107.6,12.9 111.7,6.7 115.9,12.8 120.0,12.5\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"12.5\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "WTI Crude",
+        "unit": "$/bbl",
+        "price": "80.93",
+        "day": "▼ 0.44%",
+        "week": "▼ 0.71%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.0 4.1,3.3 8.3,8.7 12.4,8.2 16.6,13.4 20.7,13.5 24.8,12.0 29.0,19.2 33.1,15.7 37.2,12.6 41.4,13.7 45.5,15.0 49.7,7.4 53.8,6.3 57.9,11.3 62.1,13.6 66.2,16.6 70.3,15.2 74.5,15.8 78.6,15.9 82.8,24.9 86.9,24.3 91.0,27.0 95.2,22.7 99.3,16.7 103.4,17.2 107.6,15.9 111.7,11.3 115.9,17.1 120.0,17.8\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"17.8\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Embassy REIT",
+        "price": "₹426.69",
+        "day": "▼ 0.29%",
+        "week": "▲ 0.47%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nexus Select REIT",
+        "price": "₹163.93",
+        "day": "▲ 1.97%",
+        "week": "▲ 1.20%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Mindspace REIT",
+        "price": "₹509.48",
+        "day": "▼ 0.10%",
+        "week": "▲ 1.66%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Brookfield REIT",
+        "price": "₹317.48",
+        "day": "▲ 0.24%",
+        "week": "▼ 0.35%",
+        "dir": "up",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "PowerGrid InvIT",
+        "price": "₹91.96",
+        "day": "▼ 0.74%",
+        "week": "▼ 0.58%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "caps": [
+      {
+        "name": "Nifty 50",
+        "tag": "Large cap",
+        "level": "25,280.40",
+        "day": -0.96,
+        "week": -1.48,
+        "month": -2.09,
+        "day_txt": "▼ 0.96%",
+        "week_txt": "▼ 1.48%",
+        "month_txt": "▼ 2.09%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nifty Midcap 150",
+        "tag": "Mid cap",
+        "level": "22,295.55",
+        "day": -0.92,
+        "week": -1.89,
+        "month": -1.31,
+        "day_txt": "▼ 0.92%",
+        "week_txt": "▼ 1.89%",
+        "month_txt": "▼ 1.31%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nifty Smallcap 250",
+        "tag": "Small cap",
+        "level": "17,874.45",
+        "day": -0.54,
+        "week": -0.95,
+        "month": 1.38,
+        "day_txt": "▼ 0.54%",
+        "week_txt": "▼ 0.95%",
+        "month_txt": "▲ 1.38%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "up",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"100.0\" width=\"22\" height=\"28.5\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"140.5\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.0</text><rect x=\"62.3\" y=\"100.0\" width=\"22\" height=\"43.9\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"155.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.5</text><rect x=\"90.3\" y=\"100.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"174.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-2.1</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"100.0\" width=\"22\" height=\"27.3\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"139.3\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.9</text><rect x=\"169.0\" y=\"100.0\" width=\"22\" height=\"56.1\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"168.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.9</text><rect x=\"197.0\" y=\"100.0\" width=\"22\" height=\"38.9\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"150.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.3</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"100.0\" width=\"22\" height=\"16.0\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"128.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.5</text><rect x=\"275.7\" y=\"100.0\" width=\"22\" height=\"28.2\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"140.2\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.9</text><rect x=\"303.7\" y=\"59.1\" width=\"22\" height=\"40.9\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"54.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">+1.4</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
+    "funds": [
+      {
+        "name": "ICICI Pru Large Cap",
+        "cat": "Large cap",
+        "nav": "₹123.83",
+        "day": "▼ 0.94%",
+        "week": "▼ 1.90%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "MO Midcap 150 Index",
+        "cat": "Mid cap",
+        "nav": "₹40.51",
+        "day": "▼ 0.92%",
+        "week": "▼ 1.89%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nippon Small Cap",
+        "cat": "Small cap",
+        "nav": "₹204.82",
+        "day": "▼ 0.52%",
+        "week": "▼ 0.79%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Parag Parikh Flexi Cap",
+        "cat": "Flexi cap",
+        "nav": "₹95.64",
+        "day": "▼ 0.71%",
+        "week": "▼ 0.83%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "date_label": "DEC 2026",
+    "close_label": "CLOSE OF DEC 24",
+    "session_date": "2026-12-24",
+    "nav_label": "NAVS AS OF DEC 24"
+  },
+  "daily_brief": {
+    "story_1": {
+      "kicker": "Economy | Monetary Policy",
+      "headline": "RBI Holds Repo Rate, Projects GDP Growth at 6.9%",
+      "paragraphs": [
+        "The Reserve Bank of India has kept the benchmark repo rate unchanged, prioritizing macroeconomic stability amid shifting global financial conditions. Alongside the monetary policy pause, the central bank projected India’s real GDP growth for the current fiscal year at 6.9%.",
+        "The decision underscores the central bank's balanced approach towards sustaining economic momentum while keeping inflation expectations anchored. Analysts note that rate stability provides clear borrowing visibility for corporate and retail sectors."
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+        "alt": "Reserve Bank of India"
+      }
+    },
+    "story_2": {
+      "kicker": "Startups | Venture Capital",
+      "headline": "Traya Hits $360M Valuation with $60M Funding",
+      "paragraphs": [
+        "Indian hair-loss startup Traya has secured over $60 million in fresh funding led by investment firm Verlinvest, driving its valuation to $360 million. The investment led a weekly funding round where Indian startups collectively raised over $184 million across multiple sectors.",
+        "The capital injection highlights sustained investor confidence in specialized consumer healthcare and personal care brands across India's startup ecosystem."
+      ]
+    },
+    "story_3": {
+      "kicker": "Global | Tech Strategy",
+      "headline": "Nvidia Targets Recurring Revenue in AI Pivot",
+      "paragraphs": [
+        "Chipmaker Nvidia plans to expand into frontier AI models while renting out hardware and monitoring chips over multi-decade lifecycles. CEO Jensen Huang aims to build massive recurring revenue streams, shifting the company beyond pure hardware sales."
+      ]
+    },
+    "also_today": {
+      "items": [
+        "IRCTC reported a 15.5% year-on-year rise in Q3 net profit to ₹395 crore.",
+        "India and Seychelles agreed to expand strategic cooperation in fisheries and the blue economy.",
+        "Insecticides India targeted double-digit growth by FY28, aiming for ₹500 crore in export revenues.",
+        "Panache Digilife signed a contract manufacturing deal for projectors with a Taiwanese firm's arm."
+      ]
+    }
+  },
+  "geopolitics": {
+    "kicker": "India | Trade Deals",
+    "headline": "Govt Plans Month-Long FTA Outreach Starting January 5",
+    "paragraphs": [
+      "The Indian government is drawing up an action plan to boost free trade agreement utilization with a month-long outreach program launching on January 5. According to the Commerce Ministry, India is actively negotiating trade pacts with six countries, including Australia, Sri Lanka, Peru, Chile, and Israel. The campaign aims to help exporters across states like Tamil Nadu, Uttar Pradesh, and Punjab leverage expanding international market access.",
+      "Officials project that wider trade pact access will help sustain India's export growth momentum into FY27. However, trade experts note that maximizing economic benefits will depend on addressable domestic hurdles and effective utilization by local businesses. As global supply chains realign, strengthening bilateral commercial ties remains a top strategic priority for Indian trade policy."
+    ],
+    "world_60": [
+      "Oil prices fall after Donald Trump rules out immediate US military action against Iran.",
+      "Wall Street projects gold to recover to $4,500/oz by end-2027 despite a third week of decline.",
+      "Israel records $86.8 billion in tech exits even as investment moves abroad and tech jobs fall.",
+      "Nvidia faces China troubles, potentially handing Intel its biggest artificial intelligence breakthrough.",
+      "Japan's SMFG set to acquire controlling stake in YES Bank in a ₹74,000 crore deal."
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/3840px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+      "alt": "New Delhi"
+    }
+  },
+  "more": {
+    "big_story": [
+      {
+        "headline": "Japan's SMFG Set to Acquire Yes Bank in ₹74,000 Crore Deal",
+        "text": "Sumitomo Mitsui Financial Group is set to acquire India's Yes Bank in a massive deal valued at Rs 74,000 crore. This landmark transaction signals strong foreign investor confidence in India's banking sector and could significantly alter the domestic private banking landscape while boosting capital inflows.",
+        "source": "The Economic Times",
+        "published": "27 Dec 17:30 IST"
+      },
+      {
+        "headline": "WeWork India Secures ₹464 Crore Amgen Deal for Hyderabad Space",
+        "text": "WeWork India has secured a major contract worth ₹464 crore from biotechnology firm Amgen to provide workspace solutions in Hyderabad. The deal highlights growing corporate demand for flexible office infrastructure in India's leading technology and healthcare hubs.",
+        "source": "Livemint",
+        "published": "27 Dec 17:46 IST"
+      }
+    ],
+    "venture_vault": [
+      {
+        "headline": "Vegan Bag Brand Zouk Secures ₹135 Crore Led by Tata Capital",
+        "text": "Vegan bags manufacturer Zouk has raised ₹135 crore in funding from Tata Capital and other investors. The investment underscores rising venture interest in sustainable D2C consumer brands across India's expanding retail market.",
+        "source": "Indian Startup News",
+        "published": "26 Dec 17:58 IST"
+      },
+      {
+        "headline": "Indian Tech Startups Raise $11.9 Billion in 2026 Despite Deal Dip",
+        "text": "India's technology startups raised $11.9 billion in 2026, even as total deal activity dropped 38%. The figures highlight a shift toward larger investment rounds and selective deployment by venture capital firms navigating macroeconomic shifts.",
+        "source": "SiliconIndia",
+        "published": "26 Dec 11:11 IST"
+      }
+    ],
+    "geopolitics": [
+      {
+        "headline": "India's Exports Touch $862.8 Billion in 2026 Global Trade Expansion",
+        "text": "India expanded its global trade footprint during calendar year 2026, driving total exports to 862.8 billion dollars. The growth underscores the nation's rising prominence in global supply chains and resilient manufacturing capability.",
+        "source": "Organiser",
+        "published": "27 Dec 16:34 IST"
+      },
+      {
+        "headline": "Shyam Saran Highlights Strategic Boundaries of Trade Agreements",
+        "text": "Former diplomat Shyam Saran noted that while free trade agreements could transform India's economy, their geopolitical impact remains limited. The analysis underscores the need for India to complement trade diplomacy with broader strategic partnerships.",
+        "source": "The Indian Express",
+        "published": "27 Dec 12:58 IST"
+      }
+    ]
+  },
+  "sources": {
+    "big_story": [
+      {
+        "title": "AI firms are not intermediaries, says Vaishnaw as India weighs new tech rules",
+        "source": "Livemint"
+      }
+    ],
+    "venture_vault": [
+      {
+        "title": "Verlinvest Bets $60 Million-Plus on Traya as India Hair-Loss Startup Hits $360 Million Valuation",
+        "source": "BigGo Finance"
+      },
+      {
+        "title": "Indian startups raised over $184 million from December 21 to December 26, 2026; Traya tops the list",
+        "source": "Indian Startup News"
+      },
+      {
+        "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
+        "source": "Inc42"
+      }
+    ],
+    "daily_brief_1": [
+      {
+        "title": "RBI keeps repo rate unchanged; Projects India’s real GDP growth for current fiscal at 6.9% | Akashvani News",
+        "source": "News On AIR"
+      }
+    ],
+    "daily_brief_2": [
+      {
+        "title": "Verlinvest Bets $60 Million-Plus on Traya as India Hair-Loss Startup Hits $360 Million Valuation",
+        "source": "BigGo Finance"
+      },
+      {
+        "title": "Indian startups raised over $184 million from December 21 to December 26, 2026; Traya tops the list",
+        "source": "Indian Startup News"
+      }
+    ],
+    "daily_brief_3": [
+      {
+        "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+        "source": "Tom's Hardware"
+      }
+    ],
+    "also_today": [
+      {
+        "title": "IRCTC’s Q3 net profit rises 15.5 pc to Rs 395 crore",
+        "source": "DD News"
+      },
+      {
+        "title": "India, Seychelles step up cooperation in fisheries, aquaculture and blue economy",
+        "source": "DD News"
+      },
+      {
+        "title": "Insecticides India targets double-digit growth in FY28, eyes Rs. 500 crore international business: MD Rajesh Kumar Aggarwal",
+        "source": "Indian Chemical News"
+      },
+      {
+        "title": "Panache Digilife Signs Contract Manufacturing Deal For Projectors With Taiwanese Firm's Indian Arm",
+        "source": "Sahi"
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "India in FTA talks with 6 countries, including Australia, Sri Lanka, Peru, Chile & Israel: Commerce Ministry",
+        "source": "DD News"
+      },
+      {
+        "title": "India's FTA outreach begins January 5: How exporters in Tamil Nadu, UP and Punjab can benefit",
+        "source": "Livemint"
+      },
+      {
+        "title": "India's exports likely to sustain growth momentum in FY27 on wider market access through trade pacts: Govt",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Govt to draw up action plan to boost FTA utilisation, plans month-long outreach from Jan 5",
+        "source": "ET Manufacturing"
+      }
+    ],
+    "world_60": [
+      {
+        "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran",
+        "source": "WSJ"
+      },
+      {
+        "title": "Global Gold Prices Fall for Third Straight Week; Wall Street Still Expects Recovery to $4,500/oz by End-2027",
+        "source": "BigGo Finance"
+      },
+      {
+        "title": "Israel's $86.8 billion tech paradox: record exits, fewer jobs and investment moving abroad",
+        "source": "Ynetnews"
+      },
+      {
+        "title": "Nvidia's China troubles could hand Intel its biggest AI breakthrough yet",
+        "source": "TechRadar"
+      },
+      {
+        "title": "Japan's SMFG set to acquire controlling stake in YES Bank in ₹74,000 crore deal, board meeting on December 30",
+        "source": "Livemint"
+      }
+    ],
+    "ipo_desk": [
+      {
+        "title": "Rice exporter Shriram Food set to launch IPO today. Check price band, objectives and brokerage reviews",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Shriram Food Industry IPO Date, Review, Price, Allotment Details",
+        "source": "IPO Watch"
+      },
+      {
+        "title": "Transline Technologies IPO opens today. From price band to brokerage reviews, all you need to know about t",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
+        "source": "Livemint"
+      }
+    ],
+    "market_data": "Yahoo Finance (computed, session 2026-12-24)",
+    "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in"
+  }
+}
