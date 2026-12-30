@@ -1,0 +1,579 @@
+{
+  "updated_ist": "2026-12-30",
+  "cover": {
+    "big_story_teaser": "Coca-Cola India sees FY26 profit drop 14.73% to ₹524 crore despite higher ad spend.",
+    "venture_teaser": "D2C luggage brand Uppercase raises ₹29.06 crore in its ongoing Series B funding round.",
+    "market_watch_teaser": "As of 2026-12-29 close: Nifty 50 25,274.85 ▼ 0.46%",
+    "daily_brief_teaser": "RBI eases dollar curbs for oil refiners while US Congress summons top AI CEOs",
+    "inbrief_2": "RBI eases dollar curbs for refiners",
+    "inbrief_3": "Tech CEOs face AI safety hearing",
+    "inbrief_4": "Space startups hit $350 mn peak",
+    "inbrief_1": "Azerbaijan Oil Exports Surge 3.3x"
+  },
+  "big_story": {
+    "headline": "Margin Squeeze at Coca-Cola India",
+    "subhead": "NET PROFIT FALLS 14.73% TO ₹524 CRORE AS REVENUE DROPS DESPITE HIGHER AD SPENDING",
+    "paragraphs": [
+      "Coca-Cola India reported a 14.73% fall in net profit to ₹524 crore for FY26 as revenue from operations slipped 3.28% to ₹4,877 crore. The soft drinks major experienced top-line pressure during the fiscal year despite maintaining its wide retail reach across the country.",
+      "To defend market share and bolster consumer interest, the beverage giant raised its advertising expenditure to ₹1,343 crore. However, the higher promotional costs could not fully counter the top-line contraction, leading to squeezed operating margins.",
+      "The earnings results highlight the persistent operational challenge fast-moving consumer goods companies face when underlying volume growth slows. Market observers will watch whether upcoming summer demand can revive revenue momentum and restore profitability."
+    ],
+    "pullbox": "A 14.73% profit drop to ₹524 crore highlights how raising ad spending to ₹1,343 crore cannot immediately offset revenue contraction when consumer demand slows.",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Coca_Cola_Flasche_-_Original_Taste.jpg/330px-Coca_Cola_Flasche_-_Original_Taste.jpg",
+      "alt": "Coca-Cola"
+    }
+  },
+  "explains": {
+    "title": "What is the Ad-to-Sales Ratio?",
+    "paragraphs": [
+      "The ad-to-sales ratio compares a company's advertising expenses against its total revenues. It indicates what percentage of gross sales income a business reinvests into brand promotions and marketing campaigns.",
+      "A rising ratio shows that a firm must spend more money on ads to generate each rupee of revenue. If sales fall while promotional budgets expand, profit margins compress as fixed marketing costs consume operating income."
+    ]
+  },
+  "venture_vault": {
+    "paragraphs": [
+      "Sustainable luggage brand Uppercase has raised ₹29.06 crore in its ongoing Series B funding round. The funding will allow the D2C travel brand to expand its offline retail network and scale production capabilities.",
+      "Uppercase designs eco-friendly travel gear targeting eco-conscious young travellers in India. The capital injection underscores steady investor interest in lifestyle consumer brands tapping into India's expanding travel market."
+    ]
+  },
+  "market_watch": {
+    "indian": [
+      {
+        "name": "Sensex",
+        "value": "81,906.22 ▼ 0.74%",
+        "dir": "down",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "Nifty 50",
+        "value": "25,274.85 ▼ 0.46%",
+        "dir": "down",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "Nifty Bank",
+        "value": "62,849.75 ▼ 0.86%",
+        "dir": "down",
+        "session_date": "2026-12-29"
+      }
+    ],
+    "asian": [
+      {
+        "name": "Nikkei 225",
+        "value": "60,755.81 ▲ 1.35%",
+        "dir": "up",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "Hang Seng",
+        "value": "22,496.09 ▲ 0.50%",
+        "dir": "up",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "Shanghai Comp.",
+        "value": "3,562.50 ▲ 0.25%",
+        "dir": "up",
+        "session_date": "2026-12-29"
+      }
+    ],
+    "european": [
+      {
+        "name": "FTSE 100",
+        "value": "10,945.47 ▲ 0.07%",
+        "dir": "up",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "DAX",
+        "value": "26,493.64 ▲ 0.15%",
+        "dir": "up",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "CAC 40",
+        "value": "8,396.09 ▼ 0.06%",
+        "dir": "down",
+        "session_date": "2026-12-29"
+      }
+    ],
+    "us": [
+      {
+        "name": "S&P 500",
+        "value": "7,393.40 ▼ 0.34%",
+        "dir": "down",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,936.33 ▼ 0.61%",
+        "dir": "down",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,455.94 ▼ 0.05%",
+        "dir": "down",
+        "session_date": "2026-12-29"
+      }
+    ],
+    "global": [
+      {
+        "name": "Dollar Index",
+        "value": "106.81 ▲ 0.39%",
+        "dir": "up",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "Brent Crude",
+        "value": "$89.37/bbl",
+        "dir": "down",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "Gold",
+        "value": "$3,564/oz",
+        "dir": "down",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "US 10Y Yield",
+        "value": "5.06% ▲ 2.8 bp",
+        "dir": "up",
+        "session_date": "2026-12-29"
+      }
+    ],
+    "losers": [
+      "Bharat Electronics",
+      "Tata Consumer",
+      "Hindalco"
+    ],
+    "winners": [
+      "Trent",
+      "Bajaj Auto",
+      "Sun Pharma"
+    ],
+    "snapshot_strip": "Pharma led; PSU Banks and Media lagged as the Nifty fell 0.46%",
+    "date_label": "DEC 2026",
+    "close_label": "CLOSE OF DEC 29",
+    "session_date": "2026-12-29",
+    "ipo_desk": [
+      {
+        "name": "Shriram Food Industry",
+        "note": "Booked over 4x so far on Day 2"
+      },
+      {
+        "name": "Oswal Cables",
+        "note": "Booked 89% so far on Day 2"
+      },
+      {
+        "name": "Ridings Consulting Engineers",
+        "note": "Subscribed 1.32x in public issue"
+      }
+    ]
+  },
+  "data_desk": {
+    "commodities": [
+      {
+        "name": "Gold",
+        "unit": "$/oz",
+        "price": "3,564",
+        "day": "▼ 1.08%",
+        "week": "▼ 1.97%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,3.8 4.1,3.0 8.3,11.4 12.4,15.3 16.6,27.0 20.7,17.6 24.8,23.8 29.0,25.6 33.1,18.5 37.2,16.7 41.4,19.3 45.5,15.7 49.7,9.4 53.8,8.6 57.9,8.5 62.1,7.6 66.2,7.3 70.3,11.1 74.5,11.3 78.6,15.0 82.8,11.7 86.9,18.5 91.0,11.9 95.2,15.8 99.3,18.7 103.4,20.7 107.6,19.9 111.7,18.0 115.9,21.0 120.0,23.6\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"23.6\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "Silver",
+        "unit": "$/oz",
+        "price": "41.13",
+        "day": "▼ 1.01%",
+        "week": "▼ 1.89%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,4.7 4.1,3.0 8.3,10.6 12.4,12.9 16.6,23.7 20.7,16.7 24.8,24.7 29.0,27.0 33.1,16.7 37.2,17.5 41.4,17.9 45.5,13.1 49.7,7.5 53.8,8.3 57.9,11.8 62.1,10.8 66.2,9.0 70.3,14.2 74.5,16.3 78.6,21.4 82.8,17.4 86.9,22.6 91.0,16.2 95.2,18.1 99.3,20.8 103.4,23.9 107.6,22.3 111.7,19.1 115.9,22.0 120.0,23.4\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"23.4\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "Brent Crude",
+        "unit": "$/bbl",
+        "price": "89.37",
+        "day": "▼ 0.87%",
+        "week": "▼ 1.37%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,9.2 4.1,7.8 8.3,10.1 12.4,10.1 16.6,8.9 20.7,15.1 24.8,11.2 29.0,5.0 33.1,3.4 37.2,3.0 41.4,4.7 45.5,3.6 49.7,8.2 53.8,10.7 57.9,14.1 62.1,12.4 66.2,14.5 70.3,13.5 74.5,23.9 78.6,23.9 82.8,27.0 86.9,21.2 91.0,14.5 95.2,13.8 99.3,12.7 103.4,6.4 107.6,12.6 111.7,12.3 115.9,13.6 120.0,15.1\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"15.1\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "WTI Crude",
+        "unit": "$/bbl",
+        "price": "78.93",
+        "day": "▼ 1.20%",
+        "week": "▼ 3.67%",
+        "dir": "down",
+        "dir_week": "down",
+        "spark": "<svg viewBox=\"0 0 120 30\" xmlns=\"http://www.w3.org/2000/svg\" preserveAspectRatio=\"none\"><polyline points=\"0.0,5.8 4.1,5.2 8.3,11.2 12.4,11.3 16.6,9.6 20.7,18.0 24.8,13.9 29.0,10.3 33.1,11.6 37.2,13.1 41.4,4.3 45.5,3.0 49.7,8.8 53.8,11.4 57.9,14.9 62.1,13.3 66.2,14.0 70.3,14.2 74.5,24.5 78.6,23.8 82.8,27.0 86.9,22.0 91.0,15.1 95.2,15.6 99.3,14.1 103.4,8.8 107.6,15.5 111.7,16.3 115.9,18.6 120.0,20.7\" fill=\"none\" stroke=\"#c1541f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"120.0\" cy=\"20.7\" r=\"2.4\" fill=\"#c1541f\"/></svg>",
+        "session_date": "2026-12-29"
+      }
+    ],
+    "alternatives": [
+      {
+        "name": "Embassy REIT",
+        "price": "₹426.04",
+        "day": "▼ 0.15%",
+        "week": "▲ 1.01%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-28"
+      },
+      {
+        "name": "Nexus Select REIT",
+        "price": "₹164.22",
+        "day": "▲ 0.18%",
+        "week": "▲ 1.26%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-28"
+      },
+      {
+        "name": "Mindspace REIT",
+        "price": "₹507.99",
+        "day": "▼ 0.29%",
+        "week": "▲ 0.25%",
+        "dir": "down",
+        "dir_week": "up",
+        "session_date": "2026-12-28"
+      },
+      {
+        "name": "Brookfield REIT",
+        "price": "₹320.56",
+        "day": "▲ 0.97%",
+        "week": "▲ 0.86%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-28"
+      },
+      {
+        "name": "PowerGrid InvIT",
+        "price": "₹93.34",
+        "day": "▲ 2.16%",
+        "week": "▲ 0.73%",
+        "dir": "up",
+        "dir_week": "up",
+        "session_date": "2026-12-29"
+      }
+    ],
+    "caps": [
+      {
+        "name": "Nifty 50",
+        "tag": "Large cap",
+        "level": "25,274.85",
+        "day": -0.46,
+        "week": -1.13,
+        "month": -1.3,
+        "day_txt": "▼ 0.46%",
+        "week_txt": "▼ 1.13%",
+        "month_txt": "▼ 1.30%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "down",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "Nifty Midcap 150",
+        "tag": "Mid cap",
+        "level": "22,335.90",
+        "day": -0.17,
+        "week": -1.01,
+        "month": -1.4,
+        "day_txt": "▼ 0.17%",
+        "week_txt": "▼ 1.01%",
+        "month_txt": "▼ 1.40%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "down",
+        "session_date": "2026-12-29"
+      },
+      {
+        "name": "Nifty Smallcap 250",
+        "tag": "Small cap",
+        "level": "17,794.30",
+        "day": -0.16,
+        "week": -1.15,
+        "month": -0.2,
+        "day_txt": "▼ 0.16%",
+        "week_txt": "▼ 1.15%",
+        "month_txt": "▼ 0.20%",
+        "dir": "down",
+        "dir_week": "down",
+        "dir_month": "down",
+        "session_date": "2026-12-29"
+      }
+    ],
+    "caps_chart": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"100.0\" x2=\"352\" y2=\"100.0\" stroke=\"#4a2e1a\" stroke-width=\"1.2\"/><rect x=\"34.3\" y=\"100.0\" width=\"22\" height=\"20.4\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"45.3\" y=\"132.4\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.5</text><rect x=\"62.3\" y=\"100.0\" width=\"22\" height=\"50.0\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"73.3\" y=\"162.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.1</text><rect x=\"90.3\" y=\"100.0\" width=\"22\" height=\"57.6\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"101.3\" y=\"169.6\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.3</text><text x=\"73.3\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">LARGE</text><rect x=\"141.0\" y=\"100.0\" width=\"22\" height=\"7.5\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"152.0\" y=\"119.5\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.2</text><rect x=\"169.0\" y=\"100.0\" width=\"22\" height=\"44.7\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"180.0\" y=\"156.7\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.0</text><rect x=\"197.0\" y=\"100.0\" width=\"22\" height=\"62.0\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"208.0\" y=\"174.0\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.4</text><text x=\"180.0\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">MID</text><rect x=\"247.7\" y=\"100.0\" width=\"22\" height=\"7.1\" fill=\"#4a2e1a\" rx=\"1.5\"/><text x=\"258.7\" y=\"119.1\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.2</text><rect x=\"275.7\" y=\"100.0\" width=\"22\" height=\"50.9\" fill=\"#c1541f\" rx=\"1.5\"/><text x=\"286.7\" y=\"162.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-1.1</text><rect x=\"303.7\" y=\"100.0\" width=\"22\" height=\"8.9\" fill=\"#d9a05b\" rx=\"1.5\"/><text x=\"314.7\" y=\"120.9\" font-family=\"Oswald, sans-serif\" font-size=\"10\" fill=\"#4a2e1a\" text-anchor=\"middle\">-0.2</text><text x=\"286.7\" y=\"188\" font-family=\"Oswald, sans-serif\" font-size=\"11\" letter-spacing=\"1\" fill=\"#4a2e1a\" text-anchor=\"middle\">SMALL</text></svg>",
+    "funds": [
+      {
+        "name": "ICICI Pru Large Cap",
+        "cat": "Large cap",
+        "nav": "₹123.83",
+        "day": "▼ 0.94%",
+        "week": "▼ 1.90%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "MO Midcap 150 Index",
+        "cat": "Mid cap",
+        "nav": "₹40.51",
+        "day": "▼ 0.92%",
+        "week": "▼ 1.89%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Nippon Small Cap",
+        "cat": "Small cap",
+        "nav": "₹204.82",
+        "day": "▼ 0.52%",
+        "week": "▼ 0.79%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      },
+      {
+        "name": "Parag Parikh Flexi Cap",
+        "cat": "Flexi cap",
+        "nav": "₹95.64",
+        "day": "▼ 0.71%",
+        "week": "▼ 0.83%",
+        "dir": "down",
+        "dir_week": "down",
+        "session_date": "2026-12-24"
+      }
+    ],
+    "date_label": "DEC 2026",
+    "close_label": "CLOSE OF DEC 29",
+    "session_date": "2026-12-29",
+    "nav_label": "NAVS AS OF DEC 24"
+  },
+  "daily_brief": {
+    "story_1": {
+      "kicker": "India | Forex Policy",
+      "headline": "RBI Eases Dollar Curbs for Refiners",
+      "paragraphs": [
+        "The Reserve Bank of India has eased dollar purchasing restrictions for domestic oil refiners following a stabilization in the rupee. Under the updated framework, refiners will shift 70% of their dollar acquisition directly to the open market rather than relying on special intervention channels. This move aims to streamline foreign currency access for state and private energy companies.",
+        "The decision reflects growing central bank confidence in forex liquidity as currency volatility recedes. By directing the bulk of dollar purchases to standard market mechanisms, officials intend to normalize trading operations across foreign exchange desks."
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/330px-Seal_of_the_Reserve_Bank_of_India.svg.png",
+        "alt": "Reserve Bank of India"
+      }
+    },
+    "story_2": {
+      "kicker": "Global | Tech Regulation",
+      "headline": "Tech Leaders Set for Congressional AI Hearing",
+      "paragraphs": [
+        "Top technology executives including Elon Musk, Sam Altman, Mark Zuckerberg, and Dario Amodei are scheduled to testify at a US Congressional hearing on artificial intelligence safety. The upcoming session represents the first major legislative inquiry on tech risk organized by the new Congress. Lawmakers intend to question industry leadership regarding safety protocols and infrastructure expanding rapidly across the sector.",
+        "The hearing comes amid heightened scrutiny over mounting data centre energy demands and systemic risks associated with advanced models. Industry analysts suggest that formal safety guidelines could ultimately benefit major tech platforms seeking regulatory clarity."
+      ]
+    },
+    "story_3": {
+      "kicker": "India | Space Tech",
+      "headline": "Indian Space Startups Reach $350 Million Peak",
+      "paragraphs": [
+        "Indian space technology startups scaled a new funding peak in 2026, securing $350 million across investment rounds. The surging capital inflow reflects growing private sector participation in satellite deployment and launch infrastructure. Industry experts highlight this record funding as evidence of expanding investor appetite for domestic aerospace innovation."
+      ]
+    },
+    "also_today": {
+      "items": [
+        "Highway Infrastructure signed a ₹108.08 crore AUDA toll collection deal.",
+        "Uppercase raised ₹29.06 crore in its ongoing Series B funding round.",
+        "PhysicsWallah lined up its third corporate acquisition of December.",
+        "Monomark Engineering India reported a Q1 net profit of ₹3.02 crore."
+      ]
+    }
+  },
+  "geopolitics": {
+    "kicker": "India | Energy Diplomacy",
+    "headline": "Azerbaijan Oil Exports to India Surge 3.3x as Ties Thaw",
+    "paragraphs": [
+      "Azerbaijan’s oil exports to India have surged 3.3 times as diplomatic relations between the two nations continue to thaw. The sharp rise in energy shipments highlights a successful shift toward expanding crude sourcing amid evolving international alignments. Improved bilateral engagement with Baku is opening robust commercial channels for domestic refiners seeking reliable import volumes.",
+      "The expansion in Azerbaijani crude deliveries provides vital support for India's overall energy security framework. As global commodity markets navigate regional uncertainties and shifting trade routes, securing diversified energy corridors remains critical for domestic economic stability. Maintaining steady momentum with Azerbaijan gives Indian refiners greater flexibility to mitigate potential supply shocks."
+    ],
+    "world_60": [
+      "Luxembourg Grand Duke to visit India on Jan 6 in first trip since EU FTA.",
+      "US strikes on Cuba draw congressional criticism over risks of wider conflict.",
+      "India-US interim trade understanding gives exporters greater certainty.",
+      "South Korea's KOSPI drops 1.5% as tech weakness drags S&P 500 and Nasdaq.",
+      "Asian shares slip as investors await release of US Federal Reserve minutes."
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/3840px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+      "alt": "New Delhi"
+    }
+  },
+  "more": {
+    "big_story": [
+      {
+        "headline": "RBI Report Highlights 30% Surge in Payment Frauds to ₹5,022 Crore",
+        "text": "A new Reserve Bank of India report reveals that payment frauds jumped nearly 30% to reach ₹5,022 crore in 2026. The sharp rise highlights expanding vulnerabilities across digital banking networks and online financial transactions. For India's digital economy, tackling these escalating security threats is vital to maintaining public trust and ensuring stable financial growth.",
+        "source": "The Hindu",
+        "published": "30 Dec 08:00 IST"
+      },
+      {
+        "headline": "Air India’s ₹60 Crore CEO Package Highlights Tata Pay Patterns",
+        "text": "Air India has agreed to a compensation package worth ₹60 crore for its CEO, following a broader Tata Group pattern of high executive pay at unlisted firms despite ongoing financial losses. The deal underlines the steep cost of restructuring the national carrier. For corporate India, it raises critical questions around governance and compensation structures at loss-making enterprises.",
+        "source": "Livemint",
+        "published": "30 Dec 07:45 IST"
+      }
+    ],
+    "venture_vault": [
+      {
+        "headline": "Traya Secures $53.4 Million Series C Round Led by Verlinvest",
+        "text": "Hair care startup Traya has raised $53.4 million in a Series C funding round from investor Verlinvest to expand its treatment network. The fresh capital will enable the firm to scale its specialized health solutions across wider markets. The deal reflects sustained investor appetite for personalized health and wellness startups in India’s growing consumer ecosystem.",
+        "source": "Indian Startup Times",
+        "published": "29 Dec 19:29 IST"
+      },
+      {
+        "headline": "Monomark Engineering Lists at ₹77 on NSE with 18.5% Gain",
+        "text": "Monomark Engineering made a strong stock market debut as its shares listed at ₹77 on the NSE, marking an 18.5% gain over its issue price. The debut reflects positive investor sentiment toward niche engineering and manufacturing firms tapping capital markets. The successful listing further boosts India's primary market momentum heading into the new year.",
+        "source": "scanx.trade",
+        "published": "29 Dec 06:33 IST"
+      }
+    ],
+    "geopolitics": [
+      {
+        "headline": "India and Nigeria Strengthen Strategic Bilateral Trade Partnership",
+        "text": "India and Nigeria are deepening their trade partnership to unlock fresh economic opportunities across key industry sectors. The initiative aims to expand bilateral commercial ties and enhance energy and market collaboration between the two nations. For India, strengthening South-South cooperation remains crucial for building resilient trade routes and diversifying international alliances.",
+        "source": "Modern Diplomacy",
+        "published": "29 Dec 21:50 IST"
+      },
+      {
+        "headline": "India Rejects MoFA Allegations, Affirming Respect for Bangladesh",
+        "text": "India has dismissed recent allegations from Bangladesh's Ministry of Foreign Affairs as baseless, affirming that Indian territory has never been used against its neighbor. The diplomatic pushback highlights sensitive regional dynamics and security concerns along shared borders. Maintaining stable diplomatic relations with Bangladesh remains key to India's neighborhood strategy.",
+        "source": "The Business Standard",
+        "published": "30 Dec 00:40 IST"
+      }
+    ]
+  },
+  "sources": {
+    "big_story": [
+      {
+        "title": "Coca-Cola India FY26 Results: Net Profit Falls 14.73% to ₹524 Crore as Revenue From Operations Declines 3.28%",
+        "source": "Kotak Neo"
+      },
+      {
+        "title": "Coca-Cola India FY26 Net Profit Drops 14.7% To Rs 524 Crore",
+        "source": "BW Businessworld"
+      },
+      {
+        "title": "Coca-Cola India's FY26 profit falls 14.73% to ₹524 cr, revenue slips 3.28% to ₹4,877 cr",
+        "source": "ET Manufacturing"
+      },
+      {
+        "title": "Coca-Cola India raises ad spends to Rs 1,343 crore as FY26 revenue falls 3.3%, net profit declines 14.7%",
+        "source": "Storyboard18"
+      },
+      {
+        "title": "Coca-Cola India hikes ad spends to Rs 1,343 crore in FY26",
+        "source": "Exchange4Media"
+      }
+    ],
+    "venture_vault": [
+      {
+        "title": "Uppercase Raises Rs 29.06 Cr in Ongoing Series B Funding Round",
+        "source": "BW Disrupt"
+      }
+    ],
+    "daily_brief_1": [
+      {
+        "title": "RBI eases dollar curbs for oil refiners as rupee stabilises, shifts 70% buying to open market",
+        "source": "The Times of India"
+      }
+    ],
+    "daily_brief_2": [
+      {
+        "title": "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing",
+        "source": "Bloomberg.com"
+      },
+      {
+        "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+        "source": "MarketWatch"
+      }
+    ],
+    "daily_brief_3": [
+      {
+        "title": "Indian space startups scaled new funding peak in 2026, raised $350 mn",
+        "source": "Business Standard"
+      }
+    ],
+    "also_today": [
+      {
+        "title": "Monomark Engineering India Ltd Q1 profit stands at ₹3.02 crore",
+        "source": "Multibagg AI"
+      },
+      {
+        "title": "PhysicsWallah lines up third acquisition in December",
+        "source": "The Financial Express"
+      },
+      {
+        "title": "Highway Infrastructure signs ₹108.08 crore AUDA toll collection deal",
+        "source": "scanx.trade"
+      },
+      {
+        "title": "Uppercase Raises Rs 29.06 Cr in Ongoing Series B Funding Round",
+        "source": "BW Disrupt"
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "Azerbaijan's oil exports to India surge 3.3 times as ties thaw",
+        "source": "The Economic Times"
+      }
+    ],
+    "world_60": [
+      {
+        "title": "Luxembourg's Grand Duke to visit India from Jan 6, first since EU FTA",
+        "source": "Business Standard"
+      },
+      {
+        "title": "Congress calls US strikes on Cuba 'unjustifiable'; cites risk of wider conflict",
+        "source": "The New Indian Express"
+      },
+      {
+        "title": "‘India-US interim trade understanding gives exporters greater certainty’: JNU Professor Rajan Kumar",
+        "source": "Tehelka"
+      },
+      {
+        "title": "S&P 500, Nasdaq fall on tech weakness, rising yields; KOSPI drops 1.5%",
+        "source": "The Financial Express"
+      },
+      {
+        "title": "Asian Shares Slip as Investors Await Federal Reserve Minutes",
+        "source": "Global Banking & Finance Review"
+      }
+    ],
+    "ipo_desk": [
+      {
+        "title": "Shriram Food Industry IPO booked over 4x so far on Day 2. Should you apply?",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Oswal Cables IPO booked 89% so far on Day 2. Should you subscribe? Check price band, objectives and broker",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Ridings Consulting Engineers India IPO Subscription Status: Subscribed 1.32x",
+        "source": "IPO Watch"
+      }
+    ],
+    "market_data": "Yahoo Finance (computed, session 2026-12-29)",
+    "data_desk": "Yahoo Finance (computed) + AMFI NAVs via api.mfapi.in"
+  }
+}
